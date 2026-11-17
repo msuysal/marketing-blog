@@ -36,8 +36,8 @@ export default function HomeClient() {
                     <div className={styles.heroContent}>
                         <p className={styles.heroBody}>
                             {lang === "tr"
-                                ? "Veri bilimi, insan davranışı ve ekonomik modellerin pazarlamayı nasıl şekillendirdiğini yazıyorum. İnsanların neye göre karar verdiğini, kurulan yapıların büyümeyi nasıl yönlendirdiğini ve markaların neden hep aynı yerde takıldığını inceliyorum."
-                                : "I write about how data science, human behavior, and economic models shape marketing. How people actually make decisions, how incentives drive growth, and why most budgets fail in the same places."}
+                                ? "Veri bilimi, davranış bilimi ve ekonomik modellerin pazarlamaya etkisini yazıyorum. Karar mekanizmalarını, büyümeyi gerçekten neyin tetiklediğini ve bütçelerin neden hep aynı yerlerde eridiğini inceliyorum."
+                                : "I write about how data science, behavioral models, and economics shape marketing. How people actually make decisions, how incentives drive growth, and why most budgets fail in the same places."}
                         </p>
                     </div>
                     <Link href="/the-perspective" className={styles.heroCta}>

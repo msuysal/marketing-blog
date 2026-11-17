@@ -54,8 +54,8 @@ const Header = () => {
                                 </span>
                                 <span className={styles.logoSubtitle}>
                                     {lang === "tr"
-                                        ? "Veri bilimi, insan davranışı ve ekonomik modeller ekseninde pazarlama"
-                                        : "Essays on data science, human behavior, and economic models in marketing"}
+                                        ? "Veri bilimi, davranış ve ekonomik modeller ekseninde pazarlama"
+                                        : "Essays on data science, behavior, and economic models in marketing"}
                                 </span>
                             </div>
                         </Link>

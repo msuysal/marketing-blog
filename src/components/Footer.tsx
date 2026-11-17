@@ -16,8 +16,8 @@ const Footer = () => {
                     </div>
                     <p className={styles.tagline}>
                         {lang === "tr"
-                            ? "Veri bilimi, insan davranışı ve ekonomik modeller ekseninde pazarlama yazıları."
-                            : "Essays on data science, human behavior, and economic models in marketing."}
+                            ? "Veri bilimi, davranış ve ekonomik modeller ekseninde pazarlama yazıları."
+                            : "Essays on data science, behavior, and economic models in marketing."}
                     </p>
                     <a href="https://www.linkedin.com/in/olguuysal/" target="_blank" rel="noopener noreferrer" className={styles.linkedinLink}>
                         LinkedIn

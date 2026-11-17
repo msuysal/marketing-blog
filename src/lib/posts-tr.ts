@@ -268,8 +268,8 @@ export const postsTr: Record<string, PostTranslation> = {
       <h2>Mevcut talebi toplamak vs. yeni alan aramak</h2>
       <p>Her pazarlama bütçesi işini iki görev arasında bölmek zorundadır:</p>
       <ul>
-        <li><strong>Mevcut talebi hasat etmek:</strong> Sepetini terk edenleri ve ürünü zaten arayan yüksek niyetli kişileri yeniden hedeflemek.</li>
-        <li><strong>Soğuk cepleri test etmek:</strong> Gelecek yıl kimin ilgilenebileceğini görmek için markayı henüz tanımayan gruplara bütçe ayırmak.</li>
+        <li><strong>Mevcut talebi toplamak:</strong> Sepetini terk edenleri ve ürünü zaten almaya hazır kişileri yeniden hedeflemek.</li>
+        <li><strong>Yeni kitleleri test etmek:</strong> Gelecek yıl kimin müşteri olabileceğini görmek için markayı henüz tanımayan gruplara bütçe ayırmak.</li>
       </ul>
 
       <blockquote>"7 günlük ROAS'ı maksimize etmesini söylediğiniz bir algoritma, oranını korumak için şirketinizi memnuniyetle küçültür."</blockquote>
@@ -813,7 +813,7 @@ export const postsTr: Record<string, PostTranslation> = {
 
       <p>El yazısı bir not, kendi e-posta kutusundan yanıt veren bir kurucu ya da senaryoya bağlı kalmadan telefonda yirmi dakika kalmasına izin verilen bir müşteri temsilcisi tam da verimsiz olduğu için öne çıkar.</p>
 
-      <blockquote>"İnsanlar işinizin açıkça insan zamanı harcanmış kısımlarına güvenir."</blockquote>
+      <blockquote>"Müşteri, arkasında gerçek bir emek ve zaman gördüğü detaya güvenir."</blockquote>
 
       <h2>Otomatikleştirmeyi reddettiğim dört alan</h2>
       <p>Faturalandırmayı, lojistiği ve veri tabanı senkronizasyonlarını sonuna kadar otomatikleştirin; ancak şu dört anda direksiyonu insanlarda bırakın:</p>
@@ -917,10 +917,10 @@ export const postsTr: Record<string, PostTranslation> = {
 
       <p>Etkileşim grupları (pod'lar) ve ucuz izlenme çiftlikleri yüzeydeki rakamları taklit etmeyi çok kolaylaştırdı.</p>
 
-      <h2>İnsan zamanı gerektiren hareketlere bakın</h2>
-      <p>Bir bot çiftliği bir öğle yemeği parasına 50.000 video izlenmesi ve 1.000 kalp emojisi üretebilir. Ancak C vitamini serumundaki belirli bir bileşeni tartışan ya da üç haftalık kullanım sonrası kişisel sonucunu anlatan kırk detaylı yorum yazamaz.</p>
+      <h2>Gerçek emek gerektiren hareketlere bakın</h2>
+      <p>Bir bot çiftliği bir öğle yemeği parasına 50.000 video izlenmesi ve 1.000 kalp emojisi üretebilir. Ancak C vitamini serumundaki belirli bir bileşeni tartışan ya da üç haftalık kullanım sonrası kendi sonucunu anlatan kırk detaylı yorum yazamaz.</p>
 
-      <p>Gerçek insan dikkati dağınık ve spesifik izler bırakır.</p>
+      <p>Gerçek izleyici dikkati dağınık ve spesifik izler bırakır.</p>
 
       <blockquote>"Tıklaması yarım saniye süren her şey ölçekli olarak taklit edilebilir. Yazması iki dakika süren şeylere bakın."</blockquote>
 
@@ -1213,7 +1213,7 @@ export const postsTr: Record<string, PostTranslation> = {
         <li><strong>Otomatik araçları açıkça etiketleyin:</strong> Müşteri sitenizde bir yapay zeka asistanıyla konuşuyorsa bunu ilk satırda söyleyin ve tek tıklamayla gerçek bir insana bağlanma butonu koyun.</li>
         <li><strong>Şeffaf fiyatları ve sınırları yayınlayın:</strong> Gerçek fiyatlarınızı, sözleşme şartlarınızı ve ürününüzün bilinen sınırlarını web sitenizde açıkça yazın.</li>
         <li><strong>Kullanıcıların verilerini ve akışlarını kontrol etmesine izin verin:</strong> Müşterilere bir şeyin neden önerildiğini görebilecekleri ve istemedikleri takibi kapatabilecekleri basit bir ayarlar sayfası verin.</li>
-        <li><strong>Doğrulanmış insan kanıtına yatırım yapın:</strong> Pazarlamanızın merkezine gerçek müşteri isimlerini, kurgusuz ürün inceleme videolarını ve yüz yüze etkinlikleri koyun.</li>
+        <li><strong>Gerçek müşteri deneyimine yatırım yapın:</strong> Pazarlamanızın merkezine gerçek müşteri isimlerini, kurgusuz ürün inceleme videolarını ve yüz yüze etkinlikleri koyun.</li>
       </ul>
 
       <p>Sentetik övgülerle dolu bir pazarda, abartısız ve yalın gerçeği söylemek geriye kalan en keskin farktır.</p>

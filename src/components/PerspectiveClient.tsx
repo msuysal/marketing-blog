@@ -54,12 +54,12 @@ export default function PerspectiveClient() {
                     </section>
 
                     <section className={styles.section}>
-                        <h2 className={styles.sectionTitle}>03. İnsan Davranışı ve Ölçüm</h2>
+                        <h2 className={styles.sectionTitle}>03. Karar Mekanizmaları ve Ölçüm</h2>
                         <p>
                             Bu sitedeki yazıları bu halkaları tek tek açmak için yazdım.
                         </p>
                         <p>
-                            İnsan davranışı önemli, çünkü kimse süslü sloganlara bakıp karar vermiyor; herkes kendi maliyetine ve kazancına bakıyor. Ölçümleme önemli, çünkü şirket neyi karne notu olarak koyarsa ekipler sadece o rakamı şişirmek için çalışıyor.
+                            Karar mekanizmalarını anlamak önemli; çünkü kimse süslü sloganlara bakıp alışveriş yapmıyor, herkes kendi maliyetine ve kazancına bakıyor. Ölçümleme önemli; çünkü şirket neyi karne notu olarak koyarsa ekipler sadece o rakamı şişirmek için çalışıyor.
                         </p>
                     </section>
 
