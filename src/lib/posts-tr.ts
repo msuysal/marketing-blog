@@ -393,72 +393,98 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "paradox-of-precision-local-optima": {
     title: "Aşırı Dar Hedefleme Gelecekteki Büyümeyi Nasıl Küçültür?",
-    excerpt: "Sadece bu hafta satın alacağı kesin olan kitleyi hedeflemek, altı ay sonraki satış havuzunuzu kurutur. Retargeting ve soğuk kitle dengesi.",
+    excerpt: "Ücretli medyayı yalnızca 7 günlük ROAS'a göre optimize etmek markayı yerel optimuma hapseder. March'ın keşif-kullanım dengesi bunu nasıl açıklar?",
     date: "10 Oca 2026",
     content: `
-      <p>Danışmanlık verdiğim bir e-ticaret markası, 14 ay boyunca Meta hedeflemesini geçmiş alıcıların en üst %2'lik benzer (lookalike) kitlesine kadar daralttı. ROAS rakamları 2,4'ten 4,1'e çıktı. Toplam çeyreklik ciroları ise %30 düştü.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Keşif ve kullanım (exploration vs. exploitation) dengesi örgütsel iktisadın ve makine öğrenmesinin temel teoremlerinden biridir; eBay ve Facebook'taki saha deneyleri de kısa vadeli atribüsyon modellerinin mevcut talebi toplamayı aşırı ödüllendirdiğini doğruluyor. Bütçenin keşif ve kullanım arasındaki kesin bölünmesi ise kategorinin olgunluğuna ve nakit ömrüne göre değişir.</p>
 
-      <p>Kendilerini optimize ede ede bir köşeye sıkıştırmışlardı.</p>
+      <p>Orta ölçekli e-ticaret denetimlerinde defalarca gördüğüm bir örüntüyü düşünün (bileşik örnek). Doğrudan tüketiciye satış yapan bir marka bir yıl boyunca ücretli sosyal medya hedeflemesini en dar yüzde 1 ila 2'lik benzer (lookalike) kitlelere ve yoğun yeniden hedeflemeye (retargeting) sıkıştırır. Raporlanan 7 günlük ROAS 2,4'ten 4,1'e çıkar. Yönetim verimlilik artışını kutlarken toplam çeyreklik ciro sessizce yüzde 25 ila 30 küçülür.</p>
 
-      <h2>Yakındaki tepenin tuzağı</h2>
-      <p>Matematikte yerel optimum (local optimum), sırf yanındaki daha yüksek dağa ulaşmak için vadiye inmeyi reddettiğiniz için size en yüksek nokta gibi görünen küçük bir tepedir.<sup class="footnote-ref" id="fnref3"><a href="#fn3">3</a></sup> Reklam algoritmaları küçük tepeleri çok sever. Bugün satın almaya en hazır kişileri bulur ve o kitle tükenene kadar reklamı aynı kişilere gösterir.</p>
+      <p>Ekip daha iyi bir pazarlama stratejisi bulmamıştır. Bir optimizasyon algoritmasına bir oranı korumak uğruna şirketi küçültme talimatı vermiştir.</p>
 
-      <p>Satın alma kararı vermesi yedi günden uzun süren her kitleyi sistemden kestiğinizde, gelecek çeyreğin müşterilerini de kesmiş olursunuz.</p>
+      <h2>Mekanizma: kullanım tuzakları ve yerel optimum</h2>
 
-      <h2>Mevcut talebi toplamak vs. yeni alan aramak</h2>
-      <p>Her pazarlama bütçesi işini iki görev arasında bölmek zorundadır:</p>
+      <p>1991 yılında örgüt kuramcısı James G. March, <em>Organization Science</em> dergisinde yayınladığı "Örgütsel Öğrenmede Keşif ve Kullanım" (Exploration and Exploitation in Organizational Learning) makalesiyle her uyarlanabilir sistemi yöneten bir ödünleşimi formüle etti. Kullanım (exploitation), halihazırda çalıştığını bildiğiniz şeyi hasat etmektir: marka adını arayanları hedeflemek, sepetini terk edenlere reklam göstermek ve tanıdık alıcılardan daha yüksek dönüşüm sıkmak. Keşif (exploration) ise belirsiz yeni olasılıkları aramaktır: markayı tanımayan soğuk kitleleri, yeni kreatif açıları ve henüz kanıtlanmamış kanalları test etmek.</p>
+
+      <p>March, uyarlanabilir sistemlerin keşfi neden sistematik olarak aç bıraktığını gösterdi. Kullanımın getirisi yakındır, öngörülebilirdir ve hemen pozitiftir. Keşfin getirisi ise uzaktır, gürültülüdür ve ilk haftada çoğunlukla negatiftir. Performans panelleri ve otomatik reklam teklif algoritmaları her 24 saatte bir güncellendiği için ezici biçimde kullanımı ödüllendirir. Zamanla organizasyon daralan bir tanıdık alıcı havuzunu hasat etmekte olağanüstü verimli hale gelirken huninin tepesini beslemeyi durdurur.</p>
+
+      <p>Matematiksel optimizasyonda buna yerel optimuma (local optimum) sıkışmak denir: ondan uzaklaşan her adım geçici olarak yokuş aşağı gittiği için en yüksek zirve gibi görünen küçük bir tepe. Otomatik teklif modelleri en yakındaki tepeye tırmanmak üzere kuruludur. Katı bir 7 günlük ROAS hedefi koyduğunuzda algoritma, sitenizi zaten ziyaret etmiş veya markanızı zaten bilen kişilere reklam göstermenin en hızlı dönüşümü ürettiğini hemen keşfeder. Blake, Nosko ve Tadelis'in 2015 eBay saha deneyinde (<em>Econometrica</em> / NBER w20171) ve Gordon, Zettelmeyer, Bhargava ile Chapsky'nin 2019 Facebook 15 saha deneyinde (<em>Marketing Science</em>) kanıtladığı gibi, yüksek niyetli kullanıcıları hasat etmek gözlemsel panellerde tam da o kullanıcılar zaten almaya yatkın olduğu için parlak görünür.</p>
+
+      <p>Bir markanın medya bütçesinin yüzde 90'ı o dar havuzda toplandığında gösterim sıklığı artar, kreatifler hızla yorulur ve her artımlı alıcının marjinal maliyeti tırmanır. Daha kötüsü, kategoriye girmesi 30 ila 90 gün süren soğuk kitlelere kendini tanıtmayı bıraktığı için gelecek çeyreğin sıcak yeniden hedefleme havuzu kurur.</p>
+
+      <h2>Keşif sermayesini hasattan nasıl ayırıyorum?</h2>
+
+      <p>March'ın ödünleşimini tek bir ROAS hedefine bağlı tek bir reklam hesabından iki işi birden yapmasını isteyerek çözemezsiniz. Hasat ve keşif aynı verimlilik metriğini paylaştığında her bütçe toplantısını hasat kazanır.</p>
+
+      <p>Pratikte ücretli medya bütçesinin yüzde 15 ila 25'ini ayrı bir keşif sermayesi olarak ayırır ve bu havuzdan 7 günlük ROAS hedefini tamamen kaldırırım. Bu paranın görevi ilk haftada yeniden hedeflemeyi yenmek değildir; soğuk kitleleri, taze kreatif açıları ve üst huni formatlarını test edip yeni müşteri payı, markalı arama artışı ve 60 ila 90 günlük kohort geri dönüşü üzerinden değerlendirilmektir. Kalan yüzde 75 ila 85 ise talebi verimli biçimde toplamak için katı katkı marjı sınırlarıyla çalışır.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Markaları aşırı dar hedeflemeye karşı uyarmaya karşı iki güçlü itiraz var.</p>
+
+      <p>Birincisi, nakit kısıtlı işletmeler için hayatta kalma uzun vadeli keşfin önüne geçer. March'ın modeli şirketin tepeler arasındaki vadiyi geçecek sermayeye sahip olduğunu varsayar. 60 günlük nakit ömrü olan ve stok faturaları yaklaşan bir perakendeci, bütçesinin yüzde 20'sini altı ayda geri dönecek soğuk keşif testlerinde yakamaz. Nakit kısıtlı bir işletme için işletme sermayesi düzelene kadar küçük ama karlı bir yerel optimumu hasat etmek hata değil, rasyonel hayatta kalmadır.</p>
+
+      <p>İkincisi, modern geniş hedefleme algoritmaları manuel dar hedefleme tuzağını kısmen çözdü. Son yıllarda Meta gibi platformlar (Form 10-K'ya göre 2024'te reklam gelirini yüzde 22 artırarak 160,633 milyar dolara çıkardı) reklamverenleri manuel yüzde 1'lik lookalike dilimlemesinden çıkarıp, modelin yeni alıcı ceplerini kreatif sinyallerle otomatik bulduğu geniş kampanyalara yönlendirdi.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Orta ölçekli e-ticaret markalarında yapılan uzun vadeli kohort çalışmaları, bütçenin yüzde 100'ünü tek bir karma CPA hedefi altında otomatik geniş hedefleme kampanyalarına bırakmanın, ayrı yüzde 20'lik keşif bütçesi ayırmaya kıyasla eşit veya daha yüksek 12 aylık yeni müşteri büyümesi ürettiğini gösterirse yaklaşımımı güncellerim.</p>
+
+      <h2>Optimizasyon kurgusunun gerçek testi</h2>
+
+      <p>Son dört çeyreğin ücretli medya raporlarını açın ve iki çizgiyi yan yana çizin: raporlanan ROAS ve aylık markaya yeni müşteri sayısı. ROAS tırmanırken yeni müşteri hacmi yatay gidiyor veya düşüyorsa büyümeyi optimize etmiyorsunuz; yalnızca yerel bir optimumu verimli biçimde kazıyıp bitiriyorsunuz.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Mevcut talebi toplamak:</strong> Sepetini terk edenleri ve ürünü zaten almaya hazır kişileri yeniden hedeflemek.</li>
-        <li><strong>Yeni kitleleri test etmek:</strong> Gelecek yıl kimin müşteri olabileceğini görmek için markayı henüz tanımayan gruplara bütçe ayırmak.</li>
+        <li>March, J. G. (1991). "Exploration and Exploitation in Organizational Learning." <em>Organization Science</em>, 2(1), 71–87. <a href="https://ideas.repec.org/a/inm/ororsc/v2y1991i1p71-87.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/inm/ororsc/v2y1991i1p71-87.html</a></li>
+        <li>Blake, T., Nosko, C., &amp; Tadelis, S. (2015). "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment." <em>Econometrica</em> (NBER Working Paper No. 20171). <a href="https://www.nber.org/papers/w20171" target="_blank" rel="noopener noreferrer">https://www.nber.org/papers/w20171</a></li>
+        <li>Gordon, B. R., Zettelmeyer, F., Bhargava, N., &amp; Chapsky, D. (2019). "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook." <em>Marketing Science</em>, 38(2), 193–225. <a href="https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html</a></li>
+        <li>Meta Platforms, Inc. (2025). Form 10-K (31 Aralık 2024 Mali Yılı). U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm</a></li>
       </ul>
-
-      <blockquote>"7 günlük ROAS'ı maksimize etmesini söylediğiniz bir algoritma, oranını korumak için şirketinizi memnuniyetle küçültür."</blockquote>
-
-      <h2>Bütçeyi nasıl bölüyorum?</h2>
-      <p>Ücretli medya bütçesinin %15 ila %20'sini ayrı bir havuza alıyor ve bu havuzdan kısa vadeli ROAS hedeflerini kaldırıyorum. O para, ilk haftada dönüşüm oranlarının çirkin göründüğü yeni kreatif açıları ve soğuk kitleleri test etmek için var.</p>
-
-      <p>Bütçenizin %100'ü adını zaten bilen insanlara gidiyorsa, o küçük havuz reklamlarınızdan sıkıldığı anda müşteri edinme maliyetiniz dikey olarak fırlar.</p>
-
-      <hr />
-      <section class="footnotes">
-      <ol>
-      <li id="fn3">Multi-Armed Bandit problemlerindeki Exploration-Exploitation (Keşif-Kullanım) dengesinin klasik bir uygulaması. <a href="#fnref3">↩</a></li>
-      </ol>
-      </section>
     `
   },
   "influence-coordination-problem": {
     title: "İki Günde 80 İçerik Üreticisi Neden Ayda 8 İsimden İyidir?",
-    excerpt: "Influencer bütçesini on aya yaymak sadece arka plan gürültüsü yaratır. 80 sesi aynı 48 saatlik pencereye koymak pazarı harekete geçirir.",
+    excerpt: "Influencer bütçesini yıla eşit yaymak fark edilme eşiğinin altında kalır. Schelling'in odak noktaları ve Chwe'nin ortak bilgi teorisi yoğun dalgaları nasıl açıklar?",
     date: "09 Oca 2026",
     content: `
-      <p>8 içerik üreticisine bir yıl boyunca ayda bir kez paylaşım yapmaları için para öderseniz neredeyse hiçbir şey olmaz. Daha küçük 80 içerik üreticisine aynı Salı sabahı paylaşım yapmaları için ödeme yaparsanız, insanlar birbirine mesaj atıp neler olduğunu sormaya başlar.<sup class="footnote-ref" id="fnref1"><a href="#fn1">1</a></sup></p>
+      <p><strong>Güven düzeyi: Çalışma görüşü.</strong> Odak noktaları ve ortak bilgiye dair oyun teorisi mekanikleri iktisatta son derece sağlamdır ve eş zamanlı lansman dalgaları sosyal ve statü odaklı kategorilerde gözle görülür biçimde çalışır. Yoğun patlamaların düzenli aylık harcamayı yenip yenmeyeceği ise ürünün sosyal koordinasyon değeri taşıyıp taşımadığına bağlıdır.</p>
 
-      <h2>Bir reklamı görmek vs. herkesin o reklamı gördüğünü görmek</h2>
-      <p>Instagram'da bir ürünün tek bir kez önerildiğini gördüğümde geçip giderim. Kendi alanımdaki dört farklı kişinin öğle yemeğinden önce aynı araçtan bahsettiğini gördüğümde ise yeni bir sekme açıp ürünü incelerim.</p>
+      <p>Bir markanın bir yıl içinde 80 içerik üreticisi iş birliği yapacak bütçesi olduğunu varsayalım (örnek senaryo). Çoğu medya planlamacısı haftalık trafik grafiği düz görünsün diye bunu on iki aya eşit böler; ayda altı veya yedi paylaşım çıkar. Neredeyse hiçbir şey olmaz. Şimdi aynı bütçeyi alın ve birbirine yakın 80 içerik üreticisini aynı 48 saatlik pencere içinde yayına sokun. Bir anda insanlar birbirine mesaj atıp neler olduğunu sormaya başlar.</p>
 
-      <p>Ekonomist Thomas Schelling, insanların ortak sinyaller etrafında nasıl harekete geçtiğini göstermişti. Oyun teorisinde bu durum "ortak bilgiye" (common knowledge) dayanır: Ürünü biliyorum ve meslektaşlarımın da bu ürünü bildiğini biliyorum.</p>
+      <p>İki plandaki toplam gösterim sayısı birebir aynıdır. Davranışsal sonuç ise tamamen farklıdır.</p>
 
-      <h2>Damla damla yapılan kampanyalar neden çalışmaz?</h2>
-      <p>Medya planlamacıları grafikteki trafik çizgisini düz tutmak için bütçeyi çeyreklere eşit yaymayı çok sever. Bu alışkanlık ivmeyi öldürür. Haftada tek bir içerik üreticisi paylaşımı, kitlenin bir örüntü fark etme eşiğinin altında kalır.</p>
+      <h2>Mekanizma: odak noktaları ve ortak bilgi</h2>
 
-      <h2>Yoğunlaştırılmış bir lansman nasıl yapılır?</h2>
-      <p>Bir lansman planlarken zamanlamayı dört kural etrafında kuruyorum:</p>
+      <p>Zamansal yoğunlaşmanın alıcı davranışını neden değiştirdiğini anlamak için koordinasyon oyun teorisinden iki kavram gerekir: odak noktaları (focal points) ve ortak bilgi (common knowledge).</p>
+
+      <p>2005 Nobel Ekonomi Ödülü sahibi Thomas Schelling (1960 tarihli <em>The Strategy of Conflict</em> kitabıyla temellerini attığı çalışmasında), bağımsız aktörlerin açık iletişim kurmadan göze çarpan bir odak noktası etrafında nasıl koordine olduğunu gösterdi. 2001 yılında ekonomist Michael Chwe bu mantığı <em>Rational Ritual: Culture, Coordination, and Common Knowledge</em> (Princeton University Press) kitabıyla doğrudan reklamcılığa ve kültüre uyarladı. Chwe, ekonomistleri on yıllarca düşündüren bir bilmece sordu: markalar aynı sayıda izleyiciyi dağınık kablolu yayınlarda çok daha ucuza alabilecekken, Super Bowl gibi canlı yayınlarda izleyici başına neden devasa prim öder?</p>
+
+      <p>Chwe'nin cevabı ortak bilgiydi. Özel bilgi ("Bu ürünün reklamını gördüm") ile ortak bilgi ("Reklamı gördüm, arkadaşlarımın da gördüğünü biliyorum ve onların benim gördüğümü bildiğini biliyorum") arasında keskin bir fark vardır. Değeri sosyal benimsemeye, kültürel alakaya veya akran onayına bağlı her üründe (moda, tüketici uygulamaları, içecekler, etkinlikler veya yeni B2B araçlar) tek başına satın almak sosyal risk taşır. Kamusal ve eş zamanlı görünürlük bu koordinasyon sorununu çözer: bir alıcı öğleden önce kendi alanındaki dört saygın ismin aynı lansmandan bahsettiğini gördüğünde, benimsemenin etrafında zaten başladığı sinyalini alır.</p>
+
+      <p>Damla damla yayılan kampanyalar ortak bilgiyi yapısal olarak yok eder. Mart'ta rastgele bir Çarşamba günü tek bir içerik üreticisi paylaşım yaptığında ve üç hafta sonra Nisan'da bir diğeri paylaştığında, her bahis kalabalık akışta izole kalır. Ortak bir an olarak değil, tekil bir ücretli reklam olarak algılanır.</p>
+
+      <h2>Yoğunlaştırılmış bir lansman dalgası nasıl kurulur?</h2>
+
+      <p>Sosyal kanıttan beslenen bir ürün için lansman kurgularken zamanlamayı sıkıştırır ve kitle grafiklerini bilinçli olarak üst üste bindiririm. Paylaşımları çeyreğe yaymak yerine iş birliklerinin yüzde 60 ila 70'ini 48 ila 72 saatlik dar bir pencereye koyun. Kritik nokta: alakasız nişlere dağılmak yerine aynı yoğun topluluktaki takipçileri paylaşan içerik üreticilerini seçin ki hedef alıcı iki gün içinde üç veya dört güvendiği sesten aynı ürünü duysun. Dalgayı görünür bir katılım işaretiyle (ayırt edici bir paket, bekleme listesi sırası veya sınırlı erişim penceresi) destekleyin ki erken alıcılar kendi çevreleri için ikincil sinyale dönüşsün.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Yoğun patlamalar düzenli aylık harcamadan her durumda üstün değildir ve iki ciddi itiraz bu sınırı çizer.</p>
+
+      <p>Birincisi, kategoriye giriş zamanlaması sorunu. Tamamen işlevsel, özel veya seyrek alınan ürünlerde (yatak, muhasebe yazılımı, araç sigortası veya tesisat hizmeti) alıcılar satın alma zamanını arkadaşlarıyla koordine etmez. Eski yatakları bozulduğu veya vergi son tarihi yaklaştığı hafta satın alırlar. Yıllık bütçenizin yüzde 80'ini Nisan'da tek bir 48 saatlik patlamada harcarsanız, Mayıs ile Aralık arasında pazara giren alıcıların yüzde 90'ı için tamamen görünmez olursunuz. Sosyal olmayan kategorilerde sürekli erişim ve zihinsel erişilebilirlik genellikle patlama takvimlerini yener.</p>
+
+      <p>İkincisi, operasyonel ve stok riski. 80 içerik üreticisinin teslimatını 48 saate sıkıştırmak ciddi darboğazlar yaratır: geciken onaylar, kargo aksaklıkları veya tek bir platform kesintisi tüm dalgayı raydan çıkarabilir. Patlama başarılı olsa bile ani bir talep sıçraması stoğu tüketip ödeme sayfasını çökertebilir. Aylık düzenli tempo ise ekiplere ilk ayda kreatif kancaları test etme, çalışmayan hesapları eleme ve yıllık bütçenin kalanını bağlamadan mesajı düzeltme şansı verir.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Sosyal görünürlüğü yüksek tüketici kategorilerinde (giyim, güzellik, tüketici uygulamaları) yapılan rastgele pazar testleri, eşit bütçeyle aylık düzenli içerik üreticisi harcamasının 6 aylık toplam satışta ve organik arama artışında yoğun 48 saatlik lansman dalgalarını yakaladığını veya geçtiğini gösterirse, ortak bilgi eşiklerinin algoritmik akışlarda Chwe'nin Super Bowl modelinin öngördüğünden daha zayıf olduğunu kabul ederim.</p>
+
+      <h2>Ne zaman patlama, ne zaman düzenli tempo?</h2>
+
+      <p>Yeni ürün lansmanlarında, kategori girişlerinde ve ivme hissinin deneme riskini düşürdüğü sosyal ürünlerde yoğun dalga kullanın. Alıcıların yılın her haftası öngörülemez anlarda pazara girdiği işlevsel ürünlerde ise kesintisiz aylık tempo uygulayın.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Zaman penceresini sıkıştırın:</strong> İçerik üreticisi paylaşımlarının %70'ini altı haftaya yaymak yerine 48 saatlik tek bir bloğa yerleştirin.</li>
-        <li><strong>Tek bir topluluğun içinde kalın:</strong> Birbiriyle alakasız kategorilerdeki 50 kişi yerine, aynı 200.000 okuru paylaşan 50 içerik üreticisi seçin.</li>
-        <li><strong>Katılımı görünür kılın:</strong> Alıcılara kamerada veya profillerinde hemen tanınan somut bir rozet, bekleme listesi sırası ya da fiziksel bir parça verin.</li>
-        <li><strong>Stok veya erişim sınırı koyun:</strong> Pencereyi Cuma günü kapatın ki geç kalanlar beklemenin maliyetini hissetsin.</li>
+        <li>Schelling, T. C. (1960). <em>The Strategy of Conflict</em>. Harvard University Press. Nobel Ödülü özeti (2005): <a href="https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/" target="_blank" rel="noopener noreferrer">https://www.nobelprize.org/prizes/economic-sciences/2005/schelling/facts/</a></li>
+        <li>Chwe, M. S.-Y. (2001). <em>Rational Ritual: Culture, Coordination, and Common Knowledge</em>. Princeton University Press. Yazar özeti: <a href="http://chwe.net/michael/rationalritual_bookproposal.pdf" target="_blank" rel="noopener noreferrer">http://chwe.net/michael/rationalritual_bookproposal.pdf</a></li>
       </ul>
-
-      <blockquote>"Tek bir ses reklamdır. İki günde kırk ses ise yerel bir olaydır."</blockquote>
-
-      <hr />
-      <section class="footnotes">
-      <ol>
-      <li id="fn1">Schelling'in (1960) koordinasyon oyunlarındaki odak noktaları (focal points) çalışmasıyla paraleldir. <a href="#fnref1">↩</a></li>
-      </ol>
-      </section>
     `
   },
   "clustering-mechanics-growth-loops": {
@@ -1151,51 +1177,84 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "systems-of-resonance": {
     title: "Canlı Etkinlikler Kalıcı Marka Dünyalarını Nasıl Kurar?",
-    excerpt: "Shakira ve Andrea Bocelli konserleri iki saatlik bir bilet olmaktan çıkarıp bütün bir yaşam tarzını satan çok günlük kültür deneyimlerine nasıl dönüştürüyor?",
+    excerpt: "Shakira ve Andrea Bocelli konserleri çok günlük kültür dünyalarına dönüştürüyor. Deneyim ekonomisi fiyatlama gücünü nasıl kurar, sabit gider nerede ısırır?",
     date: "30 Ara 2025",
     content: `
-      <p>Shakira'nın Las Mujeres Ya No Lloran dünya turnesi duraklarını nasıl kurguladığına bakın. Live Nation ve ekibi stadyum kapılarını iki saatlik bir konser için akşam 7'de açmakla yetinmedi; büyük stadyumların etrafındaki çok hektarlık alanları gün boyu yaşayan kültür parklarına dönüştürdü. Hayranlar Super Bowl kostümlerinin sergilendiği kariyer müzesini gezdi, yerel Latin yemek stantlarında yemek yedi, aile alanlarını ziyaret etti ve Iberdrola iş birliğiyle kurulan elektrikli servis ağlarıyla alana taşındı. İnsanlar konserden altı saat önce alana geldi çünkü konserin etrafındaki dünya biletin bir parçasıydı.</p>
+      <p><strong>Güven düzeyi: Çalışma görüşü.</strong> Temel bir ürünün etrafında fiziksel deneyim, kıtlık ve yerel kültür paketlemek canlı eğlence ve lüks konaklamada ödeme istekliliğini açıkça yükseltiyor. Buna karşılık fiziksel marka dünyaları ağır sabit giderler ve ölçeklenme sınırları taşır; sıradan tüketici markalarının kar marjlarını hızla bozabilir.</p>
 
-      <p>Andrea Bocelli bunun lüks versiyonunu Toskana'daki memleketi Lajatico'da yapıyor. Ekibi yılda bir kez tepelerin arasına Teatro del Silenzio adında açık hava amfitiyatrosu kuruyor, iki gece konser veriyor ve ardından alanı gelecek yaza kadar tamamen söküp doğaya geri bırakıyor. Seyahat operatörleri VIP koltukları helikopter transferleri, Toskana villalarında konaklama, Bocelli aile bağlarında şarap tadımı ve çiftlik evinde akşam yemekleriyle paketleyip 50.000 dolara kadar satıyor. Alıcılar sadece doksan dakikalık bir opera satın almıyor. Belirli bir İtalyan yaşamının içinde üç gün satın alıyor.</p>
+      <p>Instagram'da bir influencer'a şişe tutturmak artık bir markayı canlı hissettirmek için yeterli değil. Dijital akışlar birbirinin kopyası sponsorlu kliplerle doldukça, en keskin fiyatlama gücünü elinde tutan markalar ve kültürel figürler insanlara şu iki şeyi söyleten fiziksel dünyalar kuruyor: "O odada olmak istiyorum" ve "Bu, istediğim yaşam tarzını temsil ediyor."</p>
 
-      <h2>Tek bir paylaşım neden artık marka kurmuyor?</h2>
-      <p>Instagram'da bir influencer'a şişe tutturmak artık insanların markayı umursaması için yeterli değil. Gerçekten canlı hissettiren markalar, insanlara şu iki cümleyi kurduran fiziksel ve kültürel bir dünya inşa ediyor: "Orada olmak istiyorum" ve "Bu kişi benim istediğim yaşam tarzını temsil ediyor."</p>
+      <p>Canlı müziğin iki saatlik bilet satmaktan çok günlük kültür destinasyonları sahnelemeye nasıl geçtiğine bakın. Shakira'nın Live Nation ile gerçekleştirdiği ve sektör takipçilerince tarihin en yüksek hasılatlı Latin turnesi olarak raporlanan <em>Las Mujeres Ya No Lloran</em> dünya turnesinde (2025–2026) büyük duraklar akşam 7'de stadyum kapılarını açmanın çok ötesine geçti. Konser çevresinde kurulan geçici kültür alanları kariyer sergilerini, yerel gastronomiyi, modayı ve topluluk etkinliklerini birleştirerek hayranların konserden saatler önce alana gelmesini sağladı. Performansın etrafındaki saatler bir bekleme kuyruğu olmaktan çıkıp ürünün kendisine dönüştü.</p>
 
-      <p>Etkinlik, müzik, yemek, ulaşım ve ürün aynı ruh halini paylaştığında, marka bir reklamveren gibi değil ziyaret edebileceğiniz bir yer gibi hissettirmeye başlar.</p>
+      <p>Andrea Bocelli aynı yapının yüksek kıtlıklı lüks versiyonunu Toskana'daki memleketi Lajatico'da yürütüyor. Ekibi yılda bir kez tepelerde Teatro del Silenzio adında açık hava amfitiyatrosu kuruyor, bir veya iki gece konser veriyor ve ardından mekanı gelecek yaza kadar tamamen söküp doğaya geri bırakıyor. Lüks seyahat operatörleri bu etkinliği VIP koltuklar, Toskana villaları, yerel gastronomi ve Bocelli aile bağlarına ziyaretlerle çok günlük paketlere dönüştürüyor. Alıcılar yalnızca doksan dakikalık müzik değil, kıt ve mekana bağlı bir İtalyan yaşam tarzına giriş bileti satın alıyor.</p>
 
-      <blockquote>"İnsanlar bir bilet veya ürün satın almakla övünmez. Başkalarının içinde olmak isteyeceği bir dünyanın parçası olmakla övünür."</blockquote>
+      <h2>Mekanizma: deneyim paketleme, kıtlık ve maliyetli sinyal</h2>
 
-      <h2>O dünyayı kuran dört unsur</h2>
-      <p>Stadyum bütçesi olmadan da markalar Shakira ve Bocelli'nin arkasındaki yapıyı kopyalayabilir:</p>
+      <p>1998 yılında B. Joseph Pine II ve James H. Gilmore, <em>Harvard Business Review</em> dergisinde yayınladıkları "Deneyim Ekonomisine Hoş Geldiniz" (Welcome to the Experience Economy) makalesinde ekonomik değer basamaklarını çizdi: emtialar çıkarılır, mallar üretilir, hizmetler sunulur ve deneyimler sahnelenir. Merdivendeki her basamak işi fiyat rekabetinden biraz daha uzaklaştırır; çünkü standart bir ürün birim fiyat üzerinden kıyaslanabilirken zamana bağlı sahnelenmiş bir deneyimin birebir ikamesi yoktur.</p>
+
+      <p>Dijital reklamlar tıkandığında fiziksel marka dünyalarını çalıştıran üç ekonomik güç vardır. Birincisi, tamamlayıcı faydaları (müzik, yemek, seyahat, sosyal statü ve fiziksel mekan) bir arada paketlemek, kademeli fiyatlamayla tekil bir bilet satmaktan çok daha yüksek tüketici fazlası yakalamayı sağlar. İkincisi, yapay ve doğal kıtlık (Teatro del Silenzio'nun yılda yalnızca bir iki gece var olup sonra kaybolması gibi) zamanda somut bir odak noktası yaratır, ertelemeyi engeller ve katılımı doğrulanabilir bir statü sinyaline çevirir. Üçüncüsü, fiziksel uygulama maliyetli bir sinyaldir: herkes bir yazılımla on dakikada şık bir dijital reklam üretebilir ama yerel üreticilerle, ikramla ve ulaşımla tutarlı bir gerçek dünya etkinliği kurmak taklit edilemeyen gerçek sermaye ve zevk gerektirir.</p>
+
+      <p>Canlı mekanların içinde bir de organik dağıtım çarpanı vardır. Katılımcılar özenle kurulmuş bir ortamda bulunmaktan gerçekten gurur duyduklarında bunu kendi çevreleriyle kendiliğinden paylaşırlar. Bu doğal paylaşımlar "orada olmalıyım" sinyalini ücretli bir influencer metninden çok daha inandırıcı biçimde taşır.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Deneyim ekonomisi fikrinin tehlikeli bir kör noktası var: birim ekonomisi ve sabit gider yükü. Fiziksel dünyalar kurmak Instagram'da göz alıcı görünür ama talep soğuduğunda bilançoda acımasızlaşır.</p>
+
+      <p>Bisiklet giyim markası Rapha bunun en net kamusal uyarısıdır. Rapha büyük şehirlerde perakende mağaza, espresso barı ve Rapha Cycling Club grup sürüşlerini birleştiren Clubhouse modeliyle takdir topladı. Ancak Ekim 2024'te Birleşik Krallık Companies House'a Carpegna Ltd altında sunulan 2023 mali yılı hesapları, yönetimin pozitif FAVÖK'e dönme çabalarına rağmen şirketin 21 milyon sterlin faaliyet zararı yazdığını, bunun üst üste yedinci zarar yılı olduğunu ve 30.000 daha az yeni müşteri ile düşen kulüp üyeliği yaşadığını gösterdi. Kafe işletmek ve yüksek kiralar ödemek, kategori yavaşladığında hızla küçültülemeyen ağır sabit giderler kilitler.</p>
+
+      <p>İkincisi, ölçeklenme ve erişim sınırı. Shakira ve Bocelli bir park veya amfitiyatro kurmadan önce zaten on yıllara dayanan küresel şöhrete ve dev bir organik talebe sahip. Pazarlama bütçesinin yarısını tek bir şehirdeki gösterişli bir pop-up etkinliğe harcayan orta ölçekli bir tüketici markası çoğu zaman 300 mevcut hayranı ve yerel influencer'ı absürt bir yeni müşteri maliyetiyle ağırlar, ülkenin geri kalanındaki alıcılara ise hiç ulaşamaz.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Orta ölçekli tüketici markalarında yapılan denetlenmiş etkinlik sonrası artımlılık çalışmaları, mekan, personel ve prodüksiyon maliyetleri tam yüklendikten sonra tekrarlayan fiziksel marka etkinliklerinin 12 aylık net katkı marjında dijital performans ve perakende dağıtım harcamalarını tutarlı biçimde geçtiğini gösterirse yaklaşımımı güncellerim.</p>
+
+      <h2>Sabit gider tuzağına düşmeden bu mekanizmayı kullanmak</h2>
+
+      <p>Marka dünyası etkisini yakalamak için stadyum turnesine veya uzun vadeli mağaza kiralarına ihtiyacınız yok. Gideri değişken tutarak yapıyı ödünç alın: takvimi yılda bir veya iki geçici fiziksel ritüel etrafında kurun, kendi mekanınızı kiralamak yerine mevcut yerel mekanlar ve kültür işletmecileriyle ortaklık yapın, karşılamayı ve ağırlamayı ana ürünle aynı özenle tasarlayın ve katılımcıların dijitalden gelen müşterilerden daha yüksek oranda elde tutulup tutulmadığını ölçün.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Tekrarlayan fiziksel bir ritüel sahiplenin:</strong> Takvimi bittiğinde ortadan kalkan imza bir etkinlik veya buluşma etrafında kurun ki kaçırmanın gerçek bir maliyeti olsun.</li>
-        <li><strong>Öncesindeki ve sonrasındaki saatleri tasarlayın:</strong> Mekana gelişi, yemeği, müziği ve odadaki insanları ana ürünle aynı özenle kurgulayın.</li>
-        <li><strong>Yerel kültürle bağ kurun:</strong> Kiralık bir otel balo salonuna logonuzu yapıştırmak yerine gerçek yerel üreticileri, mekanları ve kültürel figürleri işin içine katın.</li>
-        <li><strong>Yaşam tarzını görünür kılın:</strong> Katılımcılara çekmeye değer anlar verin ki kendi paylaşımları arkadaşlarına "orada olmalıyım" sinyalini taşısın.</li>
+        <li>Pine, B. J., II, &amp; Gilmore, J. H. (1998). "Welcome to the Experience Economy." <em>Harvard Business Review</em>, Temmuz–Ağustos 1998, 97–105.</li>
+        <li>Cyclingnews (Ekim 2024). "Rapha reports £21m annual loss with fewer new customers and RCC members as industry turbulence rages on" (Carpegna Ltd FY2023 UK Companies House bilançosu). <a href="https://www.cyclingnews.com/news/rapha-reports-pound21m-annual-loss-with-fewer-new-customers-and-rcc-members-as-industry-turbulence-rages-on/" target="_blank" rel="noopener noreferrer">https://www.cyclingnews.com/news/rapha-reports-pound21m-annual-loss-with-fewer-new-customers-and-rcc-members-as-industry-turbulence-rages-on/</a></li>
       </ul>
     `
   },
   "from-influencers-to-authorities": {
     title: "İçerik Üreticileri Sektörde Kalıcı Referans Noktasına Nasıl Dönüşür?",
-    excerpt: "Çoğu influencer algoritma değiştiğinde kaybolur. Rand Fishkin ve Gary Vaynerchuk isimlerinin arkasına kalıcı veri ve şirketler kurarak kalabalıktan nasıl ayrıldı?",
+    excerpt: "Çoğu influencer algoritma değiştiğinde kaybolur. Rand Fishkin ve Gary Vaynerchuk kişisel erişimi özgün veri ve kurumsal şirketlere nasıl dönüştürdü?",
     date: "29 Ara 2025",
     content: `
-      <p>2000'lerin başında plak şirketleri yeni bir Britney Spears üretmek için milyonlarca dolar harcadı. Jessica Simpson, JoJo ve bir düzine başka şarkıcı benzer prodüktörlerle, benzer koreografilerle ve benzer imajlarla piyasaya çıktı. Bazılarının hit şarkıları oldu. Ama herkesin kıyaslandığı ikon Britney kaldı.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Platforma bağımlı kişisel erişimin ekonomik kırılganlığı açıkça gözleniyor ve özgün veri veya işletme sahibi içerik üreticileri ile yalnızca sponsorluk ücretine dayananlar arasındaki fark hem medyada hem B2B pazarlarda net. Ana şerh şu: kurumsal bir şirket kurmak kitle büyütmekten tamamen farklı beceri ve sermaye gerektirir ve bu geçişi deneyenlerin çoğu başarısız olur.</p>
 
-      <p>İçerik üreticisi pazarı da birebir aynı şekilde ikiye ayrılıyor. Influencer'ların %99'u birbirinin kopyası sabah rutinleri ve kıyafet linkleri paylaşarak aynı denizde (sea of sameness) yüzüyor ve algoritma değiştiğinde kayboluyor. On yıl ayakta kalan küçük grup ise kişilik üzerinden yarışmayı bırakıp kendi alanında kalıcı referans noktasına dönüşüyor.</p>
+      <p>2000'lerin başında plak şirketleri yeni bir Britney Spears üretmek için milyonlarca dolar harcadı. Jessica Simpson, JoJo ve bir düzine başka pop şarkıcısı benzer prodüktörler, koreografiler ve paketlemeyle çıktı. Bazıları hit şarkılar yakaladı. Ama herkesin kıyaslandığı referans ikon Britney kaldı.</p>
 
-      <h2>Geçişi başaran iki küresel örnek</h2>
-      <p>Rand Fishkin 2004 yılında arama motorları üzerine bir blog yazarak ve beyaz tahta önünde "Whiteboard Friday" videoları çekerek başladı. Sponsorluk satan bir içerik üreticisi olarak kalmak yerine, üniversitelerde ders kitabı olarak okutulan O'Reilly SEO kitabını yazdı, Moz'u büyük bir yazılım şirketine dönüştürdü ve ardından SparkToro'yu kurdu. Bugün kurumsal pazarlama ekipleri ve sektör analistleri bütçe dağıtırken onun sıfır tıklamalı (zero-click) arama araştırmalarını kaynak gösteriyor. Pazar Rand'e kişiliği için para ödemiyor. Başka kimsede olmayan verisi için başvuruyor.</p>
+      <p>İçerik üreticisi ekonomisi birebir aynı fay hattından ayrılıyor. Çoğu influencer, bir platform algoritması değişip erişimlerini silene kadar birbirinin kopyası rutinler ve affiliate linkleri paylaşarak aynı denizde (sea of sameness) kalıyor. On yıl sonra hala ayakta kalan küçük azınlık ise kişiliğini saatlik kiralamayı bırakıp erken dikkatini kalıcı kurumsal varlıklara dönüştürüyor: özgün veri, yazılım veya faaliyet gösteren şirketler.</p>
 
-      <p>Gary Vaynerchuk 2006'da ailesinin içki dükkanı için YouTube'da şarap videoları çekerek başladı. O erken dikkati VaynerMedia'yı kurmak için kullandı; şirket bugün PepsiCo ve Johnson & Johnson gibi Fortune 500 markalarıyla geleneksel reklam holdinglerinin yanında yıllık strateji sözleşmeleri yürütüyor. Harvard Business School firması hakkında vaka analizleri yazıyor çünkü kişisel erişimini kurumsal bir metoda dönüştürdü.</p>
+      <h2>Mekanizma: platform bağımlılığı vs. özgün varlıklar</h2>
 
-      <h2>İkonları kopyalardan ayıran dört adım</h2>
-      <p>Aynılık denizinden çıkmak, bu haftanın algoritmasından daha uzun yaşayacak varlıklar inşa etmeyi gerektirir:</p>
+      <p>Ekonomik açıdan saf bir influencer, kontrol etmediği bir platformda dağıtım kiralayan emeğe bağlı bir yüklenicidir. Geliri iki kırılgan değişkene bağlıdır: kesintisiz kişisel üretim ve platformun o günkü sıralama algoritması. Popüler bir içerik formatını kopyalamanın giriş engeli sıfıra yakın olduğu için karlı her niş hızla yüzlerce benzer hesabı çeker; bu da sponsorluk fiyatlarını ve izleyici sadakatini aşağı iter.</p>
+
+      <p>Bu emtia tuzağından çıkmak, kiralık dikkatten kurumsal alıcılar için geçiş maliyeti (switching cost) yaratan, taklit edilmesi zor varlıklara geçmeyi gerektirir. İki küresel örnek bu köprüden geçmenin iki farklı yolunu gösteriyor.</p>
+
+      <p>Yapısal olarak en temiz örnek Rand Fishkin'dir. Fishkin 2004'te arama motorları üzerine blog yazarak ve Moz'da beyaz tahta önünde "Whiteboard Friday" eğitim videoları çekerek başladı. Sponsor metni okuyan tekil bir yorumcu olarak kalmak yerine, arama optimizasyonu üzerine standart O'Reilly başvuru kitabının ortak yazarı oldu, Moz'u büyük bir yazılım şirketine büyüttü ve ardından kitle araştırması yazılımı SparkToro'yu kurdu. Pazarın bugün onunla nasıl ilişki kurduğuna bakın: Temmuz 2024'te Fishkin, Datos tıklama akışı verisiyle SparkToro Sıfır Tıklamalı Arama (Zero-Click Search) Çalışmasını yayınladı ve ABD'deki her 1.000 Google aramasında yalnızca 360 tıklamanın açık web'e gittiğini (AB'de 1.000'de 374) belgeledi. Kurumsal pazarlama ekipleri ve sektör analistleri bütçe dağıtırken bu araştırmaya atıf yapıyor. Kimse SparkToro'yu yalnızca Fishkin'in kişisel sempatisi için satın almıyor; kendi başlarına üretemeyecekleri özgün veri ve yazılım için ödeme yapıyorlar.</p>
+
+      <p>Gary Vaynerchuk daha büyük ölçekli, ajans odaklı bir yolu gösteriyor. 2006'da ailesinin içki dükkanı için YouTube'da günlük şarap incelemeleri (<em>Wine Library TV</em>) çekerek başladı ve o erken internet dikkatini Fortune 500 markalarına geleneksel reklam holdinglerinin yanında kurumsal sözleşmelerle hizmet veren VaynerMedia'ya dönüştürdü. Kişisel markası şirketiyle hala sıkı bağlı olsa da ticari sözleşme artık tek seferlik bir influencer sponsorluğu değil; kurumlar çalışan bir ekibe ve metodolojiye ödeme yapıyor.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>"Bir SaaS şirketi veya küresel ajans kur" hedefini tüm içerik üreticileri için evrensel reçete gibi sunmanın iki ciddi kör noktası var.</p>
+
+      <p>Birincisi, hayatta kalma yanlılığı (survivorship bias) ve operasyonel iflas riski. Rand Fishkin ve Gary Vaynerchuk'u başardıkları için hatırlıyoruz. Yazılım aracı, giyim markası veya ajans kurmaya kalkıp birikimini yakan yüzlerce popüler içerik üreticisini unutuyoruz; çünkü bordro, yazılım geliştirme ve kurumsal satış yönetmek ilgi çekici video çekmekten tamamen farklı bir beceri seti ister. Pek çok içerik üreticisi için düşük giderli, yüksek marjlı yalın bir solo medya işi olarak kalmak, 100 kişilik bir şirketi yönetmekten çok daha yüksek kişisel kar ve daha düşük stres üretir.</p>
+
+      <p>İkincisi, kişilik kurumdan her zaman temiz biçimde ayrılmaz. Müşteriler sırf ünlü kurucuya erişmek için sözleşme imzalıyorsa şirket kurucusu olmadan ölçeklenmekte veya satışta zorlanır. Saf eğlence ikonları da (pop müzikte Britney Spears gibi) kültürel ağırlığın B2B veri ürünü gerektirmediğini gösterir; eğlence kategorilerinde ayırt edici yaratıcı sesin kendisi kıt varlıktır.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? 10 yıllık içerik üreticisi kohortlarında yapılan uzun vadeli gelir çalışmaları, yalnızca reklam ve sponsorlukla çalışan solo içerik üreticilerinin 10 yıllık toplam net kazançta ve kariyer ömründe dikkatini kendi yazılımına veya ürün şirketine yatıranlarla eşit ya da daha yüksek performans gösterdiğini ortaya koyarsa görüşümü revize ederim.</p>
+
+      <h2>Kalıcı ağırlığı geçici sıçramadan ayıran test</h2>
+
+      <p>İster içerik üreticisi ister kurucu liderli bir marka olun, pratik test basittir: 90 gün boyunca sosyal medyada tek bir paylaşım yapmasanız bile insanlar verinizi kullanmaya, çerçevenize atıf yapmaya veya ekibinize ödeme yapmaya devam eder mi? Yanıt evetse gerçek sektör ağırlığı kurmuşsunuzdur. Yanıt hayırsa başkasının algoritmasından dikkat kiralıyorsunuzdur.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Özgün veri veya metot yayınlayın:</strong> Sektördeki diğer profesyonellerin kaynak göstermek zorunda kalacağı araştırmalar yapın, yazılım geliştirin veya referans kılavuzu yazın.</li>
-        <li><strong>Sponsor metni okumaktan sahipliğe geçin:</strong> Müşterilerin kitlenizin gözlerini kiralamak yerine doğrudan sonuç için para ödediği bir ürün, ajans veya araç kurun.</li>
-        <li><strong>Sektör abartılarına karşı net duruş alın:</strong> Fishkin, herkes alkış tutarken girişim sermayesi tuzakları ve platformların veri manipülasyonu hakkında açıkça yazarak kurumsal güven kazandı.</li>
-        <li><strong>Yüzünüzden daha büyük bir ekip kurun:</strong> Her gün video paylaşmadığınızda bile değer üretmeye devam eden bir şirket veya metodoloji oluşturun.</li>
+        <li>Fishkin, R. (1 Temmuz 2024). "2024 Zero-Click Search Study: For every 1,000 EU Google Searches, only 374 clicks go to the open web; in the US, it's 360." <em>SparkToro</em> (Datos verisiyle). <a href="https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/" target="_blank" rel="noopener noreferrer">https://sparktoro.com/blog/2024-zero-click-search-study-for-every-1000-us-google-searches-only-374-clicks-go-to-the-open-web-in-the-eu-its-360/</a></li>
       </ul>
     `
   },
@@ -1227,29 +1286,45 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "predicting-influence-decay": {
     title: "Kötü Bir Marka İş Birliğini Başlamadan Önce Nasıl Anlarsınız?",
-    excerpt: "Kozmetik markaları ürünle hiçbir DNA uyumu olmayan, her yerde görünen aynı yüzlerle çalışmaya devam ediyor. Kampanya batmadan önce yapılacak 4 kontrol.",
+    excerpt: "Tek bir kozmetik influencer'ı bir çeyrekte altı alakasız markayı tanıttığında, yükleme teorisi güven çöküşünü ilk video çıkmadan öngörür.",
     date: "28 Ara 2025",
     content: `
-      <p>Bugün herhangi bir büyük pazarda Instagram'ı açın ve bir hafta boyunca kozmetik reklamlarını izleyin. Birebir aynı beş influencer'ın Pazartesi lüks bir Fransız serumunu, Perşembe market maskarasını, Cumartesi saç ekim kliniğini ve Pazar günü hızlı moda alışverişini tanıttığını göreceksiniz. Bu markaların hiçbirinin müşterisi veya marka DNA'sı birbiriyle örtüşmüyor.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Hem çoklu ürün tavsiyeleri üzerine klasik tüketici psikolojisi deneyleri hem de influencer-marka uyumu üzerine modern ampirik çalışmalar, aşırı tüketilmiş ve uyumu düşük hesapların sert bir güvenilirlik erozyonu yaşadığını doğruluyor. Temel istisna, derin ikna yerine basit isim hatırlanırlığının öne çıktığı düşük katılımlı kitle ürünleridir.</p>
 
-      <p>Kozmetik pazarlama ekipleri ajans sunumunda güvenli göründüğü için bu yüzleri kiralamaya devam ediyor. Böyle kurgulanan bir kampanya gördüğümde, daha ilk video yayınlanmadan ticari rakamların çökeceğini biliyorum.</p>
+      <p>Herhangi bir büyük pazarda bir hafta boyunca Instagram'daki kozmetik reklamlarını izleyin. Birebir aynı birkaç yüzün Pazartesi lüks bir Fransız serumunu, Perşembe market maskarasını, Cumartesi saç kliniğini ve Pazar günü hızlı moda alışverişini tanıttığını göreceksiniz. Bu markaların hiçbirinin alıcısı, fiyat katmanı veya ürün DNA'sı birbiriyle örtüşmüyor.</p>
 
-      <h2>Aşırı tüketilmiş yüzler neden satış yapamaz?</h2>
-      <p>Her yerde görünen bir içerik üreticisi satış gücünü iki öngörülebilir nedenle kaybeder:</p>
+      <p>Pazarlama ekipleri büyük takipçi sayıları ajans sunumunda güvenli göründüğü için bu aşırı tüketilmiş yüzlerle çalışmaya devam ediyor. Böyle kurulan her iş birliğinde, daha ilk video çekilmeden ticari performansın düşük kalacağını öngörebilirsiniz.</p>
 
-      <p><strong>1. Reklam panosu körlüğü:</strong> Aynı yüz bir ayda cilt bakımı, banka, atıştırmalık ve GSM operatörü dahil on kampanyada göründüğünde, izleyiciler o kişiyi belirli bir zevkle ilişkilendirmeyi bırakır. Görsel duvar kağıdına dönüşürler. İnsanlar klibi on saniye izler ve bir saat sonra hangi ruj markasının ödeme yaptığını hatırlayamaz.</p>
+      <h2>Mekanizma: yükleme teorisi ve tavsiye sulanması</h2>
 
-      <p><strong>2. Sıfır DNA eşleşmesi:</strong> Bir içerik üreticisi kitlesini gürültülü magazin tartışmalarıyla veya genel komediyle topladıysa, onu minimalist bir klinik cilt bakımı kampanyasına koymak iki tarafı da bozar. Takipçileri 90 dolarlık klinik serum almaz; markanın mevcut müşterileri ise şirketin standartlarını neden düşürdüğünü sorgular.</p>
+      <p>1994 yılında Carolyn Tripp, Thomas D. Jensen ve Les Carlson, <em>Journal of Consumer Research</em> dergisinde "Ünlülerin Çoklu Ürün Tavsiyelerinin Tüketici Tutum ve Niyetlerine Etkisi" (The Effects of Multiple Product Endorsements by Celebrities on Consumers' Attitudes and Intentions) başlıklı klasik çalışmalarını yayınladı. Tek bir ünlünün tanıttığı farklı ürün sayısı arttıkça tüketici güveninin nasıl değiştiğini, reklamın kaç kez gösterildiğinden bağımsız olarak test ettiler.</p>
 
-      <blockquote>"Aynı içerik üreticisi bu ay zaten dört reklam panosundaysa, beşinci için ödeme yapmak sadece kafa karışıklığı satın alır."</blockquote>
+      <p>Bulguları netti: tek bir kişinin tanıttığı ürün sayısı arttıkça tüketicinin o kişiye dair güvenilirlik, sempati ve reklama yönelik tutum puanları belirgin biçimde düşüyordu. Derinlemesine görüşmeler içeren ikinci çalışmalarında psikolojik mekanizmayı yükleme teorisi (attribution theory) üzerinden açıkladılar. Alıcı bir içerik üreticisinin kendi gerçek rutinine uyan tek bir ürünü tanıttığını gördüğünde bu tavsiyeyi gerçek ürün beğenisine bağlar. Aynı kişinin cilt bakımı, banka, atıştırmalık ve operatör dahil dört, altı veya on alakasız markayı tanıttığını gördüğünde ise zihinsel yükleme tamamen tersine döner: alıcı ortada yalnızca finansal çıkar olduğu sonucuna varır. İzleyici tavsiyenin inançla değil parayla yapıldığına kanaat getirdiği anda ikna gücü çöker.</p>
 
-      <h2>Sözleşme imzalamadan önce marka uyumunu nasıl denetliyorum?</h2>
-      <p>Bir kozmetik veya yaşam tarzı iş birliğini onaylamadan önce dört kontrol yapıyorum:</p>
+      <p>Yaklaşık otuz yıl sonra modern içerik üreticisi verileri aynı sınırı doğruladı. Fine F. Leung, Flora Fang Gu ve Robert W. Palmatier 2022 <em>Journal of Marketing</em> çalışmalarında takipçi-marka uyumu ile ticari paylaşım sıklığının etkinlik üzerinde ters U şeklinde bir eğri çizdiğini gösterdi. Gürültülü bir magazin veya genel komedi figürünü minimalist klinik bir cilt bakımı kampanyasına koymak iki taraftan da kaybeder: takipçileri 90 Euro'luk klinik serum alıcısı değildir ve markanın mevcut müşterileri bu uyumsuzluğu kalite standardında düşüş olarak okur.</p>
+
+      <h2>Çöküş sağlıklı izlenme sayılarının arkasına nasıl saklanır?</h2>
+
+      <p>Etki aşınmasını marka yöneticileri için tuzak haline getiren şey, ticari güven öldükten çok sonra bile yüzeydeki izlenmelerin yüksek kalabilmesidir. İzleyiciler eğlenceli bir kişinin hikayelerini izlemeye devam eder. Sadece sponsorlu bölümü zihnen sessize almayı öğrenmişlerdir. Ajans raporu hala 300.000 izlenme gösterdiği için marka, içerik üreticisinin görsel duvar kağıdına dönüştüğünü fark etmek yerine açılış sayfasını veya sezonu suçlar.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Aşırı tüketilmiş içerik üreticilerini kara listeye almaya karşı iki haklı itiraz var.</p>
+
+      <p>Birincisi, düşük katılımlı kategorilerde saf görünürlük. Yükleme teorisi, alıcının 90 Euro'luk klinik serum, finansal ürün veya uzmanlık gerektiren bir bakım ürünü seçerken risk azaltmaya ihtiyaç duyduğu durumlarda belirleyicidir. 2 Euro'luk bir soğuk çayda, kitle atıştırmalığında veya genel bayram indiriminde ise alıcı derin güvenilirlik aramaz; yalnızca başparmağını durdurup markayı hatırlatacak tanıdık bir yüz yeterlidir. Düşük katılımlı FMCG kategorilerinde herkes para aldığını bilse bile her yerde görünen bir ünlü hala verimli raf hatırlanırlığı üretebilir.</p>
+
+      <p>İkincisi, katı münhasırlık (exclusivity) maliyetidir. Üst düzey bir isimden altı ay boyunca tüm rakip güzellik veya yaşam tarzı sponsorluklarını reddetmesini istemek sözleşme ücretini ciddi biçimde artırır. Kısa bir sezonluk lansman yapan mütevazı bütçeli bir marka için 2 katı münhasırlık primi ödemek, ROI'yi akışı başka markalarla paylaşmaktan daha hızlı bozabilir.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Yüksek değerlendirme gerektiren güzellik ve cilt bakımı kategorilerinde yapılan kontrollü dönüşüm artışı testleri, yoğun sponsorlu çok markalı influencer'ların harcanan her dolar başına seçici ve kategori münhasırı uzmanlarla eşit veya daha yüksek artımlı satış ürettiğini gösterirse yaklaşımımı güncellerim.</p>
+
+      <h2>Bir kozmetik veya yaşam tarzı iş birliğini onaylamadan önce yaptığım dört kontrol</h2>
+
+      <p>Sözleşme imzalamadan önce hesabın son 90 günlük akışını çıkarın ve tanıttığı farklı marka sayısını sayın; tek bir çeyrekte doğrudan bir rakibi veya birbiriyle alakasız dörtten fazla kategoriyi tanıttıysa masadan kalkın. Estetik ve fiyat katmanını katı biçimde eşleştirin; klinik markalar genel magazin hesaplarıyla değil içerik odaklı eğitmenlerle çalışmalıdır. Ürün fiyatına göre en az 60 ila 180 günlük net bir kategori münhasırlığı pazarlığı yapın. Son olarak, kimse para teklif etmeden önce de ürün kategoriniz hakkında organik olarak konuşan isimlere öncelik verin.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Son 90 günün reklamlarını çıkarın:</strong> İçerik üreticisinin son çeyrekte tanıttığı her markayı listeleyin. Doğrudan bir rakiple veya birbiriyle alakasız dörtten fazla kategoriyle çalıştıysa masadan kalkın.</li>
-        <li><strong>Estetik ve fiyat katmanını eşleştirin:</strong> Klinik markaları içerik maddelerine odaklanan uzmanlarla, renkli kitle kozmetiğini ise yüksek enerjili makyaj sanatçılarıyla eşleştirin.</li>
-        <li><strong>Kategorinizde münhasırlık (exclusivity) satın alın:</strong> Kampanyadan sonra en az altı ay boyunca rakip güzellik markalarını tanıtmasını sözleşmeyle engelleyin.</li>
-        <li><strong>Organik geçmişe bakın:</strong> Herhangi bir marka para teklif etmeden önce de sizin ürün kategoriniz hakkında konuşan insanlarla çalışın.</li>
+        <li>Tripp, C., Jensen, T. D., &amp; Carlson, L. (1994). "The Effects of Multiple Product Endorsements by Celebrities on Consumers' Attitudes and Intentions." <em>Journal of Consumer Research</em>, 20(4), 535–547. <a href="https://ideas.repec.org/a/oup/jconrs/v20y1994i4p535-47.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/oup/jconrs/v20y1994i4p535-47.html</a></li>
+        <li>Leung, F. F., Gu, F. F., &amp; Palmatier, R. W. (2022). "Influencer Marketing Effectiveness." <em>Journal of Marketing</em>, 86(6), 93–115. <a href="https://ira.lib.polyu.edu.hk/handle/10397/95941" target="_blank" rel="noopener noreferrer">https://ira.lib.polyu.edu.hk/handle/10397/95941</a></li>
       </ul>
     `
   },
