@@ -97,137 +97,212 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "lifelog-facebook-and-voluntary-tracking": {
     title: "Veri Takibi Nasıl Gönüllü Hale Geldi?",
-    excerpt: "Pentagon LifeLog projesini 4 Şubat 2004'te, tam Facebook'un açıldığı gün kapattı. Devletin kuramadığı veri tabanına milyarlarca insan neden gönüllü oldu?",
+    excerpt: "Pentagon LifeLog'u 4 Şubat 2004'te, tam Facebook'un açıldığı gün kapattı. Teşvik çerçevesi, sosyal statü ve akıllı telefonlar takibi nasıl gönüllü kıldı?",
     date: "20 Nis 2026",
     content: `
-      <p>4 Şubat 2004 günü Pentagon, LifeLog adlı araştırma projesini resmen kapattı. Aynı gün öğleden sonra Mark Zuckerberg, Harvard'daki yurt odasından TheFacebook'u yayına aldı.</p>
+      <p><strong>Güven düzeyi: Çalışma görüşü.</strong> Tarihsel zaman çizelgesi ve düzenleyici kurum kayıtları net; devlet eliyle veri toplama ile sosyal statü ödülü arasındaki teşvik farkı açıkça gözleniyor. Tartışmaya açık kalan nokta, platformlara kitlesel katılımın ne kadarının gönüllü veri paylaşımından, ne kadarının gerçek gizlilik sunan alternatiflerin yokluğundan kaynaklandığı.</p>
 
-      <p>Komplo teorileriyle ilgilenmiyorum. İki olay arasında doğrudan bir devir teslim olduğunu gösteren hiçbir resmi belge yok. Bir pazarlamacı olarak beni ilgilendiren kısım şu: Devletin kurmaya çalıştığı versiyon altı ayda tepkilerden çökerken, ticari versiyona neden üç milyar insan kendi isteğiyle kayıt oldu?</p>
+      <p>4 Şubat 2004 günü <em>Wired</em> muhabiri Noah Shachtman, Pentagon'un araştırma kurumu DARPA'nın LifeLog adlı projeyi aniden iptal ettiğini duyurdu. Aynı gün öğleden sonra Mark Zuckerberg, Harvard'daki yurt odasından TheFacebook'u yayına aldı.</p>
 
-      <h2>DARPA ne kurmaya çalışıyordu?</h2>
+      <p>Komplo teorileriyle hiç ilgilenmiyorum. DARPA'nın iptal kararını Zuckerberg'in lansmanına bağlayan hiçbir kamusal kanıt yok. Bir ekonomist ve pazarlamacı olarak beni asıl ilgilendiren çok daha verimli bir soru var: Kamuoyu devletin kurmaya çalıştığı sürekli yaşam kaydı projesini bir yıldan kısa sürede kapattırırken, milyarlarca insan aynı veritabanının ticari versiyonunu neden kendi eliyle ve bedavaya inşa etti?</p>
 
-      <p>2003 ortasında program yöneticisi Douglas Gage, DARPA bünyesinde LifeLog projesini başlattı. Amaç, bir insanın tüm günlük hayatını tek bir dijital veri tabanında toplamaktı. Her telefon görüşmesi, her e-posta, her GPS koordinatı, her kredi kartı harcaması ve dinlenen her şarkı.</p>
+      <h2>Mekanizma: teşvik çerçevesi ve mahremiyet paradoksu</h2>
 
-      <p>Askeri araştırmacılar bu veri setini, yazılımların insan karar mekanizmasını taklit edebilmesi için istiyordu. Gazeteciler ve mahremiyet savunucuları 2003 sonunda projeyi öğrendi ve sert bir kampanya başlattı. Kimse devletin kendisi hakkında her şeyi hatırlayan bir günlük tutmasını istemiyordu. DARPA, 4 Şubat'ta projeyi iptal etti.</p>
+      <p>Ekonomistler, insanların mahremiyete verdiklerini söyledikleri değer ile küçük kolaylıklar karşılığında fiilen paylaştıkları veri arasındaki kopukluğa mahremiyet paradoksu (privacy paradox) der. LifeLog ile erken dönem sosyal medya arasındaki farkta bu paradoksu birlikte çalışan iki mekanizma tetikledi: asimetrik teşvik çerçevesi ve veri toplamanın anlık sosyal ödülle paketlenmesi.</p>
 
-      <h2>İnsanlar ticari versiyona neden gönüllü oldu?</h2>
+      <p>2003 ortasında DARPA program yöneticisi Douglas Gage, bir bireyin günlük hayatının tüm izlerini tek bir veri tabanında toplamak amacıyla LifeLog projesini başlattı. Proje, yapay zeka modellerinin karar alma süreçlerini öğrenebilmesi için telefon görüşmelerini, e-postaları, fiziksel hareketleri, alışverişleri ve medya tüketimini kaydetmeyi hedefliyordu. 2003 sonu ve 2004 başında mahremiyet savunucuları ve gazeteciler projeyi gündeme taşıdığında, sade vatandaşın elde edeceği algılanan fayda sıfırken devlet tarafından fişlenme riski devasa görünüyordu. Kamuoyu ve siyasi baskı karşısında DARPA 4 Şubat 2004'te projeyi iptal etti.</p>
 
-      <p>İnsanlar devlet veri tabanına karşı dişe diş mücadele etti. Ardından birebir aynı kişisel geçmişi ticari bir web sitesine bedavaya, kendi elleriyle yazdılar; savunma veri şirketi Palantir'in de kurucu ortağı olan Peter Thiel gibi erken yatırımcılar bu büyümeyi finanse etti.</p>
+      <p>Ticari sosyal ağlar bu ilk dirençle hiç karşılaşmadı çünkü ödül yapısını tersine çevirdiler. Kimse kullanıcıdan "hedefleme modelini eğitmek için davranış verisi yükle" diye istemez. Bunun yerine platform bir sosyal profil, kampüs çevresine anlık erişim ve görünür bir sosyal onay tablosu sunar. Davranışsal iktisat bu farkı hiperbolik iskonto (hyperbolic discounting) ile açıklar: insanlar bugünkü somut ve anlık bir ödülü, yıllar sonra ortaya çıkabilecek belirsiz ve soyut bir maliyetten çok daha ağır tartar. Anlık fayda net ve sosyal, veri maliyeti ise soyut ve görünmez olduğunda kısa vadeli kararlar sistematik olarak paylaşım yönünde çıkar.</p>
 
-      <p>Çünkü ortadaki teşvik (incentive) değişmişti.</p>
+      <p>İşin içinde ikinci bir ekonomik güç daha var: veri kaydetmenin marjinal maliyetinin çökmesi. Klasik bir ankette veya devlet kaydında kendi davranışınızı bildirmek zahmetli bir iştir. Her soru sürtünme yaratır ve yüksek sürtünme sorgulama doğurur. Bir yazılım arayüzü kişisel bildirimleri arkadaşlarla konuşmanın, bir mekana giriş yapmanın veya fotoğraf gezmenin yan ürününe çevirdiğinde, bir davranış verisi üretmenin marjinal çabası sıfıra iner. Kullanıcılar bir gözetim dosyası doldurduklarını hissetmez; sosyal hayatlarını sürdürdüklerini hisseder.</p>
 
-      <p>Big Brother ve Biri Bizi Gözetliyor gibi yarışmalar, beş yıl boyunca izleyiciyi özel hayatı kamusal bir sahneye çevirmeye hazırlamıştı. İzlenmek bir ceza olmaktan çıkıp statüye dönüştü. Facebook 2006'da Haber Kaynağı'nı (News Feed) ve 2009'da Beğen (Like) butonunu eklediğinde, yüklenen her fotoğraf ve yazılan her durum güncellemesi çevrenizden anında görünür bir puan getirmeye başladı.</p>
+      <p>Girişim sermayesi bu ticari asimetriyi ilk günden gördü. 2004 ortasında PayPal kurucu ortağı Peter Thiel, Facebook'a 500.000 dolarlık ilk büyük dış yatırımı yaptı; bu yapı ileride Facebook'un halka arz (S-1) belgelerinde ve finans basınında yer aldı. Thiel aynı zamanda savunma ve istihbarat kurumlarına veri analizi yazılımı üreten Palantir Technologies'in de kurucu ortağıydı. Aynı yatırımcı sınıfının iki işi de neden çok iyi anladığını görmek için komplo teorisine gerek yok: ilişkilerin ve davranışların yapılandırılmış grafikleri, müşteri ister bir devlet kurumu ister bir reklamveren olsun muazzam bir ekonomik değer taşır.</p>
 
-      <blockquote>"İnsanlar adını 'veri tabanı' koyduğunuz takip sistemini reddeder; adını 'profil' koyduğunuzda ise içine girmek için sıraya girer."</blockquote>
+      <h2>Takip görünür olduğunda kullanıcılar aslında direndi</h2>
 
-      <h2>Telefon masadan cebimize indiğinde</h2>
+      <p>Kullanıcıların ilk günden beri izlenmeyi sevdiğini söylemek kolaycı bir yorum olur. Tarihsel kayıtlar tam tersini gösteriyor: takip mekanizması net bir fayda sunmadan gözle görülür biçimde rahatsız edici hale geldiğinde kullanıcılar sert tepki verdi.</p>
 
-      <p>2004 yılında hayatınızı internete kaydetmek hala zahmetliydi. Masaya oturmanız, dijital fotoğraf makinesini kabloyla bilgisayara bağlamanız ve klavyeden yazmanız gerekiyordu.</p>
+      <p>5 ve 6 Eylül 2006'da Facebook, Haber Kaynağı (News Feed) ve Mini-Feed özelliklerini yayına aldı. Daha önce ilişki durumunuzu değiştirdiğinizde veya bir gruba katıldığınızda bunu görmek için birinin profilinize tıklaması gerekiyordu. Haber Kaynağı ise her mikro hareketi tüm çevrenize otomatik olarak yayınlamaya başladı. Tepki anında ve sert oldu. <em>The Guardian</em>'ın 8 Eylül 2006 ve <em>The Harvard Crimson</em>'ın 11 Eylül 2006 tarihli haberlerinde belgelendiği üzere, yüz binlerce kullanıcı bu özelliği izinsiz gözetim diye niteleyen protesto gruplarına katıldı ve kapatılmasını istedi.</p>
 
-      <p>2007 ile 2010 arasında iPhone ve Android bu zahmeti ortadan kaldırdı. Takip cihazı cebimize girdi. Uygulamalar sizin bir şey yazmanızı beklemek yerine nereye yürüdüğünüzü, başparmağınızın bir videoda kaç milisaniye duraksadığını ve sabah kaçta uyandığınızı kendiliğinden kaydetmeye başladı.</p>
+      <p>Sonrasında ne olduğuna dikkat edin. Facebook Haber Kaynağı'nı kaldırmadı. Zuckerberg lansman şekli için özür diledi ve kullanıcıların neyin görüneceğini seçebileceği gizlilik ayarları ekledi. Birkaç hafta içinde protestolar söndü; çünkü Haber Kaynağı, profilleri tek tek tıklamaktan çok daha yüksek bir sosyal uyarılma hızı sunuyordu. Facebook Şubat 2009'da Beğen (Like) butonunu eklediğinde sosyal onayı tek tıklamaya sıkıştırdı. Yüklenen her fotoğraf ve durum güncellemesi çevreden sayısal bir ödül getirmeye başladı ve gönüllü bildirim günlük bir alışkanlığa dönüştü.</p>
 
-      <h2>Bugünün pazarlamacıları bundan ne çıkarmalı?</h2>
+      <p>Kültürel normlar da yazılımla birlikte kaydı. 2000'lerin başında <em>Big Brother</em> ve <em>The Real World</em> gibi reality şovlar, özel anlarda izlenmenin utanç yerine statü getirebileceği fikrini çoktan normalleştirmişti. 2007 ile 2010 arasındaki akıllı telefon geçişi fiziksel sürtünmeyi kaldırarak süreci tamamladı. 2004'te gününüzü kaydetmek masaya oturmayı, fotoğraf makinesini USB'ye takmayı ve klavyeden yazmayı gerektiriyordu. GPS sensörleri, kameralar ve akışlar cebe indiğinde pasif telemetri bilinçli girişin yerini aldı. Uygulamalar artık bir şey paylaşmanızı beklemek zorunda değildi; konumu, bir videoda bekleme süresini ve kaydırma hızını kesintisiz ölçebiliyordu.</p>
 
-      <p>Bugünkü tüm reklam platformları ve üretken yapay zeka modelleri, DARPA'nın 2003'te toplamak istediği o davranışsal izlerin üzerinde çalışıyor. Markaların birinci taraf veri (first-party data) toplama kurgularını denetlerken bu tarihten dört ders çıkarıyorum:</p>
+      <p>Aktif paylaşımdan pasif telemetriye geçiş verinin ekonomisini tamamen değiştirdi. Aktif paylaşımlar bir kişinin çevresine nasıl görünmek istediğini yansıtır ve öz-sunum yanlılığı taşır. Pasif sinyaller ise (başparmağın bir ürün videosunda kaç milisaniye duraksadığı veya telefonun Cumartesi akşamları hangi semtlere gittiği) kullanıcının bilinçli olarak beyan etmediği tercihleri açığa çıkarır. Bir reklam açık artırması için pasif davranış izi profil alanlarından çok daha güçlü bir öngörücüdür; çünkü insanlar kendileri hakkında ne söylediklerini özenle seçerken ekranı ne hızda kaydırdıklarını nadiren kurgular.</p>
 
+      <h2>Ticari ölçek ve rıza gerilimi</h2>
+
+      <p>Facebook 1 Şubat 2012'de ABD Menkul Kıymetler ve Borsa Komisyonu'na (SEC) Form S-1 halka arz başvurusunu sunduğunda, gönüllü profil şimdiye kadar kurulmuş en karlı veri işlerinden birine dönüşmüştü. On iki yıl sonra Meta Platforms'un 2024 yılı Form 10-K raporu, 2023'teki 131,948 milyar dolardan yüzde 22 artarak 160,633 milyar dolara ulaşan yıllık reklam geliri açıkladı.</p>
+
+      <p>Düzenleyici kurumlar sonunda kullanıcıların ne paylaştığını sandığı ile platformların bunu nasıl paraya çevirdiği arasındaki uçuruma müdahale etti. 19 Eylül 2024'te ABD Federal Ticaret Komisyonu (FTC), Aralık 2020'de dokuz büyük sosyal medya ve video yayın şirketine gönderilen 6(b) inceleme emirlerine dayanan raporunu yayınladı. FTC, bu şirketlerin kişisel verileri paraya çevirmek için geniş kapsamlı ticari gözetim yürüttüğü, buna karşılık zayıf gizlilik kontrolleri sunduğu sonucuna vardı.</p>
+
+      <p>Bu tablo, benim <a href="/article/death-of-classical-advertising-cross-brand">Tek Kategorili Hedefleme Neden Duvara Toslar?</a> yazımdaki savımla gerçek bir gerilim yaratıyor; orada rekabet etmeyen markaların seyahat, yeme-içme ve perakende arasında müşteri deneyimini bağlamasını savunuyorum. Bu gerilimi gizlemek yerine dürüstçe ortaya koymak istiyorum. Bir tüketici markası müşteriyi mağazadan otele kadar takip etmek için konum kayıtları topluyor veya üçüncü taraf veri aracılarından davranış profilleri satın alıyorsa, burada eleştirdiğim gözetim oyununun aynısını yalnızca daha kötü bir yazılımla oynuyor demektir.</p>
+
+      <p>Faydalı birinci taraf kişiselleştirme ile ticari gözetim arasındaki tek savunulabilir sınır, kullanıcının onay vermeden önce ortadaki takası net biçimde görüp görmediğidir. Şeffaf bir ayrıcalık karşılığında iki bilinen iş ortağı arasında açık onaylı hesap bağlama ve minimum veri paylaşımı kullanıcı iradesine saygı gösterir. Sessiz siteler arası takip, şeffaf olmayan veri aracısı zenginleştirmesi veya "ya tüm çerezleri kabul et ya da fazla öde" duvarları ise göstermez. Bu sınırı bulanıklaştıran pazarlamacılar, eninde sonunda daha sert regülasyon veya müşteri kaybıyla geri ödemek zorunda kalacakları bir güven borcu alırlar.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Sosyal platformları "gönüllü gözetim ürünü" olarak çerçevelemeye karşı iki güçlü itiraz var ve ikisinin de en iyi haliyle söylenmesi gerekiyor.</p>
+
+      <p>Birincisi, tüketici fazlası (consumer surplus) argümanı. İnsanlar Facebook, Instagram veya YouTube'a reality şovlar yüzünden izlenmekten hoşlandıkları için katılmadı. Ücretsiz küresel mesajlaşma, yurt dışındaki aileyle fotoğraf paylaşımı, etkinlik koordinasyonu ve küçük işletme keşfi gerçek ve devasa bir fayda yarattığı için katıldı. LifeLog gibi bir Pentagon veritabanı sade vatandaşa sıfır günlük fayda sunuyordu. İkisini yalnızca "çerçeveleme" farkı varmış gibi kıyaslamak, ticari ağların ürettiği gerçek koordinasyon değerini hafife alır. Bu bakış açısına göre davranış verisi, insanların pahalı bir küresel iletişim altyapısını sıfır dolara kullanmak için rasyonel olarak ödediği fiyattı.</p>
+
+      <p>İkincisi, dayatılmış varsayılan (coerced default) itirazı. Yazım gönüllü benimsemeyi vurguluyor; oysa kullanıcılara ürünü kaybetmeden takibi kapatabilecekleri temiz ve düşük sürtünmeli bir seçenek sunulduğunda büyük bir kesim bunu hemen kullanıyor. Apple 2021'de Uygulama Takibi Şeffaflığı (ATT) ekranını getirdiğinde iPhone kullanıcılarının açık çoğunluğu uygulamalar arası takibi reddetti. Benzer şekilde şifreli mesajlaşma uygulamaları ve reklam engelleyiciler istikrarlı biçimde büyüdü. Bu da kullanıcıların sürekli davranış takibine hiçbir zaman gerçekten rıza göstermediğini, yalnızca geçiş maliyetleri yüksek ve kapatma ayarları gizli olduğu için katlandığını düşündürüyor.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Büyük sosyal ağların (kullanıcı başına yıllık reklam gelirine yakın şeffaf bir fiyatla sunulan) reklamsız ve sıfır takipli ücretli abonelik paketleri, aktif kullanıcıların yüzde 20 ila 30'unun üzerinde kitlesel benimsemeye ulaşırsa bu, paketi çözdüğünüzde tüketicilerin mahremiyet için doğrudan ödeme yapmaya gerçekten istekli olduğunu kanıtlar. Tersine, açıkça sunulduğu halde ücretli gizli paketler yüzde 2'nin altında küçük bir niş olarak kalırsa, mahremiyet paradoksu yalnızca varsayılan ayarlardan daha derindir.</p>
+
+      <h2>Bu tarih birinci taraf veri tasarımımı nasıl değiştiriyor?</h2>
+
+      <p>Bugün markalara birinci taraf veri (first-party data) toplama konusunda danışmanlık verirken LifeLog'dan Facebook'a uzanan bu tarihi pratik bir kısıt olarak görüyorum. Müşteriler CRM tablonuzu temizlemek için doğru veri vermez. Bilgiyi yalnızca anlık fayda açık ve orantılı olduğunda paylaşırlar: beden ölçüsünü kaydetmek, ödemeyi hızlandırmak veya talep ettikleri bir hizmeti iyileştirmek için.</p>
+
+      <p>Kendi ürününüzün içindeki pasif davranış sinyalleri (örneğin hangi beden rehberinde duraksadıkları veya kurulumun hangi adımında çıktıkları) uzun kayıt anketlerinden çok daha güvenilirdir. Buna karşılık müşterinin özel gezinme izini agresif bir yeniden hedefleme reklamında yüzüne vurmak, 2006 Haber Kaynağı isyanını tetikleyen o görünürlük sınırını aşar. Son olarak modelin kime ait olduğunu unutmayın: merkezi bir reklam platformuna geri beslediğiniz her dönüşüm sinyali, o platformun teklif motorunu rakipleriniz için de eğitir. En değerli müşteri kayıtlarınızı kendi altyapınızda tutun, onları şeffaf faydayla kazanın ve kullanıcının fark etmemesine dayanan her takip hilesinin bir gün regülasyonla kapanacağını varsayın.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Anında sosyal veya pratik bir karşılık verin:</strong> Müşteriler sizin CRM tablonuzu zenginleştirmek için form doldurmaz. Veriyi, akışlarını anında kişiselleştirdiğinde, beden ölçüsünü kaydettiğinde veya onlara somut bir kolaylık sağladığında paylaşırlar.</li>
-        <li><strong>Anket cevaplarına değil, pasif davranışa bakın:</strong> Bir kullanıcının sayfada dört saniye nerede duraksadığı, müşteri anketinde işaretlediği şıktan çok daha doğru bilgi verir.</li>
-        <li><strong>Teşhir sınırını aşmayın:</strong> Davranış sinyallerini önerileri iyileştirmek için kullanmak işe yarar. Ama birinin özel gezinme geçmişini reklam metninde yüzüne vurmak hesabını kapatmasına neden olur.</li>
-        <li><strong>Modeli kimin için eğittiğinizi unutmayın:</strong> Meta veya Google'a geri gönderdiğiniz her tıklama ve satış sinyali, onların teklif verme (bidding) motorunu rakipleriniz için de eğitir; bu yüzden en değerli müşteri kayıtlarınızı kendi sunucularınızda tutun.</li>
-      </ul>
-
-      <h3>Referanslar ve Ek Okumalar</h3>
-      <ul>
-        <li><a href="https://www.youtube.com/watch?v=EzplUAbgFbU" target="_blank" rel="noopener noreferrer">Video: How the Military Studied Social Media (2004 Zaman Çizelgesi)</a></li>
-        <li><a href="https://www.wired.com/2004/02/pentagon-kills-lifelog-project/" target="_blank" rel="noopener noreferrer">Wired (4 Şubat 2004): Pentagon Kills LifeLog Project</a></li>
+        <li>Shachtman, N. (4 Şubat 2004). "Pentagon Kills LifeLog Project." <em>WIRED</em>. <a href="https://www.wired.com/2004/02/pentagon-kills-lifelog-project/" target="_blank" rel="noopener noreferrer">https://www.wired.com/2004/02/pentagon-kills-lifelog-project/</a></li>
+        <li>The Guardian (8 Eylül 2006). "Facebookers protest over privacy." <a href="https://www.theguardian.com/technology/2006/sep/08/news.newmedia" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/technology/2006/sep/08/news.newmedia</a></li>
+        <li>Teller, S. (11 Eylül 2006). "Facebook.com News Feeds Cause Dissent." <em>The Harvard Crimson</em>. <a href="https://www.thecrimson.com/article/2006/9/11/facebookcom-news-feeds-cause-dissent-in/" target="_blank" rel="noopener noreferrer">https://www.thecrimson.com/article/2006/9/11/facebookcom-news-feeds-cause-dissent-in/</a></li>
+        <li>Facebook, Inc. (1 Şubat 2012). Form S-1 Halka Arz Kayıt Beyanı. U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm</a></li>
+        <li>Meta Platforms, Inc. (2025). Form 10-K (31 Aralık 2024 Mali Yılı). U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm</a></li>
+        <li>U.S. Federal Trade Commission (19 Eylül 2024). "FTC Staff Report Finds Large Social Media and Video Streaming Companies Have Engaged in Vast Surveillance of Users with Lax Privacy Controls and Inadequate Safeguards for Kids and Teens." <a href="https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance" target="_blank" rel="noopener noreferrer">https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-staff-report-finds-large-social-media-video-streaming-companies-have-engaged-vast-surveillance</a></li>
       </ul>
     `
   },
   "why-orkut-died-and-facebook-won": {
     title: "Orkut Neden Battı, Facebook Nasıl Kazandı?",
-    excerpt: "Orkut Büyükkökten 2000'de Stanford'da inCircle'ı kurdu. Sabit profil rehberleri canlı akışlara neden yenildi ve markalar bugün aynı hatayı nerede yapıyor?",
+    excerpt: "Orkut 2004'te çıkıp Brezilya ve Hindistan'ı domine etti, 2014'te kapandı. Sabit rehberler canlı akışlara nasıl yenilir, ne zaman yenilmez?",
     date: "18 Nis 2026",
     content: `
-      <p>2000 yılında, daha Friendster açılmadan iki yıl önce, Stanford Üniversitesi'nde Türk bilgisayar bilimi araştırmacısı Orkut Büyükkökten kampüs içi ilişkileri haritalamak için inCircle adında bir ağ geliştirdi. Dört yıl sonra Google bünyesinde Orkut'u kurdu. Birkaç ay içinde Orkut, Brezilya ve Türkiye'de sosyal medyayı tek başına domine etmeye başladı.</p>
+      <p><strong>Güven düzeyi: Çalışma görüşü.</strong> Sabit profil rehberlerinden gerçek zamanlı aktivite akışlarına geçiş tüketici ağlarında günlük tutundurmanın (retention) ana itici güçlerinden biridir ve Orkut ile Facebook'un tarihsel dönüm noktaları belgelenmiştir. Yine de Orkut'un çöküşünde arayüz tasarımının ötesinde spam, altyapı sınırları ve Google'ın Google+ hamlesi gibi birden fazla etken birlikte rol oynadı.</p>
 
-      <p>Ardından Facebook beş yıldan kısa sürede Orkut'u, Friendster'ı ve MySpace'i silip süpürdü.</p>
+      <p>Friendster veya MySpace geniş kitlelere ulaşmadan önce, Türk bilgisayar bilimci Orkut Büyükkökten Stanford Üniversitesi'nde Club Nexus ve mezun ağı inCircle gibi erken dönem kampüs sosyal ağları geliştirdi. Google'a katıldıktan sonra yüzde 20'lik yan proje zamanında Orkut'u kurdu ve Mark Zuckerberg'in Harvard'da TheFacebook'u açmasından bir ay önce, Ocak 2004'te yayına aldı.</p>
 
-      <p>Sonraki yirmi yıl boyunca onlarca topluluk platformunun Orkut'un hatasını tekrarladığını izledim. Canlı bir akışa ihtiyaçları varken statik bir telefon rehberi inşa ettiler.</p>
+      <p>Orkut ABD pazarını hiçbir zaman kazanamadı ancak Brezilya ve Hindistan'da dev bir kültürel fenomene dönüştü. Yıllar boyunca davetiye prestiji ve ilgi alanı topluluklarıyla yoğun bölgesel ağlar kurulabileceğini kanıtladı. Ardından Facebook Hindistan ve Brezilya'da Orkut'u geçti ve Google, 30 Haziran 2014'te Orkut'u 30 Eylül 2014 itibarıyla kalıcı olarak kapatacağını duyurdu; kullanıcılara fotoğraf ve mesajlarını (scraps) Google Takeout ile dışa aktarmaları için Eylül 2016'ya kadar süre tanıdı.</p>
 
-      <h2>Telefon rehberi hatası</h2>
+      <p>Son on yılda onlarca marka topluluğunun, sadakat uygulamasının ve B2B müşteri portalının Orkut'u kırılgan hale getiren aynı yapısal hatayı tekrarladığını gördüm. Tutundurma modelleri canlı bir aktivite döngüsü gerektirirken sabit bir rehber kurdular.</p>
 
-      <p>Erken dönem sosyal siteler kullanıcıyı bir fihristteki sabit sayfa gibi görüyordu. Kaydoluyor, sevdiğiniz müzik gruplarını yazıyor, dört fotoğraf yüklüyor ve okulunuz veya mahalleniz için birkaç topluluğa katılıyordunuz. Arkadaşlarınızı ekledikten sonra, birinin fotoğraf değiştirip değiştirmediğini görmek için yirmi profili tek tek gezmediğiniz sürece Salı sabahı sitede yapacak hiçbir şey kalmıyordu.</p>
+      <h2>Mekanizma: çekme tabanlı arama maliyeti vs. itme tabanlı değişken ödül</h2>
 
-      <p>Orkut, São Paulo ve İstanbul gibi şehirlerdeki yoğun mikro toplulukların davetiye prestijiyle ne kadar hızlı büyüyebileceğini kanıtladı. Yine de ürün, kullanıcı bir şey aramaya girene kadar olduğu yerde duruyordu.</p>
+      <p>Ekonomide ve ürün tasarımında her tekrar ziyaret küçük bir işlem maliyeti taşır: yeni bir şey olup olmadığını kontrol etmek için gereken zaman ve zihinsel çaba. Orkut ve Friendster gibi erken dönem sosyal ağlar çekme tabanlı (pull-based) bir rehber modeliyle çalışıyordu. Profilinizi dolduruyor, sevdiğiniz müzik gruplarını yazıyor, topluluklara katılıyor ve arkadaşlarınızın duvarına mesaj (scrap) bırakıyordunuz. Dünden beri ilginç bir şey olup olmadığını görmek için profilleri ve topluluk panolarını tek tek tıklamanız gerekiyordu.</p>
 
-      <h2>Müşteri tutundurmayı (retention) değiştiren iki özellik</h2>
+      <p>Yeni bilgiyi bulmanın arama maliyeti tamamen kullanıcıya yüklendiğinde ziyaret sıklığı düşük bir dengede sabitlenir. Salı sabahı beş profili kontrol edip hiçbir şeyin değişmediğini görürseniz, çabanızın karşılığında sıfır ödül alırsınız. Gelecek hafta daha seyrek bakarsınız. Her kullanıcı daha seyrek baktığı için daha az güncelleme paylaşılır; bu da bir sonraki ziyarette yeni bir şey bulma olasılığını daha da düşürür. Bu negatif bir ağ geri bildirim döngüsüdür: düşen aktivite herkes için arama maliyetini artırır ve aktiviteyi daha da aşağı çeker.</p>
 
-      <p>Facebook hayatta kaldı çünkü bir rehber gibi davranmayı bırakıp hareketi kaydetmeye başladı. Bu kırılmayı iki somut ürün değişikliği tetikledi:</p>
+      <p>Facebook bu dengeyi iki somut ürün değişikliğiyle çekmeden itmeye (push) çevirerek kırdı. İlk olarak Eylül 2006'da Haber Kaynağı (News Feed) ve Mini-Feed'i tanıttı. Kimin ayrıldığını, fotoğraf yüklediğini veya bir gruba katıldığını görmek için yirmi arkadaş sayfasını gezmek yerine, giriş yaptığınız saniyede ana ekran tüm değişiklikleri önünüze dizdi. <em>The Guardian</em> (8 Eylül 2006) ve <em>The Harvard Crimson</em>'ın (11 Eylül 2006) dönemin haberlerinde belgelediği gibi, yüz binlerce kullanıcı ilk gizlilik şokuna karşı protesto başlattı. Ancak Facebook gizlilik ayarlarını eklediğinde tutundurma matematiği devreye girdi: arkadaş hareketlerini keşfetmenin arama maliyeti sıfıra inmişti.</p>
 
-      <ul>
-        <li><strong>Haber Kaynağı / News Feed (Eylül 2006):</strong> Güncelleme var mı diye on arkadaşınızın profilini tek tek gezmek yerine, giriş yaptığınız saniyede her ayrılık, parti fotoğrafı ve grup katılımı ana ekranınıza düştü.</li>
-        <li><strong>Beğen / Like Butonu (Şubat 2009):</strong> Yorum yazmak otuz saniyelik düşünme gerektiriyordu. Başparmak butonuna basmak ise yarım saniye sürdü ve paylaşımı yapan kişiye peşinden koşacağı sayısal bir skor tablosu verdi.</li>
-      </ul>
+      <p>İkinci olarak Şubat 2009'da Facebook Beğen (Like) butonunu çıkardı. Orkut'ta yazılı bir tavsiye veya scrap bırakmak cümle kurma çabası ve sosyal cesaret gerektiriyordu. Beğen butonuna basmak ise yarım saniye sürdü. Etkileşimin marjinal maliyetini düşürmek, her paylaşımcının aldığı geri bildirim hacmini katladı. Bu da değişken ödül döngüsü (variable-reward loop) yarattı: paylaşım yapmak öngörülemeyen anlarda sosyal onay bildirimleri tetikledi ve kullanıcıyı günde birkaç kez uygulamaya geri çekti.</p>
 
-      <p style="text-align: center; font-style: italic; margin: 2rem 0;">Statik Profil Rehberi &rarr; Canlı Aktivite Akışı &rarr; Tek Tıklamalık Skor Tablosu</p>
+      <h2>Çoklu platform maliyeti ve ağın bir anda devrilmesi</h2>
 
-      <blockquote>"Rehber sizin onu ziyaret etmenizi bekler. Akış ise bir günü kaçırdığınızda sizi cezalandırır."</blockquote>
+      <p>Orkut'un Brezilya veya Hindistan'da Facebook ile neden yan yana yaşamaya devam edemediğini anlamak için koordinasyon oyunlarındaki çoklu kullanım maliyetine (multi-homing cost) bakmak gerekir. Çoklu kullanım, iki rakip platformda aynı anda aktif kalmak demektir. Teoride 2010 yılında São Paulo'daki bir kullanıcı hem Orkut hem Facebook hesabını sürdürebilirdi. Pratikte ise fotoğrafları iki yere yüklemek, iki gelen kutusuna yanıt vermek ve iki arkadaş listesini güncel tutmak gerçek bir zaman maliyeti yaratır.</p>
+
+      <p>İki ağ aynı sosyal çevre için yarıştığında kullanıcılar çoklu kullanıma yalnızca kısa bir geçiş döneminde katlanır. Harcanan dakika başına daha yüksek günlük fayda sunan platform, marjinal fotoğraf yüklemesini ve marjinal etkinlik davetini çekmeye başlar. Facebook gerçek kimlikli profilleri merkezi Haber Kaynağı, tek tıklamalık beğeni ve üçüncü taraf uygulamalarla birleştirdiği için her ziyaret Orkut'un topluluk panolarından daha yoğun bir akış sundu. Sosyal açıdan en aktif ilk dalga günlük paylaşımlarını Facebook'a taşıdığında, yalnızca Orkut'ta kalmak güncel sohbetlerin dışında kalmak anlamına geldi. Facebook'un 1 Şubat 2012 tarihli Form S-1 başvurusunda da görüldüğü gibi, bu günlük alışkanlık sosyal grafiği yüksek geçiş maliyetli bir platforma çevirdi. Yerel bir kümede kritik eşik aşıldığında kalan kullanıcılar hızla göç etti ve Orkut'un ağ etkisi tersine döndü.</p>
+
+      <p>Gerçek kimlik yapısı bu farkı büyüttü. Orkut'un en güçlü yanı ilgi alanı topluluklarıydı ("Erken uyanmaktan nefret ediyorum", hayran kulüpleri, yerel espriler); bunlar gezinmesi eğlenceli ama kopyalanması ve spam hesaplarca doldurulması kolay alanlardı. Facebook ise hesapları önce gerçek isimlere ve gerçek üniversite ya da iş yeri ağlarına bağladı, ilgi gruplarını bunun üstüne kurdu. Gerçek bir arkadaş grafiğini kopyalamak, kamuya açık forum listesini kopyalamaktan çok daha zordur; çünkü insanları taşımadan bağlantılarını taşıyamazsınız.</p>
+
+      <p>Üçüncü taraf yazılımlar bu geçiş maliyetlerini daha da derinleştirdi. Facebook platformunu dış geliştiricilere ve harici web sitesi girişlerine açarak kullanıcının arkadaş listesini oyunlar, etkinlik uygulamaları ve medya siteleri arasında yeniden kullanılabilir bir kimlik altyapısına dönüştürdü. Brezilya veya Hindistan'daki bir kullanıcı sınıf arkadaşlarıyla sosyal oyun oynadığında veya bir müzik uygulamasına Facebook profiliyle girdiğinde, Facebook'tan ayrılmak artık sadece bir mesaj panosunu bırakmak anlamına gelmiyordu. Bağlı uygulamalar ve ortak fotoğraf geçmişinden oluşan bütün bir katmandan vazgeçmek anlamına geliyordu. Orkut'un kapalı duvar ve scrap yapısı, Google'ın OpenSocial hamlelerine rağmen bu kilitlenme etkisini yakalayamadı.</p>
+
+      <p>Bu üç mekanizmanın tek tek değil, birbirini besleyerek çalıştığına dikkat edin. Haber Kaynağı üzerinden düşen arama maliyeti günlük ziyaret sıklığını artırdı. Beğen butonuyla düşen etkileşim maliyeti gönderi başına geri bildirim hacmini yükseltti. Gerçek kimlik bağı ve dış uygulama entegrasyonu ise geçiş maliyetini dikleştirdi. Üçü birleştiğinde haftalık bir alışkanlığı günlük bir rutine çevirdi ve rakip ağları hayatta kalabilecekleri asgari aktivite eşiğinin altına itti.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Orkut'un kapanmasını ve Facebook'un zaferini yalnızca "rehber vs. akış" ikilemine indirgemek fazla temiz bir özet olur; iki ciddi karşı-argüman tabloyu karmaşıklaştırır.</p>
+
+      <p>Birincisi, Orkut 2004'teki halinde donup kalmadı. Google zamanla Orkut'a aktivite güncellemeleri ve yeni arayüzler ekledi. <em>TechCrunch</em>'ın 30 Haziran 2014 tarihli kapanış haberinde de işaret edildiği gibi, arayüz dışı nedenler en az ürün tasarımı kadar belirleyiciydi. Brezilya ve Hindistan'daki kullanıcı tabanı büyüdükçe Orkut yoğun spam, sahte profiller ve yavaş sayfa performansı sorunlarıyla boğuştu. Aynı derecede belirleyici olan bir diğer unsur kurumsal sermaye dağılımıydı: 2011 itibarıyla Google mühendislik gücünü ve yönetim odağını Google+'a kaydırdı ve Facebook mobil uygulamalara, fotoğraf altyapısına ve küresel sunuculara milyarlarca dolar yatırırken Orkut'u fiilen bakım moduna aldı. Ana şirketi finansmanı kestiğinde hiçbir ürün döngüsü bir platformu tek başına kurtaramaz.</p>
+
+      <p>İkincisi, sabit rehberler akışlara her zaman yenilmez. LinkedIn, GitHub, IMDB veya Wikipedia'ya bakın. Yıllar boyunca LinkedIn'in ana ticari değeri, çoğu üyesi akışı nadiren kaydırsa bile işe alımcılar ve satış ekipleri için aranabilir, düzenli bir profesyonel rehber olmasından geldi. GitHub, sonsuz algoritmik akış yerine düzenli kod depoları etrafında vazgeçilmez bir hendek kurdu. Kullanıcının amacı yüksek niyetli bir sorgu olduğunda (nitelikli aday bulmak, özgeçmiş kontrol etmek, paket sürümü doğrulamak) temiz bir rehber gürültülü bir akışı her seferinde yener.</p>
+
+      <p>Bu dersi markalara uygulama biçimimi hangi kanıt değiştirir? Modern B2B müşteri portalları ve tüketici sadakat uygulamalarında yapılan uzun vadeli kohort çalışmaları, moderasyon maliyetleri düşüldükten sonra sabit ve aranabilir kaynak merkezlerinin 12 aylık müşteri tutundurma ve gelir genişlemesinde akış tabanlı topluluk uygulamalarını yakaladığını veya geçtiğini gösterirse görüşümü güncellerim. Bu, çoğu markanın günlük alışkanlık döngüsüne hiç ihtiyaç duymadığını ve sessiz bir fayda sunmasının daha karlı olduğunu kanıtlar.</p>
 
       <h2>Markalar Orkut'un hatasını bugün nasıl tekrarlıyor?</h2>
 
-      <p>Bir şirket bana marka topluluğunun, sadakat uygulamasının veya B2B müşteri portalının neden birinci aydan sonra giriş almadığını sorduğunda sorun neredeyse her zaman aynıdır: Statik bir rehber kurmuşlardır.</p>
+      <p>Bu şerhlere rağmen rehber tuzağı marka pazarlamasında sürekli karşımıza çıkıyor. Bir tüketici markası mobil sadakat uygulaması veya "VIP topluluk portalı" kurmak için yüksek bütçeler harcıyor, e-posta duyurusuyla açıyor ve ikinci ayda kullanıcıların yüzde 85'inin uygulamayı açmayı neden bıraktığını merak ediyor (denetimlerde sıkça gördüğüm yaygın düşüşleri yansıtan örnek oran).</p>
 
-      <p>Müşteri Perşembe günü uygulamanıza girdiğinde Pazartesi gördüğü ekranın birebir aynısını görüyorsa, ikinci ayda uygulamayı açmayı bırakır. Bir ürünü veya topluluğu canlı tutmak için dört noktayı kontrol ediyorum:</p>
+      <p>Uygulamayı Perşembe günü açıp Pazartesi ile karşılaştırın. Genellikle ekran birebir aynıdır. Sabit bir puan bakiyesi, katalog listesi ve profil sayfası. Marka günlük etkileşim beklerken aslında bir telefon rehberi kurmuştur. Müşteri uygulamayı her açıp yeni bir şey görmediğinde, içeri bakmanın zaman kaybı olduğunu öğrenir ve ziyaret sıklığı sıfıra iner.</p>
 
+      <p>Herhangi bir topluluk veya sadakat uygulaması kurmadan önce tek bir net soru soruyorum: ürününüz doğal olarak müşterinin umursadığı haftalık durum değişiklikleri üretiyor mu? Yanıt evetse, giriş ekranındaki arama maliyetini düşürün; son ziyaretten beri neyin değiştiğini (akran hareketi, stok yenileme, yerel etkinlik veya somut ilerleme) öne çıkarın ve uzun yorumlar istemeden önce tek dokunuşluk katılım veya oylama gibi düşük sürtünmeli bir ilk tepki sunun. Ürününüz günlük bir akışa ait olmayan seyrek bir satın almaysa bunu dürüstçe kabul edin: topluluk uygulamasından vazgeçin, yazılım bütçesini koruyun ve yalnızca gerçekten bir şey değiştiğinde faydalı işlem bildirimleri gönderin.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Son ziyaretten beri neyin değiştiğini gösterin:</strong> Yeni kullanıcı hareketlerini, fiyat değişimlerini veya ilerleme güncellemelerini doğrudan giriş ekranına çıkarın.</li>
-        <li><strong>İlk tepkinin maliyetini düşürün:</strong> Üyelerden bir paragraf yazı istemeden önce tek dokunuşla kaydetme, oylama veya katılma imkanı verin.</li>
-        <li><strong>Önce küçük ve yoğun grupları doldurun:</strong> Kapıları herkese açmadan önce Orkut'un erken dönem yayılımını kopyalayın; tek bir okulu, şehri veya meslek grubunu %60 yoğunluğa ulaştırın.</li>
-        <li><strong>Gerçek akran hareketine bağlı bildirimler gönderin:</strong> Genel haftalık hatırlatma e-postaları atmak yerine, kullanıcının yakın çevresinden biri aksiyon aldığında bildirim gönderin.</li>
+        <li>Lardinois, F. (30 Haziran 2014). "Google Will Shut Down Its Orkut Social Network In September." <em>TechCrunch</em>. <a href="https://techcrunch.com/2014/06/30/google-will-shut-down-its-orkut-social-network-in-september/" target="_blank" rel="noopener noreferrer">https://techcrunch.com/2014/06/30/google-will-shut-down-its-orkut-social-network-in-september/</a></li>
+        <li>The Guardian (8 Eylül 2006). "Facebookers protest over privacy." <a href="https://www.theguardian.com/technology/2006/sep/08/news.newmedia" target="_blank" rel="noopener noreferrer">https://www.theguardian.com/technology/2006/sep/08/news.newmedia</a></li>
+        <li>Teller, S. (11 Eylül 2006). "Facebook.com News Feeds Cause Dissent." <em>The Harvard Crimson</em>. <a href="https://www.thecrimson.com/article/2006/9/11/facebookcom-news-feeds-cause-dissent-in/" target="_blank" rel="noopener noreferrer">https://www.thecrimson.com/article/2006/9/11/facebookcom-news-feeds-cause-dissent-in/</a></li>
+        <li>Facebook, Inc. (1 Şubat 2012). Form S-1 Halka Arz Kayıt Beyanı. U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000119312512034517/d287954ds1.htm</a></li>
       </ul>
     `
   },
   "influencer-measurement-ghost-successes": {
     title: "Kağıt Üstünde Başarılı Influencer Kampanyaları",
-    excerpt: "Sunumda milyonlarca izlenme görünürken satışlar kıpırdamıyorsa yanlış şeyi ölçüyorsunuzdur. Sözleşme imzalamadan önce bakmanız gereken 5 kriter.",
+    excerpt: "Yüzeysel metrikler Goodhart Yasası ve yanlış teşvikler yüzünden düz giden satışları gizler. Beş kontrol, geçer/kalır eşikleri ve örnek skorlama.",
     date: "21 Mar 2026",
     content: `
-      <p>Geçen ay katıldığım bir kampanya sonu değerlendirme toplantısında ajans 4 milyon izlenmeyi kutluyordu. Satışlar tek bir adet bile kıpırdamamıştı.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Ham takipçi sayısı ve maliyetten kopuk etkileşim oranlarının ticari getiriyi öngörmekte başarısız olduğu hem hakemli pazarlama araştırmalarıyla hem de sahte sosyal medya göstergelerine karşı çıkarılan düzenlemelerle destekleniyor. Aşağıdaki puanlama ağırlıkları ise her markanın kendi kar marjı yapısına göre ayarlaması gereken pratik bir karar aracıdır.</p>
 
-      <p>Bu toplantıyı onlarca kez izledim. Biri tertemiz bir sunum açar. Herkes erişim rakamlarına ve etkileşim oranına bakıp başını sallar. Kimse cirodan bahsetmez çünkü rapor en baştan ciroyu takip edecek şekilde kurulmamıştır.</p>
+      <p>Pazarlama departmanlarında her hafta tekrarlanan varsayımsal bir kampanya sonu toplantısını düşünün. Ajans 4 milyon video izlenmesi ve yüzde 5,8 etkileşim oranı gösteren tertemiz bir sunum açar. Odadaki herkes başını sallar. Kimse kampanya penceresinde net cironun neden kıpırdamadığını sormaz; çünkü sözleşmeler imzalanmadan önce ticari başarının neye benzediği brief'te hiç tanımlanmamıştır.</p>
 
-      <h2>Sadece izlenme saydığınızda ne olur?</h2>
+      <p>Ben bunlara hayalet başarılar diyorum: platform panelinde parlarlar ama kar-zarar tablosunda hiçbir iz bırakmazlar. Sorun nadiren içerik üreticisinin kötü iş çıkarmasıdır. Sorun, değerlendirme kurgusunun maliyetten arındırılmış satın alma davranışı yerine sayması kolay yüzey metriklerini ödüllendirmesidir.</p>
 
-      <p>Kampanya başlamadan önce net bir değerlendirme tablosu yoksa, ekipler dışa aktarması en kolay rakamlara sığınır. Genelde dört kötü sonuç ortaya çıkar.</p>
+      <h2>Mekanizma: Goodhart Yasası ve asil-vekil uyumsuzluğu</h2>
 
-      <p>Reklamlar teslimat bölgenizin dışında yaşayan veya ürünü satın alma gücü olmayan milyonlarca insana ulaşır. Otomatik oynatma döngüleri, izleyiciler sesi kapalı şekilde kaydırıp geçerken video izlenmelerini şişirir. Komik bir skeç, B2B yazılım satmaya çalışan bir marka için lise öğrencileri arasında viral olur. Ajanslar tamamen çekiliş yorumlarıyla şişirilmiş %6'lık etkileşim oranlarını başarı diye raporlar.</p>
+      <p>Ekonomist Charles Goodhart'ın gözlemlediği gibi, bir ölçüm hedefe dönüştüğünde iyi bir ölçüm olmaktan çıkar. Influencer pazarlamasında Goodhart Yasası klasik bir asil-vekil (principal-agent) sorunuyla birleşir. Marka (asil) karlı ve artımlı müşteri kazanımı ister. Menajerlik ajansı ve içerik üreticisi (vekiller) ise genellikle teslim edilen içerik başına sabit ücret alır ve bu ücret çoğunlukla takipçi sayısına veya garantili izlenmeye göre fiyatlanır.</p>
 
-      <p>Bunun için içerik üreticilerini suçlamıyorum. Onlar brief'te ne istendiyse onu teslim etti.</p>
+      <p>Vekiller erişim ve yüzeysel etkileşim üzerinden ödüllendirildiği için tüm kampanya en düşük üretim maliyetiyle en yüksek izlenmeyi getiren şeye yönelir: genel komedi kancaları, çekiliş komutları ("kazanmak için en sevdiğin emojiyi yorumla") veya markanın teslimat bölgesinin ve fiyat segmentinin dışındaki izleyicileri toplayan otomatik oynatmalı kısa klipler. Daha kötüsü, takipçi ve izlenme sayıları doğrudan fiyatı belirlediğinde pazarda sahtecilik için güçlü bir finansal teşvik doğar. 14 Ağustos 2024'te ABD Federal Ticaret Komisyonu (FTC), 21 Ekim 2024'te yürürlüğe giren Tüketici Yorumları ve Referansları Nihai Kuralı'nı duyurdu; kural, ticari etkiyi yanlış yansıtmak amacıyla bot kaynaklı sahte takipçi, beğeni ve izlenme gibi sahte sosyal medya göstergelerinin alım satımını açıkça yasaklıyor.</p>
 
-      <h2>Etkileşim oranı neden yanıltır?</h2>
+      <p>Akademik araştırmalar da maliyet ve uyumu hesaba katmadan yapılan içerik üreticisi seçimlerinin bütçeyi sistematik olarak yanlış dağıttığını doğruluyor. Fine F. Leung, Flora Fang Gu ve Robert W. Palmatier'in 2022 yılında <em>Journal of Marketing</em> dergisinde yayınladığı ampirik çalışmada, influencer kampanyalarının etkinliği kampanya maliyetlerini doğrudan getiri denklemine katan etkileşim esnekliği (engagement elasticity) üzerinden ölçüldü. Bulgular ham büyüklüğün getiri için zayıf bir gösterge olduğunu ortaya koydu: takipçi-marka uyumu ve paylaşım sıklığı gibi faktörler ters U şeklinde bir eğri izliyor; yani uyumsuz veya aşırı ticarileşmiş hesaplar harcanan her dolar başına hızla azalan getiri üretiyor.</p>
 
-      <p>Etkileşim oranı haftadan haftaya sert dalgalanır. Tek bir tartışmalı yorum dizisi ya da hediye çekilişi bu oranı bir gecede ikiye katlayabilir. Yüksek etkileşim insanların paylaşıma tepki verdiğini gösterir, ancak kimsenin ürünü satın almak isteyip istemediği hakkında hiçbir şey söylemez.</p>
+      <h2>Beş kontrol, arkasındaki mantık ve geçer/kalır eşikleri</h2>
 
-      <p>Ben doğrudan ticari davranışa bağlı metrikleri tercih ediyorum.</p>
+      <p>Para hesaptan çıkmadan önce hayalet başarıları engellemek için her aday içerik üreticisini beş kontrolden geçiriyorum. Her kontrol belirli bir başarısızlık mekanizmasını hedefler ve adayın medya kitini açmadan önce net bir geçer veya kalır çizgisi gerektirir.</p>
 
-      <h2>Sözleşme imzalamadan önce kontrol ettiğim beş kriter</h2>
+      <h3>1. Alıcı örtüşmesi</h3>
+      <p><strong>Mantık:</strong> Erişimin ticari değeri yalnızca izleyen kişiler ürününüzü hukuken, coğrafi olarak ve finansal olarak satın alabiliyorsa vardır. Teslimat bölgenizin dışındaki veya fiyat katmanınızın çok altındaki kitlelere gösterilen reklamlar, CPM ne kadar ucuz görünürse görünsün saf israftır.</p>
+      <p><strong>Geçer / Kalır:</strong> Geçer notu için doğrulanmış kitle analitiği (elle yazılmış PDF değil, doğrudan panel ekran görüntüsü veya canlı ekran paylaşımı) kitlenin en az yüzde 60 ila 70'inin ana teslimat coğrafyanızda ve hedef demografinizde olduğunu göstermelidir. Kitle coğrafyasını paylaşmayı reddetmek veya çoğunluğu ürününüzü alamayacak bölge ya da yaş gruplarında göstermek kalır demektir.</p>
 
-      <p>Bir içerik üreticisi iş birliğini denetlerken beş somut faktörü puanlıyorum.</p>
+      <h3>2. Rakip blokajı</h3>
+      <p><strong>Mantık:</strong> Dar bir nişte güvenilir içerik üreticisi dikkati kıt bir kaynaktır. Cilt bakımı, fintek veya spor giyim gibi rekabetçi kategorilerde saygın bir uzmanla anlaşmanın iki etkisi vardır: onun tavsiyesini sizin markanıza bağlar ve yoğun satış sezonunda doğrudan rakibinizin listesinden çıkarır. Tersine, geçen çeyrekte iki doğrudan rakibinizi tanıtmış bir isimle anlaşmak mesajınızı sulandırır ve alıcının kafasını karıştırır.</p>
+      <p><strong>Geçer / Kalır:</strong> Geçer notu, adayın son 90 günde doğrudan kategori rakipleri için sıfır sponsorlu paylaşım yapmış olması ve kampanya sonrası en az 60 ila 90 günlük kategori münhasırlığı (exclusivity) maddesini imzalamaya açık olmasıdır. Akışta yakın tarihli rakip iş birliklerinin bulunması veya temel kategori münhasırlığını reddetmek kalır sayılır.</p>
 
-      <ul>
-        <li><strong>Alıcı örtüşmesi:</strong> Bu kişinin kitlesi, ürününüze gerçekten para ödeyen insanlarla eşleşiyor mu?</li>
-        <li><strong>Rakip blokajı:</strong> Bu isimle siz çalışmazsanız, gelecek ay ana rakibiniz onu bağlayacak mı?</li>
-        <li><strong>Satış geçmişi:</strong> Takipçileri geçmişte önerdiği ürünleri gerçekten satın aldı mı, yoksa sadece eğlence için mi izliyorlar?</li>
-        <li><strong>Ham veri erişimi:</strong> Kırpılmış ekran görüntüleri yerine link tıklamalarını, izlenme sürelerini ve UTM trafiğini paylaşmayı kabul ediyor mu?</li>
-        <li><strong>Tekrar satın alma oranı:</strong> İndirim koduyla gelen müşteriler ikinci kez alışveriş yapıyor mu, yoksa indirim biter bitmez kayboluyor mu?</li>
-      </ul>
+      <h3>3. Satış geçmişi</h3>
+      <p><strong>Mantık:</strong> Eğlence takipçileri ile satın alma takipçileri farklı davranır. İnsanlar komedyenleri ve genel yaşam tarzı hesaplarını vakit geçirmek için takip ederken, alan uzmanlarını bir sorunu çözmek veya satın alma belirsizliğini azaltmak için takip eder. Yorum bölümleri bu farkı hızla ele verir: alıcılar kalıp, içerik maddesi, dayanıklılık veya fiyat hakkında somut sorular sorar; pasif eğlence kitleleri ise genel emojiler bırakır.</p>
+      <p><strong>Geçer / Kalır:</strong> Geçer notu, geçmiş ticari çekim gücüne dair somut kanıt gerektirir; örneğin önceki marka iş ortaklarının aynı isimle tekrar sözleşme yenilemesi (markalar satış getirmeyen bir ismi nadiren yeniler) ve yorum dizilerinde ürüne özel satın alma sorularının bulunması. Birbiriyle alakasız tek seferlik sponsorlarla dolu bir akış veya çekiliş yorumlarıyla şişirilmiş tek kelimelik yanıtlar kalır notudur.</p>
 
-      <h2>Skor kartını kullanmak</h2>
+      <h3>4. Ham veri erişimi</h3>
+      <p><strong>Mantık:</strong> Influencer pazarlıklarında bilgi asimetrisi ağır biçimde satıcı lehinedir. Tek bir viral Reels'in kırpılmış ekran görüntüsü, hesabın gerçek taban izlenmelerini, hikaye link tıklama oranlarını ve izleyici tutma eğrilerini gizler. Ham taban verilere erişim ve takip edilebilir UTM linki ya da özel açılış sayfası konusunda mutabakat olmadan, istikrarlı bir performansçıyı tek seferlik viral bir sapmadan veya reklamla şişirilmiş bir gönderiden ayıramazsınız.</p>
+      <p><strong>Geçer / Kalır:</strong> Geçer notu, içerik üreticisinin son 15 ila 20 sponsorsuz gönderisinin medyan izlenmesini paylaşması, takip edilebilir UTM linki veya özel sayfa kullanmayı kabul etmesi ve kampanya sonrası 7 ila 14 gün içinde tam panel raporunu (erişim, kaydetme, link tıklaması, izlenme süresi) vermeyi taahhüt etmesidir. Link takibi olmadan yalnızca sabit ücretli "bilinirlik" şartında ısrar etmek ve sponsorsuz geçmiş taban verisini saklamak kalır demektir.</p>
 
-      <p>Aşağıdaki hesaplayıcıyı, bütçe harcanmadan önce içerik üreticilerini bu beş kritere göre puanlamak için hazırladım. Temel rakamları girin, kampanyanız için önemli olan ağırlıkları seçin ve puanın kötü eşleşmeleri baştan elemesine izin verin.</p>
+      <h3>5. Tekrar satın alma oranı</h3>
+      <p><strong>Mantık:</strong> Çoğu tüketici kategorisinde ilk sipariş karı müşteri edinme maliyetini ucu ucuna karşılar; gerçek karlılık ikinci ve üçüncü siparişten gelir. Yüzde 40 gibi agresif indirim kodlarıyla fırsat avcılarını çeken hesaplar genellikle ilk gün parlak bir ciro sıçraması üretir, ardından sıfıra yakın tekrar satın alma ve yüksek iade oranı bırakır. Müşteri kalitesini 60 ila 90 günde ölçmek, marka uyumlu kazanımı sübvanse edilmiş kayıptan ayırır.</p>
+      <p><strong>Geçer / Kalır:</strong> Tekrar çalışılan bir içerik üreticisi için geçer notu, o gruptan gelen müşterilerin 60 ila 90 günlük tekrar satın alma ve iade oranlarının en az ücretli arama veya organik tabanınızla aynı düzeyde olmasıdır. İlk kez çalışılan bir isimde geçer notu, test teklifini derin indirim kodu yerine ürün değeri veya küçük bir başlangıç seti üzerine kurmak ve kohort kalitesi ölçülene kadar ilk bütçeyi sınırlı tutmaktır. Yüksek iadeli, tek seferlik indirim alıcıları geçmişi kalır sayılır.</p>
+
+      <h2>Örnek puanlama (varsayımsal)</h2>
+
+      <p>Beş kontrolün gerçek bir bütçe kararını nasıl değiştirdiğini göstermek için, 65 Euro'luk klinik bir serum satan varsayımsal orta ölçekli bir Avrupa cilt bakım markasının 6.000 Euro'luk test bütçesini iki varsayımsal aday arasında nasıl böldüğüne bakalım. Aşağıdaki tüm rakamlar puanlama mantığını göstermek için örnek amaçlıdır, gerçek kampanya sonuçları değildir.</p>
+
+      <p><strong>Varsayımsal Aday A</strong>'nın 420.000 Instagram takipçisi var ve bir Reels ile üç hikaye için 6.000 Euro fiyat veriyor. <em>Alıcı örtüşmesinde</em> panel görüntüleri kitlesinin yalnızca yüzde 35'inin markanın AB teslimat ülkelerinde yaşadığını gösteriyor (Kalır). <em>Rakip blokajında</em> son 60 günde iki rakip serumu tanıtmış ve münhasırlığı reddediyor (Kalır). <em>Satış geçmişinde</em> videoları yüksek izlenme alıyor ama yorumlar çoğunlukla kıyafet iltifatı ve çekiliş katılımı, yenilenen marka iş ortağı neredeyse yok (Kalır). <em>Ham veri erişiminde</em> ajansı 1,2 milyon izlenen tek bir viral Reels'in ekran görüntüsünü yolluyor ve hikayelerde UTM takibini kabul etmiyor (Kalır). <em>Tekrar satın alma oranında</em> ajansı yüzde 35'lik flaş indirim kodu istiyor (Kalır). Aday A en düşük kağıt üstü CPM'i sunmasına rağmen 5 üzerinden 0 geçer alıyor.</p>
+
+      <p><strong>Varsayımsal Aday B</strong> ise 38.000 takipçili bir kozmetik kimyageri ve cilt bakımı eğitmeni; içerik başına 2.000 Euro istiyor (bu da markanın 6.000 Euro'luk bütçeyle benzer üç uzmanı test etmesine imkan veriyor). <em>Alıcı örtüşmesinde</em> kitlesinin yüzde 78'i ana AB teslimat pazarlarında ve 25-45 yaş aralığında (Geçer). <em>Rakip blokajında</em> son 90 günde çakışan serum sponsorluğu yok ve 60 günlük kategori münhasırlığını kabul ediyor (Geçer). <em>Satış geçmişinde</em> üç cilt bakım markası onunla birden fazla çeyrek boyunca sözleşme yenilemiş ve yorumları bileşen oranları ile rutin soruları dolu (Geçer). <em>Ham veri erişiminde</em> son 20 organik gönderisinin medyan izlenmesini paylaşıyor ve takipli açılış sayfası ile 14 günlük tam panel raporunu kabul ediyor (Geçer). <em>Tekrar satın alma oranında</em> 90 günlük tutundurma temiz ölçülebilmesi için ağır indirim kodu yerine standart bir başlangıç setiyle test yapmayı kabul ediyor (Geçer). Aday B 5 üzerinden 5 geçer alıyor.</p>
+
+      <p>Skor kartı Aday B'nin ilk günden karlı olacağını garanti etmez. Yaptığı şey, para transfer edilmeden önce öngörülebilir yapısal başarısızlıkları elemek ve tahmini temiz bir deneye dönüştürmektir.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Her içerik üreticisi kararını sıkı bir ticari skor kartından geçirmeye karşı iki haklı itiraz var.</p>
+
+      <p>Birincisi, üst huni (upper-funnel) kör noktası. Sıkı UTM takibi ve 90 günlük kohort ölçümü, sistematik olarak alt hunideki eğitmenleri ve ürün incelemecilerini öne çıkarırken geniş kültürel erişimin değerini eksik ölçer. Bazen büyük bir kültürel figürün bir ürünü giymesi veya anması, kimse hikaye linkine tıklamasa bile haftalar sonra marka hatırlanırlığını ve Google'daki markalı aramaları yukarı çeker. Bir marka tüm içerik üreticisi bütçesinin yüzde 100'üne katı bir doğrudan yanıt skor kartı uygularsa, niş kitleler doyduğunda üst huni bilinirliğini kurutup büyümeyi tıkayabilir.</p>
+
+      <p>İkincisi, pazarlık gücü kısıtı. Küçük ve orta ölçekli markalar, yüksek bir münhasırlık primi ödemeden üst düzey isimlerden tam panel tutma eğrileri veya 90 günlük kategori münhasırlığı talep edecek pazarlık gücüne çoğu zaman sahip değildir. Beş geçer kriterini esnetmeden uygulamak, küçük bir markayı en çok aranan isimlerin dışına itip onu yalnızca idari süreçleri kabul eden daha az seçici isimlerle baş başa bırakabilir.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Birden fazla tüketici kategorisinde yürütülen rastgele bölgesel kontrol (geo-holdout) deneyleri, sıkı UTM ve münhasırlık kontrollerinden kalan yüksek erişimli yaşam tarzı hesaplarının 6 aylık artımlı bölgesel ciroda harcanan her dolar başına niş uzmanları tutarlı biçimde geçtiğini gösterirse yaklaşımımı güncellerim. Bir markanın bu üst huni etkisini kanıtlayacak gerçek bölgesel deney bütçesi olana kadar skor kartı, hayalet başarılara ödeme yapmaya karşı en güvenli savunmadır.</p>
+
+      <h2>Etkileşimli skor kartını kullanmak</h2>
+
+      <p>Aşağıdaki araç bu kriterleri ağırlıklı bir hesaplayıcıya çevirir; böylece sözleşme imzalamadan önce adayları tutarlı biçimde kıyaslayabilirsiniz.</p>
 
       <div data-widget="evaluation"></div>
+
+      <h2>Kaynaklar</h2>
+      <ul>
+        <li>Leung, F. F., Gu, F. F., &amp; Palmatier, R. W. (2022). "Influencer Marketing Effectiveness." <em>Journal of Marketing</em>, 86(6), 93–115. <a href="https://ira.lib.polyu.edu.hk/handle/10397/95941" target="_blank" rel="noopener noreferrer">https://ira.lib.polyu.edu.hk/handle/10397/95941</a></li>
+        <li>U.S. Federal Trade Commission (14 Ağustos 2024). "Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials" (sahte sosyal medya göstergelerinin alım satım yasağı dahil). <a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials" target="_blank" rel="noopener noreferrer">https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials</a></li>
+      </ul>
     `
   },
   "tragedy-of-attention-commons": {
