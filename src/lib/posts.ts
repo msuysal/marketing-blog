@@ -11,7 +11,7 @@ export interface Post {
 export const posts: Post[] = [
   {
     slug: "death-of-classical-advertising-cross-brand",
-    title: "The Death of Classical Ad Targeting",
+    title: "Why Single-Category Retargeting Hits a Wall",
     excerpt: "Single-category retargeting breaks down on durable goods. How cross-brand partnerships shift acquisition economics, and where the model fails.",
     date: "Apr 21, 2026",
     tags: ["Behavioral Logic", "Data Signals", "Brand Resonance"],

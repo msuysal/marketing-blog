@@ -10,7 +10,7 @@ export interface PostTranslation {
 
 export const postsTr: Record<string, PostTranslation> = {
   "death-of-classical-advertising-cross-brand": {
-    title: "Klasik Hedefleme Bitti",
+    title: "Tek Kategorili Hedefleme Neden Duvara Toslar?",
     excerpt: "Tek kategorili yeniden hedefleme dayanıklı ürünlerde tıkanır. Markalar arası ortaklıklar müşteri edinme ekonomisini nasıl değiştirir ve nerede çöker?",
     date: "21 Nis 2026",
     content: `
