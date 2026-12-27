@@ -307,41 +307,63 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "tragedy-of-attention-commons": {
     title: "Rage-Bait İçerikler Müşteri Güvenini Nasıl Tüketir?",
-    excerpt: "Sahte kancalarla izlenme toplayan her içerik üreticisi, dürüst markalar için dikkat maliyetini artırır. Gerçek güveni filtrelemenin 4 yolu.",
+    excerpt: "Sahte kancalarla izlenme toplayan her hesap, dürüst markalara negatif dışsallık yükler. Ortak kaynak ekonomisi güven aşınmasını nasıl açıklar?",
     date: "23 Oca 2026",
     content: `
-      <p>1968 yılında Garrett Hardin, ortak bir merayı paylaşan besicilerin hikayesini yazdı.<sup id="fnref1" class="footnote-ref"><a href="#fn1">1</a></sup> Her besici biraz daha fazla kazanmak için meraya bir inek daha ekler. Sonunda otlar tükenir ve tüm sürüler aç kalır.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Ortak kaynakların aşırı tüketimi ve ters seçim (adverse selection) iktisat tarihinin en sağlam bulguları arasındadır; sahte sosyal medya göstergelerine yönelik düzenleyici yaptırımlar da sorunun ölçeğini doğruluyor. Daha zor ölçülen kısım, reklamverenler fark etmeden önce belirli bir nişte güvenin tam olarak hangi hızda aşındığıdır.</p>
 
-      <p>İnternetteki kullanıcı dikkati de birebir aynı şekilde çalışır.</p>
+      <p>1968 yılında Garrett Hardin, <em>Science</em> dergisinde yayınladığı "Ortak Malların Trajedisi" (The Tragedy of the Commons) makalesinde herkesin erişimine açık bir merayı paylaşan besicileri anlattı. Her besici sürüye bir inek daha eklediğinde tüm kazancı tek başına cebine koyarken, aşırı otlatmanın maliyeti meradaki herkes arasında bölünür. Her birey kendi özel teşvikine göre rasyonel davrandığı için otlak tükenir ve tüm sürüler aç kalır.</p>
 
-      <h2>Kötü bir paylaşımın herkese kestiği vergi</h2>
-      <p>Bir içerik üreticisi 500.000 izlenme kapmak için sahte bir kanca veya öfke yemi (rage-bait) kullandığında, ortak güven havuzundan küçük bir parçayı yakar. İzleyici bir kez kandırılır. Ertesi gün aynı izleyici, gardını aldığı için dürüst üç içerik üreticisini kaydırıp geçer.</p>
+      <p>İnternetteki kullanıcı dikkati, çiti olmayan ortak bir meradır. Her içerik üreticisi ve her marka, izleyicinin ekranda duraksama, dinleme ve gördüğüne inanma istekliliğinden oluşan aynı sınırlı havuzdan çeker.</p>
 
-      <p>George Akerlof bunun ikinci el araba pazarında nasıl işlediğini göstererek Nobel kazandı.<sup id="fnref2" class="footnote-ref"><a href="#fn2">2</a></sup> Alıcılar para ödemeden önce sağlam arabayla ayıplı arabayı (lemon) ayırt edemediğinde, tüm arabalar için ödemeye razı oldukları fiyatı düşürürler. İyi satıcılar pazarlardan çekilir. Geriye sadece kötü arabalar kalır.</p>
+      <h2>Mekanizma: negatif dışsallıklar ve Akerlof'un limon pazarı</h2>
 
-      <blockquote>"İzleyici ilk üç saniyede gerçek uzmanlıkla ucuz yemi ayırt edemediğinde, herkese duyduğu güveni aşağı çeker."</blockquote>
+      <p>Bir içerik üreticisi yarım milyon izlenme çekmek için uydurma bir tartışma, abartılı bir ürün iddiası veya yanıltıcı bir başlık kullandığında (örnek senaryo), kısa vadeli reklam gelirinin ve sponsorluk ücretinin yüzde 100'ünü kendisi alır. Bu paylaşımın maliyeti ise onun bilançosuna yazılmaz. Yarın aynı izleyicinin akışına düşecek her dürüst içerik üreticisine ve markaya negatif dışsallık olarak yüklenir.</p>
 
-      <h2>Gerçek güveni nasıl filtreliyorum?</h2>
-      <p>Faydalı bilgi kamusal bir altyapı gibidir. Bütçenizi yönetmek için benim hazırladığım bir tabloyu kullanmanız, başka on kişinin aynı dosyayı kullanmasını engellemez.</p>
+      <p>Bir kez kandırıldığını hisseden izleyici, ertesi gün karşısına çıkan on video için tek tek adli inceleme yapmaz. Tüm kategoride şüphe eşiğini yukarı çeker. Ertesi sabah gerçek veriye sahip dürüst bir uzman, aynı izleyiciyi on saniye durdurabilmek için iki kat daha fazla çaba harcamak zorunda kalır.</p>
 
-      <p>Bu güveni korumak dört pratik adım gerektirir:</p>
+      <p>Ekonomist George Akerlof bu çöküşün bir sonraki aşamasını 1970 yılında <em>Quarterly Journal of Economics</em> dergisinde yayınlanan "Limon Pazarı" (The Market for 'Lemons') makalesinde formüle etti ve bu çalışmasıyla 2001 Nobel Ekonomi Ödülü'nü kazandı. Akerlof, satıcıların bir arabanın sağlam mı yoksa ayıplı ("limon") mı olduğunu bildiği, alıcıların ise ödeme yapmadan önce bunu ayırt edemediği ikinci el araba pazarını inceledi. Alıcılar ayıplı bir arabaya denk gelmekten korktukları için tüm arabalar için ödemeye razı oldukları fiyatı aşağı çekerler. Bu düşük ortalama fiyatta gerçekten iyi arabaların sahipleri satmaktan vazgeçip pazardan çıkar. Geriye yalnızca limonlar kalır ve pazar çöker.</p>
+
+      <p>Ters seçimin bugünkü içerik akışlarında nasıl işlediğine bakın. İzleyiciler dikey bir videonun ilk üç saniyesinde konuşmacının cilt serumunu gerçekten test edip etmediğini, finansal modeli kurup kurmadığını veya makaleyi okuyup okumadığını doğrulayamaz. Düşük emekli yem içerikler ve sentetik videolar neredeyse sıfır maliyetle üretildiği için akışı doldurur. İzleyiciler buna tüm içerik üreticisi iddialarına aynı şüpheyle yaklaşarak yanıt verir. Araştırması dakikalar yerine günler süren dürüst uzmanlar harcadıkları saat başına daha az dikkat kazanır ve açık sosyal akışlardan çıkıp kapalı bültenlere, topluluklara veya doğrudan B2B referanslarına çekilir. Dürüst sesler çıktıkça açık akış limonlarla daha da hızlı dolar.</p>
+
+      <p>Bu soyut bir kültürel şikayet değil; pazar kendini denetleyemediği için düzenleyiciler devreye girmek zorunda kaldı. 14 Ağustos 2024'te ABD Federal Ticaret Komisyonu (FTC), 21 Ekim 2024'te yürürlüğe giren Tüketici Yorumları ve Referansları Nihai Kuralı'nı duyurdu ve ticari etkiyi yanlış yansıtmak için bot kaynaklı sahte takipçi, beğeni ve izlenme alım satımını açıkça yasakladı. Federal bir düzenleyici sahte takipçileri yasaklamak için resmi kural yazıyorsa, ortak mera çoktan ağır biçimde tahrip edilmiştir.</p>
+
+      <h2>Reklam açık artırmaları tükenişi neden hızlandırır?</h2>
+
+      <p>Aşırı otlatmanın neden kendi kendini düzeltmek yerine hızlandığını görmek için programatik reklam açık artırmalarının dikkati nasıl fiyatladığına bakın. Çoğu sosyal platform dağıtımı kısa vadeli etkileşim tahminine göre optimize eder: izlenme süresi, yorum, paylaşım ve tıklama oranı. Öfke, yapay çatışma ve abartılı vaatler, sakin bir analizden çok daha hızlı ekran durdurma ve daha uzun yorum kavgaları üretir. Sonuç olarak sıralama algoritması rage-bait hesaplara sistematik olarak daha geniş organik dağıtım ve daha düşük bin gösterim maliyeti (CPM) verir.</p>
+
+      <p>Çeyreklik erişim hedefleriyle çalışan medya planlamacıları tabloda iki seçeneği yan yana görür. A Seçeneği düşük CPM ile yüksek izlenme getiren gürültülü bir klip hesabıdır. B Seçeneği ise bunun üç katı CPM ile sakin bir alan uzmanıdır. Tablo, A Seçeneğine gelecekteki müşteri güveni üzerinde yarattığı negatif dışsallığı hiç fatura etmediği için bütçe A Seçeneğine gider. Bu nakit akışı daha fazla öfke üretimini finanse eder ve öneri motorunu daha da yüksek sesli kancaları öne çıkarmaya eğitir.</p>
+
+      <p>Bilgi ürünlerinin hasarı asimetrik kılan bir özelliği daha var. Dürüst uzmanlık rekabetsiz bir kamu malı gibidir: bir pazarlamacının şeffaf bir ölçümleme rehberini kullanması sonraki on okurun alacağı değeri azaltmaz. Güven ise tükenebilen ortak bir kaynaktır. Tekrarlanan doğru öngörülerle yavaşça kurulur, birkaç görünür aldatmacayla hızla erir. Kayıptan kaçınma (loss aversion) yüzünden tek bir kötü sürpriz, bellekte üç olağan iyi deneyimden çok daha ağır basar.</p>
+
+      <h2>Ostrom neden önemli: ortak kaynak nasıl yönetilir?</h2>
+
+      <p>Hardin'in 1968 makalesi karamsardı: açık ortak kaynakların ya tepeden devlet kontrolüyle ya da tam özelleştirmeyle çözülmezse kaçınılmaz olarak çökeceğini savundu. Yirmi iki yıl sonra siyaset ekonomisti Elinor Ostrom, <em>Governing the Commons</em> (1990) kitabıyla bu ikileme meydan okudu ve 2009 Nobel Ekonomi Ödülü'nü kazandı. Dünya çapındaki balıkçılık, orman ve sulama sistemlerini inceleyen Ostrom, toplulukların net sınırlar çizerek, davranışı görünür biçimde izleyerek ve kural bozanlara kademeli yaptırımlar uygulayarak ortak kaynakları sürdürülebilir kıldığını kanıtladı.</p>
+
+      <p>Pazarlamaya uyarlandığında Ostrom'un ilkeleri, açık algoritmik akışlar aşınırken sınırlı ve yönetilen güven ağlarının neden ayakta kaldığını açıklar. Medya satın alma ve danışmanlık işlerimde izleyici güvenini yönetilen bir kaynak gibi ele almak dört somut kararı değiştiriyor. İlk olarak, erişim sıçramalarını yapay dramalardan veya yanıltıcı başlıklardan alan isimleri ucuz CPM'lerine rağmen marka listelerinden çıkarıyorum. İkinci olarak, ödemeyi ham gösterim garantisinden çıkarıp yorum gruplarıyla taklit edilemeyecek doğrulanmış aksiyonlara bağlıyorum. Üçüncü olarak meslektaş atıflarına bakıyorum: aynı alandaki diğer uygulayıcılar bu kişinin işine gerçekten referans veriyor mu? Dördüncü olarak, sponsorlu bir paylaşım sonrası kanal gizleme, takipten çıkma ve olumsuz yorum eğilimlerini izliyorum.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Dikkat merası teşhisine karşı iki güçlü itiraz var ve ikisi de gerçek ağırlık taşıyor.</p>
+
+      <p>Birincisi, dikkat tek bir ortak mera olmayabilir. Her ineğin aynı otu yediği fiziksel bir otlağın aksine modern algoritmik akışlar izleyicileri binlerce ayrı davranış kümesine böler. TikTok'ta şaka ve öfke klipleri izleyen bir genç, Substack'te teknik bir vergi bülteni okuyan veya YouTube'da 40 dakikalık bir ürün incelemesi izleyen 42 yaşındaki bir CFO'nun güvenini tüketmek zorunda değildir. Algoritmik ayrıştırma düşük güvenli eğlence kümelerini yüksek güvenli uzman kümelerinden ayırabiliyorsa, internetin bir köşesindeki aşırı otlatma diğer köşeleri otomatik olarak kurutmaz.</p>
+
+      <p>İkincisi, pazar Akerlof'un limon sorununu markaların fedakarlığına gerek kalmadan maliyetli sinyallerle (costly signaling) zaten çözüyor olabilir. İkinci el araba pazarında ekspertiz raporları ve yetkili bayi garantileri tam çöküşü engelledi. İçerik pazarında da ücretli abonelikler, uzun vadeli marka elçilikleri ve kamuya açık geçmiş performanslar botların taklit edemeyeceği maliyetli sinyaller üretir. Üstelik Meta'nın 2024 Form 10-K raporunun gösterdiği gibi (yüzde 22 artışla 160,633 milyar dolar yıllık reklam geliri), reklamverenler açık sosyal akışlarda hala bütçe artıracak kadar ticari getiri bulabiliyor.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Çok yıllı tüketici güven araştırmaları ve dönüşüm kıyaslamaları, yapay zeka kaynaklı yem içerik hacmi iki katına çıkarken bile açık sosyal akışlardaki dürüst uzmanlara verilen alıcı tepkisinin sabit kaldığını veya arttığını gösterirse, algoritmik ayrıştırmanın yüksek güvenli nişleri Hardin'in mera metaforundan çok daha iyi koruduğunu kabul ederim.</p>
+
+      <h2>Sentetik gürültü büyürken bütçeyi nereye koyarım?</h2>
+
+      <p>Algoritmik filtreleme bazı cepleri korusa bile üretken yapay zeka inandırıcı görünen yem içerik üretmenin marjinal maliyetini sıfıra indirdi. Arz patladığında ham gösterim kıtlığını kaybeder, doğrulanmış güvenilirlik ise kıtlaşır. İzleyiciye her reklamı gardını alarak kaydırmayı öğreten bir klip kanalında on milyon ucuz gösterim almaktansa, okurlarının uzun bir analizi sonuna kadar okuyup harekete geçtiği küçük bir uzmana iki katı CPM ödemeyi tercih ederim.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Medya satın almada ucuz yemi cezalandırın:</strong> Erişim sıçramalarını yapay tartışmalardan veya sahte başlıklardan alan isimleri marka listelerinden çıkarıyorum.</li>
-        <li><strong>Doğrulanmış aksiyona ödeme yapın:</strong> Ücretin bir kısmını yorum gruplarıyla taklit edilemeyecek nitelikli trafiğe veya gerçek kayıtlara bağlayın.</li>
-        <li><strong>Meslektaş referanslarına bakın:</strong> Sektördeki diğer uygulayıcıların bu kişinin çalışmalarına gerçekten atıf yapıp yapmadığını kontrol edin.</li>
-        <li><strong>Takipten çıkma ve gizleme oranlarını izleyin:</strong> Sponsorlu bir paylaşım yayınlandıktan sonra kaç kişinin kanalı sessize aldığını takip edin.</li>
+        <li>Hardin, G. (1968). "The Tragedy of the Commons." <em>Science</em>, 162(3859), 1243–1248. (DOI: 10.1126/science.162.3859.1243)</li>
+        <li>Akerlof, G. A. (1970). "The Market for 'Lemons': Quality Uncertainty and the Market Mechanism." <em>Quarterly Journal of Economics</em>, 84(3), 488–500. Nobel Ödülü özeti: <a href="https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/facts/" target="_blank" rel="noopener noreferrer">https://www.nobelprize.org/prizes/economic-sciences/2001/akerlof/facts/</a></li>
+        <li>Ostrom, E. (1990). <em>Governing the Commons: The Evolution of Institutions for Collective Action</em>. Cambridge University Press. Nobel Ödülü özeti: <a href="https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/" target="_blank" rel="noopener noreferrer">https://www.nobelprize.org/prizes/economic-sciences/2009/ostrom/facts/</a></li>
+        <li>U.S. Federal Trade Commission (14 Ağustos 2024). "Federal Trade Commission Announces Final Rule Banning Fake Reviews and Testimonials." <a href="https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials" target="_blank" rel="noopener noreferrer">https://www.ftc.gov/news-events/news/press-releases/2024/08/federal-trade-commission-announces-final-rule-banning-fake-reviews-testimonials</a></li>
+        <li>Meta Platforms, Inc. (2025). Form 10-K (31 Aralık 2024 Mali Yılı). U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm</a></li>
       </ul>
-
-      <h2>Paranın bir sonraki durağı</h2>
-      <p>Yapay zeka akışları ucuz video ve metinlerle doldurdukça, ham erişim her ay daha da ucuzluyor. Doğrulanmış güven ise pahalılaşıyor. Bir klip kanalında on milyon ucuz gösterim satın almaktansa, okurlarının 2.000 kelimelik bir incelemeyi sonuna kadar okuduğu küçük bir uzmana iki katı CPM ödemeyi tercih ederim.</p>
-
-      <hr />
-      <section class="footnotes">
-        <ol>
-          <li id="fn1">Hardin, G. (1968). "The Tragedy of the Commons." Science. <a href="#fnref1">↩</a></li>
-          <li id="fn2">Akerlof, G. A. (1970). "The Market for 'Lemons': Quality Uncertainty and the Market Mechanism." Quarterly Journal of Economics. <a href="#fnref2">↩</a></li>
-        </ol>
-      </section>
     `
   },
   "intellectual-captivity-luxury-dopamine": {
@@ -510,34 +532,63 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "influencer-marketing-measurement-problem": {
     title: "Son Tıklama Modeli Influencer Bütçelerini Nasıl Yanıltır?",
-    excerpt: "Müşteri ürünü Ocak ayında bir içerik üreticide görür, Mart'ta Google'da aratıp alır. Son tıklama tüm krediyi Google'a verir. Gerçek etkiyi ölçmenin 4 yolu.",
+    excerpt: "Son tıklama atribüsyonu korelasyonu nedensellik sanır ve içerik üreticilerinin getirdiği satışları markalı aramaya yazar. Saha deneyleri ne gösteriyor?",
     date: "11 Oca 2026",
     content: `
-      <p>Geçen yıl bir cilt bakım markası bana analiz panelini gösterdi. İndirim kodu kullanımları düşük göründüğü için en iyi üç YouTube içerik üreticisiyle sözleşmelerini kesmişlerdi. İki ay sonra Google'daki markalı arama hacimleri %38 düştü.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> eBay ve Facebook'ta yapılan büyük ölçekli saha deneyleri, gözlemsel ve son tıklama atribüsyonunun alt huni kanallarını sistematik olarak abarttığını ve üst hunideki gerçek nedensel artışı kaçırdığını defalarca kanıtladı. Bir markanın kullanması gereken ölçüm seti ise ciro ölçeğine ve coğrafi dağılımına göre değişir.</p>
 
-      <p>Satışı getiren içerik üreticileriydi. Google sadece kasada fişi kesiyordu.</p>
+      <p>Cilt bakımı ve doğrudan tüketiciye satış (DTC) denetimlerinde sıkça karşılaştığım bir örüntüyü düşünün (bileşik örnek senaryo). Bir marka, 7 günlük son tıklama raporunda indirim kodu kullanımları düşük göründüğü için en iyi üç YouTube içerik üreticisiyle çalışmayı keser. İki ay sonra Google'daki markalı arama hacmi sert biçimde düşer ve performans ekibi arama reklamlarının neden bir anda verimsizleştiğini açıklayamaz.</p>
 
-      <h2>İki aylık gecikme</h2>
-      <p>İnsanlar nadiren bir TikTok videosunun içindeki linke tıklayıp o saniyede 150 dolarlık bir ürünü satın alır. Ocak ayında bir içerik üreticisinin üründen bahsettiğini izlerler. Şubat'ta bir arkadaşlarında görürler. Mart ayında Google'a marka adını yazıp satın alırlar.</p>
+      <p>Talebi yaratan içerik üreticileriydi. Markalı arama ise yalnızca kasada fişi kesiyordu.</p>
 
-      <p>Son tıklama (last-click) modeli bu satışın %100 kredisini markalı arama reklamına yazar. Ardından performans ekibi arama reklamlarına daha fazla bütçe kaydırır ve talebi en başta yaratan içerik üreticisi bütçesini kısar.</p>
+      <h2>Mekanizma: seçim yanlılığı, gecikme ve nedensel yanılgı</h2>
 
-      <p style="text-align: center; font-style: italic; margin: 2rem 0;">İçerik Üretici Bahsi &rarr; Hafıza &rarr; Markalı Arama &rarr; Satın Alma</p>
+      <p>Son tıklama atribüsyonu içerik üreticisi iş birliklerinde iki ayrı istatistiksel hata yüzünden çöker: gecikme uyumsuzluğu ve seçim yanlılığı (selection bias).</p>
 
-      <blockquote>"İçerik üreticisi iş birliklerini yalnızca indirim kodlarıyla değerlendirmek, bir açıkhava ilanını kaç kişinin direğe tırmanıp panoya dokunduğuyla ölçmeye benzer."</blockquote>
+      <p>Gecikme uyumsuzluğu, içerik üreticisi etkisinin nadiren tek bir tarayıcı oturumunda satışa dönmesinden kaynaklanır. Bir alıcı Ocak ayında güvendiği bir uzmanın 150 dolarlık bir ürünü incelediğini izler (örnek zaman çizelgesi), Şubat'ta bir arkadaşından duyar ve Mart'ta iş bilgisayarında Google'a marka adını yazıp satın alır. Satın alma haftalar sonra farklı bir cihazda ve affiliate linkine tıklamadan gerçekleştiği için son tıklama modeli kredinin yüzde 100'ünü Google Arama'ya, yüzde 0'ını ise içerik üreticisine yazar. Bütçe dağılımı o paneli izlediğinde ekip talep yaratmaktan bütçe kesip kendi marka adına teklif vermeye kayar.</p>
 
-      <h2>Gerçekte ne olduğunu ölçmenin dört yolu</h2>
-      <p>Gerçek ticari artışı görmek için dört kontrolü birleştiriyorum:</p>
+      <p>Seçim yanlılığı bu bozulmayı büyütür. Markalı bir arama reklamına tıklayan kişiler zaten marka adını arıyordur; büyük bir kısmı reklamın hemen altındaki organik bağlantıya bedavaya tıklayacaktır. Ekonomistler Thomas Blake, Chris Nosko ve Steven Tadelis bunu eBay'de yürüttükleri ve NBER Working Paper 20171 olarak yayınlanıp 2015'te <em>Econometrica</em> dergisinde basılan büyük ölçekli saha deneyiyle kanıtladı. Rastgele seçilen coğrafi pazarlarda ücretli arama reklamlarını kapatarak, marka kelimesi reklamlarının neredeyse hiç kısa vadeli artımlı (incremental) satış üretmediğini çünkü mevcut kullanıcıların zaten organik sonuçlara tıkladığını ve standart atribüsyon modellerinin ücretli arama getirisini fazlasıyla abarttığını gösterdiler.</p>
 
-      <ul>
-        <li><strong>Bölgesel kontrol grupları (Holdout testleri):</strong> Kampanyayı bir şehirde veya ülkede çalıştırırken benzer bir bölgeyi karanlıkta bırakın, ardından toplam satış artışını karşılaştırın.</li>
-        <li><strong>Markalı arama sıçramaları:</strong> Büyük bir video yayınlandıktan sonraki 72 saat içinde Google Search Console'daki marka aramalarını izleyin.</li>
-        <li><strong>Satın alma sonrası anketler:</strong> Ödeme onay ekranına tek bir zorunlu soru koyun: "Bizi ilk nerede duydunuz?"</li>
-        <li><strong>12 aylık kohort takibi:</strong> İçerik üreticisi kampanya haftalarında gelen müşterilerin tekrar satın alma oranlarını, indirim reklamından gelen alıcılarla karşılaştırın.</li>
-      </ul>
+      <p>Aynı sorun gözlemsel dijital atribüsyonun geneli için geçerlidir. 2019'da <em>Marketing Science</em> dergisinde yayınlanan çalışmada Brett Gordon, Florian Zettelmeyer, Neha Bhargava ve Dan Chapsky, Facebook'ta yüz milyonlarca kullanıcı gözlemini kapsayan 15 büyük ölçekli saha deneyini inceledi. Gerçek rastgele kontrollü deneyleri (artımlılık testleri) standart gözlemsel atribüsyon ve istatistiksel eşleştirme modelleriyle karşılaştırdılar. Gözlemsel modeller binlerce demografik ve davranışsal değişkeni kontrol ettiğinde bile gerçek nedensel etkiyi yakalayamadı ve gözlemlenemeyen seçim yanlılığı yüzünden reklam etkinliğini ciddi ölçüde abarttı.</p>
+
+      <p>Bu iki bulguyu içerik üreticisi pazarlamasına uyguladığınızda yönetim hatası netleşir. Markalar içerik üreticilerini katı doğrudan yanıt araçlarıyla (kupon kodları ve 7 günlük tıklama linkleri) yargılarken, onların ısıttığı alıcıların kredisini arama ve yeniden hedefleme reklamlarına bırakır. Fine F. Leung, Flora Fang Gu ve Robert W. Palmatier'in 2022 yılında <em>Journal of Marketing</em> dergisinde yayınlanan çalışmasında gösterildiği gibi, içerik üreticilerini doğru değerlendirmek hem maliyeti hem de artımlı etkileşim esnekliğini birlikte hesaplamayı gerektirir.</p>
+
+      <h2>Bütçe yanılgısı şirket içinde nasıl katlanır?</h2>
+
+      <p>Medya harcamasını yalnızca son tıklama ROAS'ına göre dağıtan bir şirkette dört çeyrek boyunca neler yaşandığına bakın. 1. Çeyrekte marka YouTube içerik üreticileri, podcast'ler, ücretli sosyal medya ve markalı Google Arama arasında dengeli bir dağılım yürütür. Son tıklama paneli markalı aramada 9x, yeniden hedeflemede 5x, YouTube içerik üreticilerinde ise kupon kodu üzerinden 1,1x getiri gösterir (örnek rakamlar).</p>
+
+      <p>2. Çeyrekte finans ekibi, yanında 9x getiren bir kanal dururken neden 1,1x getiren kanala bütçe ayrıldığını sorar. Performans yöneticisi YouTube bütçesini yarıya indirir ve markalı arama ile yeniden hedefleme tekliflerini artırır. İlk dört ila altı hafta boyunca toplam verimlilik gerçekten artmış gibi görünür; çünkü marka 1. Çeyrekte içerik üreticilerinin yarattığı gecikmeli talebi yeni talep maliyetine katlanmadan toplamaktadır. Bu kısa yapay sıçrama yönetimi kesintinin dahiyane olduğuna ikna eder.</p>
+
+      <p>3. ve 4. Çeyreğe gelindiğinde gecikmeli talep havuzu boşalır. Google'a girip marka adını arayan yeni alıcı sayısı düşer. Markalı arama hacmi küçülür, yeniden hedefleme havuzları daralır ve pahalılaşır, tüm şirkette ortalama müşteri edinme maliyeti yükselir. Neden (2. Çeyrekte içerik üreticilerini kesmek) ile sonuç (4. Çeyrekte duran ciro) arasında iki çeyrek olduğu için ekip iki olayı nadiren birbirine bağlar. Bunun yerine kreatif yorgunluğu veya mevsimselliği suçlayıp çeyrek hedefini tutturmak için daha derin indirimlere gider.</p>
+
+      <h2>Kendinizi kandırmadan içerik üreticisi etkisini nasıl ölçersiniz?</h2>
+
+      <p>Ölçümlemeyi düzeltmek içerik üreticilerine "marka bilinirliği" etiketiyle açık çek vermek demek değildir. Tek tıklama sayımını, insanların gerçek satın alma gecikmesine uyan çoklu nedensel kontrollerle değiştirmek demektir.</p>
+
+      <p>Markanın yeterli bölgesel hacmi varsa en temiz yöntem bölgesel kontrol (geo-holdout) testidir. Eşleşen iki veya üç şehirde yoğun bir yerel içerik üreticisi dalgası çalıştırırken benzer kontrol şehirlerini karanlıkta bırakın ve 30 ila 60 gün boyunca toplam bölgesel ciro ile markalı arama artışını karşılaştırın. Test şehirlerinde kasanın kontrol şehirlerine göre kıpırdayıp kıpırdamadığını görmek için tek bir kullanıcı çerezine bile ihtiyacınız yoktur.</p>
+
+      <p>Coğrafyayı temizce bölemeyen daha küçük markalar için üç hafif kontrolü birleştirin. İlk olarak, büyük bir içerik üreticisi videosu yayına girdikten sonraki 72 saatte Google Search Console ve doğrudan trafikteki markalı arama sıçramalarını izleyin. İkinci olarak, sipariş onay ekranına rastgele sıralı seçeneklerle tek bir soru koyun ("Bizi ilk nerede duydunuz?"); bu, tıklama izi bırakmayan kulaktan kulağa ve kapalı mesajlaşma keşiflerini yakalar. Üçüncü olarak, 6 ila 12 aylık kohort tutundurmasını takip edin: içerik üreticisi kampanya haftalarında gelen alıcıların tekrar satın alma ve iade oranlarını indirim reklamından gelen alıcılarla karşılaştırın.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>İçerik üreticisi pazarlamasında son tıklama standartlarını gevşetmeye karşı iki güçlü itiraz var.</p>
+
+      <p>Birincisi, hesap verebilirlik riski. Ajanslara ve marka yöneticilerine "etki iki ay sonra markalı aramada görünür" dediğinizde, başarısız kampanyalara yanlışlanması zor, rahat bir mazeret vermiş olursunuz. Son tıklama kupon kodları yanlı olsa da bir disiplin sağlar: bir markanın hiç satın alma niyeti üretmeyen karizmatik hesaplara 200.000 dolar dökmesini engeller. Stok finanse etmek için 30 günde nakit geri dönüşüne ihtiyaç duyan nakit kısıtlı bir girişim için 90 gün belirsiz "markalı arama artışı" beklemek işletmeyi işletme sermayesiz bırakabilir.</p>
+
+      <p>İkincisi, küçük ölçekte deneysel gürültü. eBay veya Facebook'taki gibi bölgesel kontrol testleri istatistiksel güç için büyük örneklem gerektirir. Yılda 2 milyon dolar ciro yapan bir marka 10.000 dolarlık bir içerik üreticisi uçuşunda anlamlı 3 şehirlik holdout testi yapamaz; haftalık hava durumu veya maaş günü dalgalanmaları yüzde 5'lik bir artışı gürültüde boğar. Benzer şekilde satın alma sonrası anketler hatırlama yanlılığı taşır: müşteriler kendilerini dürten spesifik niş video yerine en bilinen platformun (Instagram veya Google) adını söyler.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Orta ölçekli e-ticaret markalarında yapılan kontrollü artımlılık çalışmaları, içerik üreticisi kupon kodu kullanım oranlarının gerçek bölgesel holdout ciro artışıyla yüksek korelasyon (örneğin 0,8'in üzerinde) gösterdiğini ortaya koyarsa, son tıklama kodlarının ekonomistlerin varsaydığından çok daha iyi bir gösterge olduğunu kabul ederim.</p>
 
       <h2>Matematiği düzelttiğinizde ne değişir?</h2>
-      <p>Link tıklamalarının yanında markalı arama artışını ve ödeme sonrası anket yanıtlarını takip etmeye başladığınızda, size en yüksek kar marjlı müşterileri getiren içerik üreticilerini işten çıkarmayı bırakırsınız.</p>
+
+      <p>"Bilinirliğe" körü körüne inanmak ile son tıklama kodlarının çarpıtması arasında sıkışmak zorunda değilsiniz. UTM linklerini ve kodları taban sinyal olarak tutun, yanına ödeme sonrası anket verisi ile 72 saatlik markalı arama takibini ekleyin ve bütçeniz elverdiğinde yılda en az bir gerçek bölgesel kontrol testi çalıştırın. Markalı aramanın üst huni talebinin kredisini çalmasını durdurduğunuz anda, müşteri tabanınızı gerçekten büyüten içerik üreticilerini işten çıkarmayı bırakırsınız.</p>
+
+      <h2>Kaynaklar</h2>
+      <ul>
+        <li>Blake, T., Nosko, C., &amp; Tadelis, S. (2015). "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment." <em>Econometrica</em> (NBER Working Paper No. 20171). <a href="https://www.nber.org/papers/w20171" target="_blank" rel="noopener noreferrer">https://www.nber.org/papers/w20171</a></li>
+        <li>Gordon, B. R., Zettelmeyer, F., Bhargava, N., &amp; Chapsky, D. (2019). "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook." <em>Marketing Science</em>, 38(2), 193–225. <a href="https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html</a></li>
+        <li>Leung, F. F., Gu, F. F., &amp; Palmatier, R. W. (2022). "Influencer Marketing Effectiveness." <em>Journal of Marketing</em>, 86(6), 93–115. <a href="https://ira.lib.polyu.edu.hk/handle/10397/95941" target="_blank" rel="noopener noreferrer">https://ira.lib.polyu.edu.hk/handle/10397/95941</a></li>
+      </ul>
     `
   },
   "reach-is-not-influence": {
@@ -636,61 +687,107 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "authority-is-a-system-outcome": {
     title: "Uzun Vadeli Marka Elçileri Güveni Nasıl İnşa Eder?",
-    excerpt: "Mavi, her çeyrekte yüz değiştirmek yerine yıllarca Serenay Sarıkaya ve Kıvanç Tatlıtuğ ile çalıştı. Uzun süreli iş birlikleri güveni nasıl katlar?",
+    excerpt: "Mavi 2010'dan beri Kıvanç Tatlıtuğ ve yıllarca Serenay Sarıkaya ile çalıştı. Maliyetli sinyal teorisi uzun vadeli anlaşmaların neden kazandığını nasıl açıklar?",
     date: "11 Oca 2026",
     content: `
-      <p>Mavi'nin yıllar boyunca Serenay Sarıkaya ve Kıvanç Tatlıtuğ ile nasıl çalıştığına ya da büyük otel gruplarının aynı ünlü marka elçisini en az üç sezon boyunca nasıl koruduğuna bakın. Bunu, her bahar tek seferlik paylaşımlar için on iki farklı influencer kiralayıp Haziran'da hepsini bırakan bir moda markasıyla karşılaştırın.</p>
+      <p><strong>Güven düzeyi: Çalışma görüşü.</strong> Bilgi ekonomisindeki marka sinyalleme teorisi, çok yıllık tutarlılığın algılanan alıcı riskini neden düşürdüğünü güçlü biçimde açıklar ve Mavi gibi uzun soluklu elçi programları modeli pratikte gösterir. Buna karşın uzun vadeli elçilikler, kötü yönetildiğinde markaya zarar verebilecek tek kişi riski ve kreatif aşınma taşır.</p>
 
-      <p>İnsanlar yıllar boyunca aynı yüzün aynı markanın arkasında durduğunu gördüğünde, bunu ücretli bir reklam olarak görmeyi bırakır. Gerçek bir bağlılık olarak görmeye başlar.</p>
+      <p>Mavi'nin son on beş yılda ünlü marka yüzleriyle kurduğu yapıya bakın. Kıvanç Tatlıtuğ, 2010 yılından bu yana tekrarlanan kampanyalarda Mavi'nin ana erkek yüzü oldu. Serenay Sarıkaya da benzer şekilde 2010'lar boyunca ve sonrasında Mavi'nin kadın koleksiyonlarının çok yıllık ana yüzü olarak yer aldı; ardından Mavi, Cumhuriyet'in 100. yılı için Ekim 2023'te iki ismi ilk kez ortak bir kampanyada bir araya getirdi. Bu sürekliliği, her bahar tek seferlik paylaşımlar için on iki farklı influencer kiralayıp Haziran'da hepsini bırakan moda markalarıyla karşılaştırın.</p>
 
-      <p>Aynı matematik içerik üreticisi için de geçerlidir. Altı ayda beş rakip moda markasıyla çalışan bir içerik üreticisi kendi adını ucuzlatır. Tek bir markayla uzun vadeli elçi olarak çalışan kişi ise markaya değer katarken kendi marka değerini de yukarı taşır. İki taraf da sadık kalarak daha fazla kazanır.</p>
+      <p>İzleyici yıllar boyunca aynı yüzün aynı markanın arkasında durduğunu gördüğünde, kampanyayı kiralanmış bir reklam olarak okumayı bırakır. Karşılıklı bir bağlılık olarak görmeye başlar.</p>
 
-      <h2>Beyin tekrarı neden ödüllendirir?</h2>
-      <p>İnsanlar her gün sıfırdan değerlendirme yapmaktan yorulur. Bir şirket yıllar boyunca aynı standartları, aynı yüzleri ve aynı ürün kalitesini koruduğunda, alıcılar alternatif aramayı bırakır. Tanıdık isme yönelirler çünkü o marka onları hiçbir zaman kötü bir sürprizle karşılaştırmamıştır.</p>
+      <h2>Mekanizma: maliyetli sinyal olarak marka değeri</h2>
 
-      <p style="text-align: center; font-style: italic; margin: 2rem 0;">Net Söz &rarr; Çok Yıllık Tutarlılık &rarr; Varsayılan Güven</p>
+      <p>1998 yılında pazarlama ekonomistleri Tülin Erdem ve Joffre Swait, <em>Journal of Consumer Psychology</em> dergisinde "Bir Sinyalleme Olgusu Olarak Marka Değeri" (Brand Equity as a Signaling Phenomenon) makalesini yayınladı. Dikkat çekici bir detay: modellerini ampirik olarak test ettikleri ürün kategorilerinden biri bizzat kot pantolon (jeans) kategorisiydi. Bilgi ekonomisini uygulayan Erdem ve Swait, alıcıların satın almadan önce dayanıklılığı, kalıbı veya kaliteyi eksiksiz inceleyemediği eksik bilgili pazarlarda markanın bir güvenilirlik sinyali işlevi gördüğünü gösterdi. Güvenilirlik iki sütuna dayanır: dürüstlük (vaat edileni teslim etme isteği) ve uzmanlık (bunu teslim etme becerisi). Bir marka zaman içinde tutarlı sinyal verdiğinde alıcı için iki gerçek maliyeti düşürür: bilgi arama maliyeti ve algılanan satın alma riski.</p>
 
-      <p>Bu konumu dört alışkanlık inşa eder:</p>
+      <p>Şimdi sinyalleme teorisini ünlü ve içerik üreticisi iş birliklerine uygulayın. Ekonomide bir sinyal ancak taklit etmesi maliyetliyse işe yarar. Tek bir sponsorlu Instagram hikayesi içerik üreticisi için paylaşması, marka içinse satın alması ucuz bir şeydir. İki taraf da uzun vadeli itibarını diğeri üzerine koymamıştır. Alıcı bu tavsiyenin itibar riski açısından neredeyse bedava olduğunu bildiği için sinyal çok az güvenilirlik taşır.</p>
+
+      <p>Çok yıllık ve tek kategorili bir marka elçiliği iki taraf için de sinyalleme matematiğini değiştirir. Tanınmış bir oyuncu veya alan uzmanı üç ila beş yıl boyunca tek bir denim markasına veya tek bir otel grubuna bağlandığında, o kategorideki rakiplerden gelecek tüm teklifleri kamuya açık biçimde reddetmiş olur. Ürün kalitesi çökerse elçinin kendi itibarı doğrudan darbe alır. Vazgeçilen o gelir ve paylaşılan itibar riski bir teminat işlevi görür. İzleyici "maliyetli sinyal" kavramını bilmese bile, uzun ömürlülüğü iki tarafın da gelecek yıl sahada olacağının kanıtı olarak okur.</p>
+
+      <p>Aynı iki taraflı değer içerik üreticisi için de geçerlidir. Altı ayda beş rakip giyim markasını tanıtan bir içerik üreticisi, pazara zevkinin kiralık olduğu mesajını verir ve uzun vadeli fiyatlama gücünü düşürür. Uyumlu tek bir markayla birden fazla sezon çalışan kişi ise markanın prodüksiyon standardından yararlanırken kendi seçici konumunu güçlendirir.</p>
+
+      <h2>Tek seferlik kampanyalar bellek eşiğini neden aşamaz?</h2>
+
+      <p>Çoğu tüketici kategorisinde dikkat hızla söner. Alıcılar tam kampanyanın çıktığı Salı günü kot pantolon aramıyor, otel rezervasyonu yapmıyor veya banka değiştirmiyor. İhtiyaç doğduğunda, aylar sonra satın alıyorlar. Bir marka hafta sonu uçuşları için kırk alakasız içerik üreticisi arasında döndüğünde, çok az tüketici marka-kişi eşleşmesini uzun süreli belleğe yazacak sıklıkta görür. Kampanya anlık erişim satın alır ama kalıcı zihinsel erişilebilirlik kurmaz.</p>
+
+      <p>Çok yıllık elçilikler bu bellek eşiğini birikimli tekrarla aşar. Her sezonluk kampanya sıfırdan başlamak yerine önceki üç sezonun bıraktığı bellek izinin üzerine biner. Medya verimliliği de zamanla artar: izleyici videonun ilk iki saniyesinde veya elli metre ötedeki açıkhava panosunda eşleşmeyi hemen tanır. Fine F. Leung, Flora Fang Gu ve Robert W. Palmatier'in 2022 <em>Journal of Marketing</em> çalışmasında belgelediği gibi, takipçi beklentileriyle marka kimliği arasındaki uyum, ham erişimden çok daha güçlü biçimde getiriyi belirler.</p>
+
+      <h2>Lider iletişimi de aynı saatle çalışır</h2>
+
+      <p>Bu mekanizma yalnızca ücretli elçilerle sınırlı değildir. Üst yönetim iletişimi de aynı sinyalleme kısıtı altında çalışır. Bir şirket on sekiz ayda bir CEO, ajans konumlandırması ve marka sloganı değiştirdiğinde müşteriler ve perakende alıcıları için belirsizlik artar. İyi ve kötü çeyreklerde aynı temel ürün standartlarını tekrarlayan tutarlı lider yüzleri hem çalışanlar hem yatırımcılar hem de müşteriler için algılanan riski düşürür.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Çok yıllık marka elçiliklerinin, kısa vadeli dönen anlaşmaların kaçındığı üç ciddi riski vardır.</p>
+
+      <p>Birincisi, tek kişi itibar şoku. On yıllık marka belleğini bir veya iki ünlü yüze bağladığınızda devasa bir tekil risk üstlenirsiniz. Elçi kamuya açık bir skandala, siyasi tartışmaya veya kişisel krize karışırsa marka anında ilişkilendirme zararı görür ve pahalı acil yeniden çekimler ile sözleşme fesihleriyle karşılaşır. Bütçeyi otuz küçük içerik üreticisine yaymak tek bir kişinin hatasının etki alanını sınırlar.</p>
+
+      <p>İkincisi, aşınma ve demografik yaşlanma. 2012'de 22 yaşındaki alışverişçilerde güçlü karşılık bulan bir yüz, 2026'da 22 yaşındaki kitleye "ablamın/abimin markası" sinyali verebilir. Bir marka kültürel giriş noktalarını tazelemeden aynı elçi kadrosunu fazla uzun tutarsa, tutarlılık alakasızlığa dönüşebilir. Genç ve yükselen içerik üreticilerini döndürmek markanın hızlı değişen alt kültürlerle ve ana akım ünlüleri izlemeyen Z kuşağı cepleriyle temasını canlı tutar.</p>
+
+      <p>Üçüncüsü, pazarlık gücü kilitlenmesi. Bir elçi markanızla özdeşleştiğinde ondan vazgeçmek sizin için pahalı hale gelir. Sözleşme yenileme zamanında menajeri, ayrılmanın marka tanınırlığınızı sarsacağını bilir ve uzun vadeli anlaşmanın yaratması beklenen kar marjı avantajını eritecek sert ücret artışları talep edebilir.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Giyim ve konaklama kategorilerindeki ekonometrik marka artışı takipleri, yenileme ücreti enflasyonu ve kriz maliyetleri hesaba katıldığında yılda 50'den fazla mikro içerik üreticisi döndüren markaların 3 yıllık ünlü elçilere dayanan markalarla eşit veya daha yüksek güven skoruna ve daha düşük karma CAC'ye ulaştığını gösterirse görüşümü güncellerim.</p>
+
+      <h2>Tuzağa düşmeden uzun vadeli anlaşma nasıl kurulur?</h2>
+
+      <p>Erdem ve Swait'in tutarlılık getirisini alırken tek kişi riskini sınırlamanın pratik yolu halter (barbell) dağılımıdır. Marka düzeyindeki iş birliği bütçesinin yüzde 60 ila 70'ini ürün DNA'nıza uyan, net kategori münhasırlığı, ahlak maddesi ve önceden tanımlı yenileme tavanı içeren iki veya üç çok yıllık elçiye bağlayın. Kalan yüzde 30 ila 40'ı ise aşınma başlamadan önce yedek yüzler yetiştirmek için 6 aylık denemelerle yükselen uzmanları test etmeye ayırın.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Çok yıllık elçi anlaşmaları:</strong> Hafta sonu kampanyası için elli yüz kiralamak yerine, daha az sayıda isimle iki veya üç yıllık sözleşmeler imzalayın.</li>
-        <li><strong>Tutarlı lider iletişimi:</strong> Üst yönetim iletişimini istikrarlı tutun ki müşteriler iyi çeyreklerde de kötü çeyreklerde de aynı öncelikleri duysun.</li>
-        <li><strong>Marka dışı anlaşmalara hayır demek:</strong> Kendi alanı dışındaki kategorileri reddeden içerik üreticileri, önerilerinin inandırıcılığını korur.</li>
-        <li><strong>Her seferinde aynı ürün standardı:</strong> Çeyreklik kar marjını şişirmek için malzeme kalitesini asla sessizce düşürmeyin.</li>
+        <li>Erdem, T., &amp; Swait, J. (1998). "Brand Equity as a Signaling Phenomenon." <em>Journal of Consumer Psychology</em>, 7(2), 131–157. (DOI: 10.1207/s15327663jcp0702_02)</li>
+        <li>Leung, F. F., Gu, F. F., &amp; Palmatier, R. W. (2022). "Influencer Marketing Effectiveness." <em>Journal of Marketing</em>, 86(6), 93–115. <a href="https://ira.lib.polyu.edu.hk/handle/10397/95941" target="_blank" rel="noopener noreferrer">https://ira.lib.polyu.edu.hk/handle/10397/95941</a></li>
       </ul>
-
-      <blockquote>"Güveni zekice bir sloganla talep edemezsiniz. Üç yıl üst üste aynı şekilde durarak kazanırsınız."</blockquote>
-
-      <h2>Yıllık bütçe planlayan müşterilere ne söylüyorum?</h2>
-      <p>İçerik üreticisi listenizi yarıya indirin ve ürününüzü gerçekten kullanan isimlerin sözleşme süresini iki katına çıkarın. İlk kampanya bilinirlik getirir. Aynı kişiyle yapılan dördüncü kampanya ise gerçek kar marjının başladığı yerdir.</p>
     `
   },
   "engineering-meaning-automated-systems": {
     title: "Pazarlama Otomasyonlarının Çoğu Neden Spam Gibi Hissettirir?",
-    excerpt: "Bir hafta sonu Prag ve Paris'i karşılaştırdım. Booking.com nasıl bir gezi planladığımı sormak yerine bir ay boyunca bana Prag araç kiralama spam'i attı.",
+    excerpt: "Prag ve Paris'i karşılaştırmak bir ay boyunca Prag araç kiralama spam'ini tetikledi. Gezinmeyi kesin karar sanmak psikolojik tepkiyi nasıl doğurur?",
     date: "11 Oca 2026",
     content: `
-      <p>Geçen yıl bir hafta sonu Prag'daki otellere ve müzelere baktım. Uçak bileti almamıştım. Bir hafta sonu kaçamağının maliyetini görmek için Prag ile Paris'i karşılaştırıyordum.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Hem yeniden hedefleme özgüllüğü üzerine saha deneyleri hem de kişiselleştirme derinliği ve tüketici tepkisi (reactance) çalışmaları, erken aşama araştırmacılara aşırı spesifik otomatik mesajlar atmanın ters teptiğini doğruluyor. Temel şerh ise şu: agresif hatırlatma akışları geç aşama alıcılarda kısa vadeli dönüşümü hala yukarı çekiyor ve büyük seyahat platformları bu yüzden onları kapatmıyor.</p>
 
-      <p>Booking.com bu gezinme oturumunu kesinleşmiş bir karar sanıp harekete geçti. Sonraki üç hafta boyunca gelen kutum otomatik uyarılarla doldu: "Prag otel fiyatları yükseliyor", "Prag müze kartınızı kaçırmayın", "Prag'da araç kiralayın." Gelen her e-posta, bir sonrakini açma ihtimalimi biraz daha düşürdü.</p>
+      <p>Geçen yıl bir hafta sonu Prag'daki otellere ve müzelere baktım. Uçak bileti almamıştım. Bir hafta sonu kaçamağının maliyetini görmek için Prag ile Paris'i karşılaştırıyor ve o ay seyahat edip etmeyeceğime bile henüz karar veriyordum.</p>
 
-      <p>Bir otel sayfasına tıklamam Prag'a gitmeye karar verdiğim anlamına gelmez. Sistem bunun yerine bana tek bir akıllı soru sorsaydı ne olurdu? "İki kişilik bir hafta sonu mu planlıyorsunuz? Prag ve Paris'te romantik hafta sonu aktivitelerinin karşılaştırması burada." Böyle bir e-posta rezervasyonumu o anda kazanırdı.</p>
+      <p>Booking.com bu bağlamın hiçbirini okumadı. Sonraki üç hafta boyunca gelen kutum otomatik uyarılarla doldu: Prag otel fiyatları yükseliyor, Prag müze kartları, Prag havalimanı araç kiralama teklifleri. Her e-posta, sıradan bir karşılaştırma tıklamasını kesinleşmiş bir seyahat planı gibi gördü. Her e-posta, bir sonrakini açma ihtimalimi biraz daha düşürdü.</p>
 
-      <h2>Tıklamayı kararla karıştırmak</h2>
-      <p>Kitlesel pazar ve FMCG markaları pazarlama otomasyonlarında bu hatayı her gün yapıyor. Bir kullanıcı kategori sayfasına iki kez baktı diye tetikleyici ateşleniyor. CRM, kişinin neden baktığını hiç anlamadan tıkladığı ürün için %10 indirim dayatan beş takip e-postası gönderiyor.</p>
+      <p>Bir otel sayfasına tıklamam Prag'a gitmeye karar verdiğim anlamına gelmez. Sistem bunun yerine tek bir bağlam sorusu sorsaydı (örneğin iki kişilik romantik bir hafta sonu planlayıp planlamadığımı sorup Prag ile Paris'teki deneyimlerin nasıl karşılaştığını gösterseydi), henüz vermediğim bir karar için beni darlamak yerine karar vermeme yardımcı olurdu.</p>
 
-      <p>Otomasyon yanlış tahmin yürütüp üstüne bir de sesini yükselttiğinde, müşteri anlaşıldığını değil takip edildiğini hisseder.</p>
+      <h2>Mekanizma: tercih özgüllüğü ve psikolojik tepki</h2>
 
-      <p style="text-align: center; font-style: italic; margin: 2rem 0;">Ham Tıklama &rarr; Yanlış Varsayım &rarr; Spam &rarr; Abonelikten Çıkış</p>
+      <p>İki ampirik çalışma bu tarz pazarlama otomasyonunun neden hizmet değil de spam gibi hissettirdiğini net biçimde açıklıyor.</p>
 
-      <blockquote>"Birinin on dakika önce göz attığı ürünü peşinden gezdirmek kişiselleştirme değil, tembel örüntü eşleştirmesidir."</blockquote>
+      <p>Birincisi, araştırma aşaması ile mesaj özgüllüğü arasındaki uyumsuzluk. Anja Lambrecht ve Catherine Tucker, 2013 yılında <em>Journal of Marketing Research</em> dergisinde yayınladıkları saha deneyinde bir online seyahat şirketinin dinamik yeniden hedefleme reklamlarını inceledi. Genel marka reklamlarını, kullanıcının az önce baktığı tam oteli veya seyahat ürününü gösteren dinamik reklamlarla karşılaştırdılar. Ortalama olarak aşırı spesifik dinamik reklamlar genel reklamlardan daha kötü performans gösterdi. Neden? Çünkü kullanıcılar hala geniş keşif aşamasındayken (Prag ile Paris'i kıyaslarken veya hiç gitmeyip gitmeyeceğini düşünürken) tercihleri henüz akışkan ve soyuttur. Çok erken aşamada dar ve somut bir teklif itmek kısıtlayıcı ve uyumsuz hissettirir. Spesifik ürün tetikleyicileri, ancak kullanıcılar son adayları kıyaslamak için yorum sayfalarını gezmek gibi tercihlerin daraldığına dair davranış sinyalleri verdiğinde genel hatırlatmaları geçebildi.</p>
 
-      <h2>Otomatik akışları nasıl düzeltiyorum?</h2>
-      <p>Otomatik e-postaları gerçekten işe yarar hale getirmek için CRM'de dört kuralı değiştiriyorum:</p>
+      <p>İkincisi, kişiselleştirme derinliği, güven ve psikolojik tepki (psychological reactance) etkileşimi. Alexander Bleier ve Maik Eisenbeiss, 2015 yılında <em>Journal of Retailing</em> dergisinde yayınladıkları çalışmada kişiselleştirme derinliğinin (mesajın kullanıcının son tıklamasını ne kadar birebir yansıttığının) tüketici güveniyle nasıl etkileştiğini inceledi. Yüksek derinlikli kişiselleştirmenin ancak tüketici hem markaya güvendiğinde hem de mesajı o anki hedefine faydalı bulduğunda çalıştığını gösterdiler. Yüksek derinlikli tetikleyiciler niyetle eşleşmeden tekrar tekrar ateşlendiğinde veya güveni zayıf bir markadan geldiğinde psikolojik tepki doğurur: insanların özerkliklerinin zorlandığını veya fazla yakından izlendiklerini hissettiklerinde verdikleri savunma refleksi.</p>
+
+      <p>Kitlesel e-ticaret ve FMCG CRM akışları bu tuzağa tam da bu yüzden düşer; çünkü pazarlama otomasyon yazılımları ham olay tetikleyicileri etrafında kurulur. Bir CRM yöneticisi şu kuralı yazar: "Kullanıcı X kategorisine iki kez bakıp almazsa +2. saatte E-posta 1'i, +24. saatte E-posta 2'yi, +72. saatte yüzde 10 aciliyet sayaçlı E-posta 3'ü gönder." Bu kural her tıklamayı yüksek niyetli sepet terki sayar. İki şehri kıyaslayan bir araştırmacı ile arkadaşı için fiyat bakan birini veya ürünü mağazadan zaten satın almış bir alıcıyı birbirinden ayıramaz.</p>
+
+      <h2>Gizli maliyet: liste tükenişi ve gelen kutusu yönlendirmesi</h2>
+
+      <p>Otomatik bir e-posta göndermenin göndericiye marjinal finansal maliyeti sıfıra yakın olduğu için CRM ekipleri aşırı gönderim yapar. Ekonomik açıdan göndericinin ek bir e-posta maliyeti kuruşun kesirleriyken, alıcının marjinal dikkat maliyeti gerçek bir rahatsızlık ve gelen kutusu kirliliğidir. Özel marjinal maliyet toplumsal maliyetin çok altında kaldığında rasyonel aktörler aşırı üretim yapar.</p>
+
+      <p>Bu aşırı üretim iki gecikmeli metrikte patlar: abone yorgunluğu ve gelen kutusu yerleşimi. Bir platform yalnızca göz atan bir kullanıcıya on destinasyon e-postası yağdırdığında kullanıcı bunları açmadan siler veya abonelikten çıkar. Gmail ve Apple Mail bu düşük açılma oranlarını ve spam şikayetlerini izler ve o alan adından gelen gelecekteki mesajları tanıtımlar sekmesine veya spam klasörüne süpürür. Düşük niyetli tıklamaları aşırı otomatikleştirerek marka, altı ay sonra gerçekten rezervasyon yapmaya hazır olan aynı müşteriye ulaşma yeteneğini kendi eliyle bozar.</p>
+
+      <p>Bir de daha ince bir marka maliyeti vardır: beceriksizlik sinyali. Kişiselleştirilmiş hizmet sunduğunu iddia eden bir şirket, biletini bile almadığınız bir şehir için araç kiralama reklamı attığında veya son beş rezervasyonu butik otel olan birine ucuz pansiyon önerdiğinde otomasyonunun kör olduğunu ilan eder.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Booking.com ve agresif CRM akışlarına yönelik eleştirime karşı çok ciddi bir karşı-argüman var: her şeyi acımasızca A/B testine sokuyorlar ve panellerindeki rakamlar muhtemelen o e-postaların para kazandırdığını söylüyor.</p>
+
+      <p>Booking.com dünyanın en yoğun deney yapan web sitelerinden biridir. Göz atanlara Prag otel, müze ve araç kiralama takibi göndermek kısa vadede negatif ciro üretseydi deney platformları o akışı yıllar önce kapatırdı. Hayatta kalmasının sebebi şu: gerçekten Prag'a gitmeye niyetlenip bir telefon görüşmesiyle dikkati dağılan azınlık için aciliyet ipuçlu ısrarcı bir hatırlatma, yüksek marjlı rezervasyonların önemli bir dilimini geri kurtarır. Google'dan her hafta milyonlarca yeni arayıcının aktığı devasa bir pazar yeri için, erken aşama araştırmacıların yüzde 80'ini rahatsız etmek, geç aşama alıcıların fazladan yüzde 1 ila 2'sini dönüştürüyorsa çeyreklik ciroda net pozitif kalabilir (örnek oranlar).</p>
+
+      <p>İkinci olarak, kullanıcılara etkileşimli tercih soruları sormak ("Çift olarak mı yoksa aileyle mi seyahat ediyorsunuz?") sürtünme yaratır. Çoğu okuyucu e-posta içindeki bir ankete tıklamaz. Tıklama bazlı otomatik tetikleyiciler kullanıcıdan sıfır çaba istediği için ham hacim testlerinde akıllı etkileşimli akışları çoğu zaman yener.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Büyük online seyahat acentelerinde yapılan 18 ila 24 aylık kullanıcı düzeyinde holdout deneyleri, agresif gezinme sonrası e-posta dizilerinin abonelikten çıkma oranını, marka tercihindeki aşınmayı ve ücretli arama yeniden kazanım maliyetini artırmadan kullanıcı başına toplam yaşam boyu rezervasyonu yükselttiğini gösterirse görüşümü revize ederim.</p>
+
+      <h2>Otomatik CRM akışlarını nasıl düzeltiyorum?</h2>
+
+      <p>Otomasyonu spama kaymadan faydalı tutmak için herhangi bir tetikleyiciyi açmadan önce dört kural koyuyorum. İlk olarak çoklu seçenek kıyaslamasını tek ürün niyetinden ayırın: kullanıcı aynı hafta iki veya üç farklı şehirdeki otellere baktıysa tek şehirli aciliyet sayaçlarını susturun ve hafif bir karşılaştırma veya isteğe bağlı tek bir bağlam sorusu gönderin. İkinci olarak sert negatif tetikleyiciler (susma kuralları) uygulayın: alıcı belirli bir kategori veya şehir hakkındaki ardışık iki otomatik e-postayı açmazsa o konuyu 30 gün otomatik olarak kapatın. Üçüncü olarak kanallar arası durumu bağlayın ki rezervasyonu veya satın almayı zaten tamamlamış bir müşteri aynı ürünün takip mesajını almasın. Dördüncü olarak CRM ekiplerini yalnızca e-posta cirosuyla değil, 180 günlük aktif liste tutundurması ve spam şikayet oranıyla birlikte değerlendirin.</p>
+
+      <h2>Kaynaklar</h2>
       <ul>
-        <li><strong>Gezinme ile satın alma niyetini ayırın:</strong> Tek oturumda üç şehre bakmak kişinin seçenekleri karşılaştırdığını gösterir; ona geri sayım sayacı yerine bir karşılaştırma rehberi gönderin.</li>
-        <li><strong>Amacı sorun:</strong> Kullanıcının çift olarak mı, çocuklarla mı yoksa iş için mi seyahat ettiğini seçmesine izin verin ve önerileri o bağlama göre kurgulayın.</li>
-        <li><strong>Gönderim sıklığına sert sınır koyun:</strong> Biri bir destinasyon hakkındaki iki e-postayı görmezden geldiyse, aynı yer hakkında üçüncüyü göndermeyi durdurun.</li>
-        <li><strong>Son 30 günü hatırlayın:</strong> Web gezinmesini, geçmiş rezervasyonları ve e-posta tıklamalarını birbirine bağlayın ki sistem her zaman butik otelde kalan birine ucuz pansiyon önermesin.</li>
+        <li>Lambrecht, A., &amp; Tucker, C. (2013). "When Does Retargeting Work? Information Specificity in Online Advertising." <em>Journal of Marketing Research</em>, 50(5), 561–576. (DOI: 10.1509/jmr.11.0503)</li>
+        <li>Bleier, A., &amp; Eisenbeiss, M. (2015). "The Importance of Trust for Personalized Online Advertising." <em>Journal of Retailing</em>, 91(3), 390–409. <a href="https://ideas.repec.org/a/eee/jouret/v91y2015i3p390-409.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/eee/jouret/v91y2015i3p390-409.html</a></li>
       </ul>
     `
   },
@@ -1232,26 +1329,60 @@ export const postsTr: Record<string, PostTranslation> = {
   },
   "attribution-blueprint": {
     title: "Çerezler Olmadan Pazarlama Etkisi Nasıl Ölçülür?",
-    excerpt: "Uygulamalar arası piksel takibi iOS 14.5 ile kırıldı. Bölgesel holdout testleri, ödeme anketleri ve medya karması modellemesiyle gerçek geliri ölçmek.",
+    excerpt: "Apple iOS 14.5 piksel takibinin nedenselliği kanıtlamadığını ortaya çıkardı. Bölgesel holdout testleri, MMM ve anketlerle gerçek artışı ölçmek.",
     date: "23 Ara 2025",
     content: `
-      <p>2021 yılında Apple, iOS 14.5 güncellemesini yayınladı ve iPhone kullanıcılarının uygulamalar arası takibi tek dokunuşla kapatmasına izin verdi. Kullanıcıların %80'inden fazlası "Uygulamaya Takip Etmemesini Söyle" seçeneğine bastı. Bir gecede binlerce performans pazarlamacısı Facebook reklam panellerindeki raporlanan dönüşümlerin yarısının buharlaştığını gördü.</p>
+      <p><strong>Güven düzeyi: Güçlü görüş.</strong> Gözlemsel piksel atribüsyonunun gerçek nedensel artışı ölçemediği hem eBay hem de Facebook'ta yapılan büyük ölçekli rastgele saha deneyleriyle belgelenmiştir ve Apple'ın 2021 gizlilik değişikliği deterministik uygulamalar arası takip yanılsamasını ortadan kaldırdı. Bölgesel deneyler, Pazarlama Karması Modellemesi (MMM) ve anketler arasındaki denge ise şirketin ölçeğine bağlıdır.</p>
 
-      <p>Alıcılar ortadan kaybolmamıştı. Sadece gözetim yanılsaması kırılmıştı.</p>
+      <p>Nisan 2021'de Apple, uygulamaların başka şirketlerin uygulamaları ve web siteleri arasındaki kullanıcı hareketlerini izlemek için açık izin almasını zorunlu kılan Uygulama Takibi Şeffaflığı (ATT) özelliğiyle iOS 14.5'i yayınladı. iPhone kullanıcılarının büyük çoğunluğu uygulamalar arası takibi reddettiği için reklam platformları deterministik dönüşüm görünürlüğünün ciddi bir bölümünü kaybetti. 2022 başında Meta, Apple'ın iOS gizlilik değişikliklerinin o yıl için tahmini 10 milyar dolarlık bir gelir baskısı yaratacağını yatırımcılara açıkça bildirdi.</p>
 
-      <h2>Tek temaslı takip neden her zaman yanlıştı?</h2>
-      <p>Gizlilik kuralları sıkılaşmadan önce bile piksel takibi, müşterinin kararının cetvelle çizilmiş düz bir çizgide izlenebileceğini varsayıyordu. Gerçekte ise alıcınız sizi Slack'te bir iş arkadaşından duydu, arabada bir podcast sunucusundan dinledi, telefonunda bir Reddit tartışması okudu ve iki hafta sonra iş bilgisayarından satın aldı.</p>
+      <p>Pazarlama sektöründe paneller bir gecede bozulmuş gibi göründü. Ücretli sosyal medyada raporlanan ROAS sert düştü. Buna rağmen pek çok markanın banka hesabına giren toplam ciro yarıya inmedi. Alıcılar buharlaşmamıştı; yalnızca kusursuz kullanıcı düzeyinde gözetim yanılsaması çatlamıştı.</p>
 
-      <p>Hiçbir takip pikseli o Slack mesajını veya araba yolculuğunu görmedi.</p>
+      <h2>Mekanizma: deterministik takip korelasyonu neden nedensellik sandı?</h2>
 
-      <h2>Bugün kullandığım dört parçalı ölçüm kurgusu</h2>
-      <p>Platform piksellerinin kendi sınav kağıtlarını okumasına güvenmek yerine dört yöntemi birleştiriyorum:</p>
-      <ol>
-        <li><strong>Bölgesel kontrol (Geo holdout) testleri:</strong> Bir kanalı dört hafta boyunca üç şehirde kapatırken eşleşen diğer üç şehirde açık tutun, ardından toplam sipariş farkını ölçün.</li>
-        <li><strong>Ödeme anketleri:</strong> Her yeni alıcıya seçenekleri rastgele sıralanmış olarak "Bizi ilk nerede duydunuz?" diye sorun; böylece tıklama izi bırakmayan podcast, kulaktan kulağa ve içerik üreticisi etkilerini yakalayın.</li>
-        <li><strong>Pazarlama Karması Modellemesi (MMM):</strong> 18 ila 24 aylık dönemde kanal bazlı haftalık harcamaları toplam ciro ve organik arama hacmiyle karşılaştıran regresyon modelleri çalıştırın.</li>
-        <li><strong>Toplam MER (Pazarlama Verimlilik Oranı) sınırları:</strong> Her hafta toplam ciroyu toplam pazarlama harcamasına bölün ki kanal yöneticileri toplam kar marjı düşerken sahte zaferler ilan edemesin.</li>
-      </ol>
+      <p>iOS 14.5 öncesinde bile çerez ve piksel tabanlı atribüsyon ağır bir ekonometrik kusur taşıyordu: gözlemsel korelasyonu nedensel kanıt gibi sunuyordu. Bir reklam platformu 1.000 kişinin reklamı görüp ardından ürün aldığını raporladığında, bu rakam karşı-olgusal (counterfactual) soru hakkında hiçbir şey söylemez: o 1.000 kişinin kaçı reklamı hiç görmeseydi de ürünü zaten alacaktı?</p>
+
+      <p>İki dönüm noktası niteliğindeki saha deneyi bu boşluğun ne kadar büyük olduğunu kanıtladı. İlk olarak 2015'te Thomas Blake, Chris Nosko ve Steven Tadelis, eBay'deki büyük ölçekli saha deneylerini <em>Econometrica</em> dergisinde yayınladı (NBER Working Paper 20171). Rastgele seçilen coğrafi pazarlarda ücretli arama reklamlarını kapatarak marka kelimesi reklamlarının neredeyse hiç artımlı satış üretmediğini, sık kullanıcıların zaten organik linklere tıkladığını ve standart atribüsyonun ücretli arama getirisini ağır biçimde abarttığını gösterdiler.</p>
+
+      <p>İkinci olarak 2019'da Brett Gordon, Florian Zettelmeyer, Neha Bhargava ve Dan Chapsky, Facebook'ta yürütülen 15 büyük ölçekli rastgele saha deneyini değerlendiren çalışmalarını <em>Marketing Science</em> dergisinde yayınladı. Zengin demografik ve davranışsal verileri kontrol eden gelişmiş gözlemsel modellerin, rastgele kontrollü deneylerin (RCT) ölçtüğü gerçek nedensel artışı yakalayıp yakalayamadığını test ettiler. Yakalayamadılar. Gözlemsel atribüsyon reklam etkinliğini sistematik olarak abartıyordu; çünkü reklam algoritmaları zaten dönüşmeye yatkın kişilere reklam göstermek üzere tasarlandığı için ağır bir seçim yanlılığı yaratıyordu.</p>
+
+      <p>Bunun üstüne modern çok cihazlı müşteri yolculuğunu ekleyin: bir alıcı arabada podcast dinlerken ürününüzü duyar, işte Slack'te meslektaşının önerisini görür, telefonunda bir Reddit başlığı okur ve iki hafta sonra bilgisayarından satın alır. Hiçbir tarayıcı çerezi o podcast'i veya Slack mesajını görmedi. Pazarlama ölçümlemesi hiçbir zaman gözetim değildi; her zaman belirsizlik altında bir sinyal işleme problemiydi.</p>
+
+      <h2>Çerezler olmadan çalışan dört parçalı ölçüm seti</h2>
+
+      <p>Sahte kesinliğin yerine kullanılabilir nedensel çıkarım koymak dört tamamlayıcı aracı birleştirmeyi gerektirir; çünkü tek başına hiçbir yöntem kusursuz değildir.</p>
+
+      <p>Nedensellik için altın standart rastgele deneyler, özellikle bölgesel kontrol (geo-holdout) testleridir. Tek tek kullanıcıları takip etmek yerine karşılaştırılabilir bölgeleri test ve kontrol gruplarına ayırır, test pazarlarında bir kanalı dört ila altı hafta boyunca kapatır veya artırır ve iki gruptaki toplam ciroyu karşılaştırırsınız. Bölgesel kontrol testleri çerez kaybından, cihaz değişiminden ve platformların kendi kendini notlamasından tamamen bağımsızdır; doğrudan kasadaki farkı ölçer.</p>
+
+      <p>İkinci olarak, Pazarlama Karması Modellemesi (MMM) uzun vadeli çok kanallı bütçe dağılımını yönetir. 18 ila 24 aylık haftalık kanal harcamalarını toplam ciro, mevsimsellik, fiyat değişimleri ve promosyonlarla birlikte modelleyen MMM, kişisel kullanıcı verisine dokunmadan her kanalın marjinal getiri ve azalan verim eğrilerini tahmin eder. Üstelik taban talebi (marka değeri ve mevsimsellik nedeniyle zaten gerçekleşecek satışları) medya harcamasının yarattığı artımlı talepten ayırır ve reklam etkisinin harcama durduktan sonra ne kadar sürdüğünü (adstock) modeller. Üçüncü olarak, rastgele sıralı ödeme sonrası anketler ("Bizi ilk nerede duydunuz?") tıklama izi bırakmayan podcast, içerik üreticisi ve kulaktan kulağa kanallarını yakalar. Dördüncü olarak, toplam Pazarlama Verimlilik Oranı (MER: toplam ciro / toplam pazarlama harcaması) haftalık finansal sınır çizgisi işlevi görür: her kanal yöneticisinin paneli 4x ROAS gösterirken toplam MER düşüyorsa, kanalların aynı mevcut müşterileri çifte saydığını hemen anlarsınız.</p>
+
+      <h2>Kalibrasyon dört aracı nasıl birbirine bağlar?</h2>
+
+      <p>Bu dört aracın hiçbiri tek başına bir siloda durmamalıdır. Modern pazarlama ölçümlemesindeki asıl pratik kırılma, MMM'yi bölgesel holdout deneyleriyle kalibre etmektir. Saf regresyon modelleri, iki kanal aynı tatil zirvesinde birlikte harcama yaptığında korelasyonu nedensellikle kolayca karıştırabilir. Ücretli sosyal medya veya YouTube'da temiz bir 4 haftalık bölgesel kontrol testi yaptığınızda yanlılıktan arınmış bir nedensel çıpa elde edersiniz. Bu deneysel gerçeği Pazarlama Karması Modeline bir kısıt olarak geri beslediğinizde, regresyon tarihsel tesadüflere değil gerçek deneysel artışa uymak zorunda kalır.</p>
+
+      <h2>Bu tez nerede yanılabilir?</h2>
+
+      <p>Üçgenlenmiş nedensel ölçümleme kağıt üzerinde temiz görünür ama gerçek şirketlerde üç sert duvara çarpar.</p>
+
+      <p>Birincisi, istatistiksel güç ve maliyet. Bölgesel kontrol deneyleri, yüzde 5 ila 10'luk gerçek bir artışı haftalık rastgele gürültüden ayırmak için ciddi ciro ölçeği ve coğrafi dağılım ister. Ağırlıklı olarak iki büyük şehirde satış yapan 3 milyon dolarlık bir marka, büyümeyi durdurmadan veya gürültülü, sonuçsuz veriler almadan her çeyrek temiz bölgesel test yapamaz. Karlı şehirlerde çalışan bir kanalı kapatmak CFO'ların haklı olarak sevmediği gerçek bir fırsat maliyeti yaratır.</p>
+
+      <p>İkincisi, MMM geriye dönük ve yavaştır. Regresyon modelleri kanal etkilerini ayırmak için 18 ila 24 aylık tarihsel değişime ihtiyaç duyduğundan, MMM Çarşamba sabahı bir performans pazarlamacısına on iki yeni TikTok kreatifinden hangisine Cuma günü bütçe artıracağını söyleyemez. Daha kötüsü, bir marka bir kanaldaki harcamasını geçmişte hiç anlamlı biçimde değiştirmediyse MMM o kanalın gerçek esnekliğini bulamaz ve analistin ön varsayımlarına bağımlı yanıltıcı katsayılar üretebilir.</p>
+
+      <p>Üçüncüsü, sunucu taraflı takip (Conversions API) ve modellenmiş dönüşümler platform atribüsyonunu kısmen onardı. 2021'den bu yana Meta, Google ve TikTok birinci taraf sunucu eşleştirmesine ve makine öğrenmesi tabanlı dönüşüm modellemesine yoğun yatırım yaptı. Meta'nın 2024 Form 10-K raporunun gösterdiği gibi (yüzde 22 artışla 160,633 milyar dolar reklam geliri), reklamverenler harcamayı yeniden hızla ölçekleyecek kadar operasyonel sinyal geri kazandı. Günlük kreatif optimizasyonu için platform içi yönlendirici sinyaller hala vazgeçilmezdir.</p>
+
+      <p>Fikrimi hangi kanıt değiştirir? Platformların sunucu taraflı (CAPI) modellenmiş atribüsyonunu rastgele bölgesel kontrol testleriyle kıyaslayan bağımsız denetimler, modern platform modellerinin kanallar genelinde gerçek artımlı artışın yüzde 10 yakınına tutarlı biçimde indiğini gösterirse, otomatik platform raporlamasına çok daha fazla güvenmeyi ve pahalı bölgesel testleri yalnızca büyük yıllık bütçe geçişlerine saklamayı doğru bulurum.</p>
+
+      <h2>Ölçüm setini şirket ölçeğine göre kurmak</h2>
+
+      <p>Ölçüm aracını erken aşamada kurumsal yazılımlara gömülmeden bütçenize göre eşleştirin. Platform içi sunucu verisini yalnızca kanal içi kreatif testi için kullanın; Meta mı Google mı yoksa içerik üreticisi mi bütçe alacak kararını asla ona bırakmayın. Haftalık finans toplantılarını toplam MER ve yeni müşteri edinme maliyetine bağlayın, ilk günden ödeme sonrası anket toplayın ve yıllık medya harcamanız yüzde 10'luk bir yanlış dağılımın test maliyetini aştığı eşiği geçtiğinde bölgesel kontrol testleri ile kalibre MMM'ye geçin.</p>
+
+      <h2>Kaynaklar</h2>
+      <ul>
+        <li>Apple Newsroom (Nisan 2021). "iOS 14.5 offers Unlock iPhone with Apple Watch, diverse Siri voices, and more" (App Tracking Transparency lansmanı). <a href="https://www.apple.com/newsroom/2021/04/ios-14-5-offers-unlock-iphone-with-apple-watch-diverse-siri-voices-and-more/" target="_blank" rel="noopener noreferrer">https://www.apple.com/newsroom/2021/04/ios-14-5-offers-unlock-iphone-with-apple-watch-diverse-siri-voices-and-more/</a></li>
+        <li>Blake, T., Nosko, C., &amp; Tadelis, S. (2015). "Consumer Heterogeneity and Paid Search Effectiveness: A Large-Scale Field Experiment." <em>Econometrica</em> (NBER Working Paper No. 20171). <a href="https://www.nber.org/papers/w20171" target="_blank" rel="noopener noreferrer">https://www.nber.org/papers/w20171</a></li>
+        <li>Gordon, B. R., Zettelmeyer, F., Bhargava, N., &amp; Chapsky, D. (2019). "A Comparison of Approaches to Advertising Measurement: Evidence from Big Field Experiments at Facebook." <em>Marketing Science</em>, 38(2), 193–225. <a href="https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html" target="_blank" rel="noopener noreferrer">https://ideas.repec.org/a/inm/ormksc/v38y2019i2p193-225.html</a></li>
+        <li>Meta Platforms, Inc. (2025). Form 10-K (31 Aralık 2024 Mali Yılı). U.S. Securities and Exchange Commission. <a href="https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm" target="_blank" rel="noopener noreferrer">https://www.sec.gov/Archives/edgar/data/1326801/000132680125000017/meta-20241231.htm</a></li>
+      </ul>
     `
   },
   "behavioral-architecture": {
